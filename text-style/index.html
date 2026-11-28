@@ -600,8 +600,8 @@ function fallbackCopy(text){
  let ok=false;try{ok=document.execCommand('copy');}catch(_){}temp.remove();if(active&&active.focus){active.focus({preventScroll:true});if(start!==null)source.setSelectionRange(start,end);}return ok;
 }
 // 복사 수(2026-11-04 marketing-kit '어떤 스타일이 실제로 쓰이는지') — 스타일 id·글자 종류·AI 칸인지만 보낸다, 쓴 글은 안 보낸다.
-// second-syntax.com 에서 온 것만 센다(Worker 가 Origin 확인) — automations/publish/textstyle-copies
-const COPY_API='https://second-syntax-copies.happyvarious.workers.dev/v1/copy';
+// second-syntax.com 에서 온 것만 센다(Worker 가 Origin 확인) — 이 저장소 counter/ (SECOND SYNTAX 계정, D076)
+const COPY_API='https://second-syntax-copies.second-syntax.workers.dev/v1/copy';
 function countCopy(card){if(!card.styleId)return;const body=JSON.stringify({s:card.styleId,l:lang,a:aiCards.includes(card)});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(COPY_API,body)))fetch(COPY_API,{method:'POST',body,keepalive:true,mode:'no-cors'}).catch(()=>{});}catch(_){}}
 async function copyResult(card){
  const text=card.copyText;if(!text)return;
@@ -846,7 +846,7 @@ if(location.hash==='#ko'||(savedLang==='ko'&&location.hash!=='#en')){setLang('ko
 render();
 </script>
 <script>
-// 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views — 2026-11-17).
+// 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, 블로그 메이커 automations/publish/views — 2026-11-17).
 // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림).
 (function () {
   var API = 'https://happyvarious-views.happyvarious.workers.dev/v1/view';
