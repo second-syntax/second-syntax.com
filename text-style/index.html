@@ -553,7 +553,8 @@ function render(){
  count.textContent=chosen.length;
  legend.textContent=said.length?'많이 쓰는 순서 · 보라 칸은 한자·이모지·영어 장난':'많이 쓰는 순 · ↕\uFE0E 더 보기 · ↔\uFE0E '+(ko?'영문':'한글');
  if(EV)legend.textContent=(ko?'1·2번은 빼빼로데이 한정':'1번은 빼빼로데이 막대 글씨')+' · '+legend.textContent;
- counter.textContent=Array.from(text).length+' / 500';document.getElementById('clear').disabled=!text;
+ counter.textContent=source.value.length+' / 500';   // 입력 칸 maxlength 와 같은 단위로 센다(이모지는 2) — 표시가 남았는데 입력이 막히지 않게(QA TEXT-001)
+ document.getElementById('clear').disabled=!text;
  const unchanged=!empty&&!(ko?HANGUL:/[A-Za-z0-9]/).test(text);note.classList.toggle('unsupported',unchanged);
  noteText.textContent=ko?(unchanged?'한글을 입력해 주세요':'외계어 · 닮은 외국 글자로 써요'):unchanged?'영문을 입력해 주세요':'숫자는 일부 스타일만 지원';
  for(let i=chosen.length;i<cards.length;i++)cards[i].hidden=true;
