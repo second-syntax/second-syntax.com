@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>서울대병원 AI 심박출량 인증, 관 없이 잰 심장 숫자 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261130-snuh-niconet-heart/"><meta name="googlebot" content="noindex"><meta name="description" content="서울대병원이 심전도와 맥파만으로 심장이 내보내는 피의 양(심박출량)을 추정하는 AI 소프트웨어 NiCONet으로 식약처 2등급 디지털 의료기기 제조인증을 받았다고 밝혔어요. 예전 방식과 무엇이 다른지, 인증이 무슨 뜻인지, 아직 모르는 점은 무엇인지 그림으로 쉽게 정리했어요."><meta property="og:title" content="서울대병원 AI 심박출량 인증, 관 없이 잰 심장 숫자 믿어도 될까"><meta property="og:description" content="서울대병원이 심전도와 맥파만으로 심장이 내보내는 피의 양(심박출량)을 추정하는 AI 소프트웨어 NiCONet으로 식약처 2등급 디지털 의료기기 제조인증을 받았다고 밝혔어요. 예전 방식과 무엇이 다른지, 인증이 무슨 뜻인지, 아직 모르는 점은 무엇인지 그림으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261130-snuh-niconet-heart/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.Dz5SsyFG_1Gv12I.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>253</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>78</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>175</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261130-snuh-niconet-heart/" data-title="서울대병원 AI 심박출량 인증, 관 없이 잰 심장 숫자 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-niconet이-뭐예요" data-toc="1-niconet이-뭐예요" data-astro-cid-f3qesd3f>1. NiCONet이 뭐예요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-예전엔-어떻게-쟀어요" data-toc="2-예전엔-어떻게-쟀어요" data-astro-cid-f3qesd3f>2. 예전엔 어떻게 쟀어요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-누가-만들었고-인증은-무슨-뜻이에요" data-toc="3-누가-만들었고-인증은-무슨-뜻이에요" data-astro-cid-f3qesd3f>3. 누가 만들었고, 인증은 무슨 뜻이에요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-그럼-완전히-믿어도-돼요" data-toc="4-그럼-완전히-믿어도-돼요" data-astro-cid-f3qesd3f>4. 그럼 완전히 믿어도 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-sensetime-robot-arm-ai/" data-astro-cid-f3qesd3f>센스타임 로봇 팔 AI 공개, 계산까지 하는 로봇 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-claude-sabotage-denial/" data-astro-cid-f3qesd3f>클로드 일부러 망친다는 의혹, 앤트로픽 부인에도 AI 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-amateur-ai-dwarf-planet/" data-astro-cid-f3qesd3f>아마추어와 클로드가 찾은 왜소행성 후보, 진짜 새 천체일까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-ai-sketchbook-detective/" data-astro-cid-f3qesd3f>GPT-6.2 아스트라 옛 스케치북 주인 찾아, 역사 탐정 AI 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 11월 30일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-niconet이-뭐예요" data-astro-cid-l6a6buid>1. NiCONet이 뭐예요?</a></li><li data-astro-cid-l6a6buid><a href="#2-예전엔-어떻게-쟀어요" data-astro-cid-l6a6buid>2. 예전엔 어떻게 쟀어요?</a></li><li data-astro-cid-l6a6buid><a href="#3-누가-만들었고-인증은-무슨-뜻이에요" data-astro-cid-l6a6buid>3. 누가 만들었고, 인증은 무슨 뜻이에요?</a></li><li data-astro-cid-l6a6buid><a href="#4-그럼-완전히-믿어도-돼요" data-astro-cid-l6a6buid>4. 그럼 완전히 믿어도 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>서울대병원 발표를 다룬 지디넷코리아·메디파나뉴스·코메디닷컴 보도를 서로 대조해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드 캐릭터는 AI 이미지 생성이에요. 의료 판단을 대신하지 않아요.</blockquote> <h1 id="서울대병원-ai-심박출량-인증-관-없이-잰-심장-숫자-믿어도-될까">서울대병원 AI 심박출량 인증, 관 없이 잰 심장 숫자 믿어도 될까</h1>
+<p><img alt="관 없이 심장 재는 AI — 몸 밖 신호로 잰 숫자, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.Dz5SsyFG_bsmaf.webp" ></p>
+<p class="cap">관 없이 심장 재는 AI — 몸 밖 신호로 잰 숫자, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>물총을 떠올려 볼게요. 한 번 쏠 때 나오는 물의 양에, 1분 동안 쏜 횟수를 곱하면 1분 동안 나온 물의 양이 나와요. 우리 심장도 펌프라서 똑같은 계산을 할 수 있어요. 그런데 지금까지는 이 양을 계속 재려면 물총 속에 계량기를 넣듯 몸 안에 관을 넣어야 했어요.</p>
+<p><strong>서울대병원이 심전도와 맥파만으로 심장이 내보내는 피의 양을 추정하는 AI 소프트웨어 ‘NiCONet(니코넷)‘으로 식약처 2등급 디지털 의료기기 제조인증을 받았다고 11월 27일 밝혔어요.</strong> 인증은 11월 5일에 받았다고 해요.</p>
+<p><img alt="관을 넣던 예전 방식과, 심전도·맥파를 AI가 읽는 NiCONet의 흐름 (보도 내용으로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-niconet-flow.BgReOt5r_hc4Ml.webp" ></p>
+<p class="cap">관을 넣던 예전 방식과, 심전도·맥파를 AI가 읽는 NiCONet의 흐름 (보도 내용으로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 심전도와 맥파를 AI가 읽어 심장이 내보내는 피의 양을 추정해요<br>② 동맥에 관을 넣지 않아도 돼서 아픔과 불편을 줄일 수 있다고 해요<br>③ 식약처 2등급 제조인증을 받았지만, 정확도 숫자는 보도에 없어요<br>2026년 11월 30일 기준 · 국내 보도 세 곳 대조</div>
+<hr>
+<h2 id="1-niconet이-뭐예요">1. NiCONet이 뭐예요?</h2>
+<div class="talk kid"><b>궁금이</b>심박출량이 뭐예요? 심장 박동이랑 같은 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>박동은 '몇 번 쐈나'이고, 심박출량은 '물이 얼마나 나왔나'예요. 한 번에 미는 피의 양에 1분 심박수를 곱한 값이에요.</div>
+<p>NiCONet은 두 가지 신호를 받아요. 하나는 심장의 전기 신호를 그린 <strong>심전도</strong>, 다른 하나는 빛 센서로 혈관이 부풀었다 줄어드는 모양을 읽는 <strong>광용적맥파</strong>예요. 손가락에 끼우는 산소포화도 측정기가 이런 빛 센서를 써요. 둘 다 병원에서 몸에 붙이거나 끼우기만 하면 되는 익숙한 검사예요.</p>
+<p>AI는 이 두 그래프의 모양을 보고 한 번에 미는 피의 양(일회박출량)과 1분 동안 미는 피의 양(심박출량)을 <strong>추정</strong>해요. 화면에는 신호 그래프와 숫자가 함께 나와요. 기계 없이 컴퓨터 프로그램만으로 된 ‘독립형 소프트웨어’예요.</p>
+<h2 id="2-예전엔-어떻게-쟀어요">2. 예전엔 어떻게 쟀어요?</h2>
+<div class="talk kid"><b>궁금이</b>그럼 예전엔 어떻게 쟀어요?</div>
+<div class="talk bot"><b>AI 로봇</b>계속 재려면 주로 동맥에 가는 관을 넣어 혈압 파형을 읽었어요. 그래서 숙련된 의료진이 있는 중환자실 위주였어요.</div>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>예전에 주로 쓰던 방식</td><td>동맥에 관을 넣어 혈압 파형을 읽어요</td></tr><tr><td>NiCONet</td><td>몸 밖에서 심전도·맥파만 읽어요</td></tr><tr><td>병원이 기대하는 곳</td><td>일반병동·응급실까지 넓히기</td></tr></tbody></table></div>
+<p>서울대병원은 앞서 동맥혈압 파형으로 심박출량을 계산하는 소프트웨어 ‘APCONet’도 만들었어요. NiCONet은 관 없이 쓰는 후속 모델이라고 메디파나뉴스가 전했어요. 관을 넣는 일은 숙련된 손이 필요하고 환자도 아프기 때문에, 몸 밖 신호만으로 숫자를 볼 수 있다면 더 많은 환자를 지켜볼 수 있다는 기대예요.</p>
+<h2 id="3-누가-만들었고-인증은-무슨-뜻이에요">3. 누가 만들었고, 인증은 무슨 뜻이에요?</h2>
+<p>서울대병원 중환자의학과 이상민·류호걸 교수, 마취통증의학과 이형철 교수팀과 충남대 의대 양현림 교수팀이 함께 만들었어요. 인허가는 서울대병원 융합의학기술원 전주기의료기기연구센터가 외부 임상시험 대행 회사 없이 병원 힘으로 진행했고, 이렇게 받은 2등급 인증은 두 번째라고 해요.</p>
+<div class="talk kid"><b>궁금이</b>인증 받았으면 이제 병원에서 바로 써요?</div>
+<div class="talk bot"><b>AI 로봇</b>'제품으로 만들어도 된다'는 허가를 받은 단계예요. 실제로 어느 병원에서 언제 쓰는지는 보도에 나오지 않았어요.</div>
+<p>2등급은 식약처가 정한 의료기기 등급 가운데 잠재적 위험이 낮은 편에 속하는 등급이에요.</p>
+<h2 id="4-그럼-완전히-믿어도-돼요">4. 그럼 완전히 믿어도 돼요?</h2>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 세 보도 모두 정확도나 오차 같은 성능 숫자를 싣지 않았어요. 관을 넣는 방식과 얼마나 비슷한 값을 내는지는 아직 알 수 없어요.<br>② 이 글은 서울대병원 발표를 전한 보도를 바탕으로 했어요. 관련 논문은 보도에 나오지 않았어요.<br>③ 이름처럼 '추정'하는 프로그램이에요. 진단과 치료 결정은 의료진이 다른 검사와 함께 내려요.</div>
+<p>물총 비유로 보면, 계량기를 넣지 않고 물총 소리와 손잡이 떨림으로 물의 양을 짐작하는 셈이에요. 편하지만, 짐작이 얼마나 맞는지가 핵심이에요.</p>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>새 소식은 '인증'과 '효과'를 나눠 보기</b><span class="then">인증은 제품으로 만들어도 된다는 허가이고, 효과가 크다는 뜻은 아니에요.</span></li>
+<li><b>가족이 입원했다면 궁금한 점은 의료진에게</b><span class="then">어떤 장비로 무엇을 재는지는 담당 의료진이 가장 정확히 알려 줘요.</span></li>
+<li><b>성능 숫자가 나오면 다시 보기</b><span class="then">논문이나 임상 결과가 공개되면 이 글도 이어서 정리할게요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· NiCONet은 심전도·맥파를 AI가 읽어 심박출량을 추정하는 소프트웨어예요<br>· 동맥에 관을 넣지 않는 방식이라 아픔과 불편을 줄일 수 있다고 해요<br>· 11월 5일 식약처 2등급 디지털 의료기기 제조인증을 받았어요<br>· 정확도 숫자는 아직 보도에 없고, 판단은 의료진의 몫이에요</div>
+<p>오늘의 큰 흐름: 병원 AI가 몸 안을 직접 재는 대신 몸 밖 신호에서 숨은 숫자를 읽어 내는 쪽으로 넓어지고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 11월 30일에 아래 기사를 직접 열어 서로 대조했어요. 서울대병원 보도자료 원문은 찾지 못해, 세 매체에 공통으로 나온 내용만 확정해 적었어요.</p>
+<ul>
+<li><a href="https://zdnet.co.kr/view/?no=20261129103007">지디넷코리아 — 서울대병원, 심전도·맥파로 심박출량 추정하는 AI 의료기기 식약처 제조인증</a> (11월 29일) — 작동 방식, 일반병동·응급실 확대 기대</li>
+<li><a href="https://www.medipana.com/news/articleView.html?idxno=422849">메디파나뉴스 — 서울대병원, 심박출량 추정 AI 의료기기 식약처 인증 획득</a> (11월 27일) — 인증 날짜, 개발진, APCONet 후속</li>
+<li><a href="https://kormedi.com/2914281/">코메디닷컴 — 서울대병원, 몸에 관 삽입 없이 심박출량 측정하는 AI 의료기기 개발</a> (11월 27일) — 기존 방식의 한계, 계산 원리</li>
+</ul>
+<p>서울대병원과 제휴하지 않았고, 이 글은 특정 의료기기나 치료를 권하는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-sensetime-robot-arm-ai/" data-astro-cid-f3qesd3f>센스타임 로봇 팔 AI 공개, 계산까지 하는 로봇 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-claude-sabotage-denial/" data-astro-cid-f3qesd3f>클로드 일부러 망친다는 의혹, 앤트로픽 부인에도 AI 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-amateur-ai-dwarf-planet/" data-astro-cid-f3qesd3f>아마추어와 클로드가 찾은 왜소행성 후보, 진짜 새 천체일까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261130-ai-sketchbook-detective/" data-astro-cid-f3qesd3f>GPT-6.2 아스트라 옛 스케치북 주인 찾아, 역사 탐정 AI 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
