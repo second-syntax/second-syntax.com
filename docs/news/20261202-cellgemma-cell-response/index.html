@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>구글 셀젬마 세포 반응 예측 공개, AI가 고른 암 연구 후보 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261202-cellgemma-cell-response/"><meta name="googlebot" content="noindex"><meta name="description" content="구글 딥마인드가 12월 1일, 약이나 유전자를 바꿨을 때 사람 세포가 어떻게 달라질지 미리 예측하는 공개 AI 모델 셀젬마(CellGemma)를 내놓았어요. 무엇을 하는지, 실험실에서 무엇을 확인했는지, 아직 모르는 것은 무엇인지 도식으로 쉽게 정리했어요."><meta property="og:title" content="구글 셀젬마 세포 반응 예측 공개, AI가 고른 암 연구 후보 믿어도 될까"><meta property="og:description" content="구글 딥마인드가 12월 1일, 약이나 유전자를 바꿨을 때 사람 세포가 어떻게 달라질지 미리 예측하는 공개 AI 모델 셀젬마(CellGemma)를 내놓았어요. 무엇을 하는지, 실험실에서 무엇을 확인했는지, 아직 모르는 것은 무엇인지 도식으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261202-cellgemma-cell-response/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.BDCaR3rZ_L88pf.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>262</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>78</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>184</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261202-cellgemma-cell-response/" data-title="구글 셀젬마 세포 반응 예측 공개, AI가 고른 암 연구 후보 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-셀젬마가-뭐예요" data-toc="1-셀젬마가-뭐예요" data-astro-cid-f3qesd3f>1. 셀젬마가 뭐예요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-왜-이게-중요해요" data-toc="2-왜-이게-중요해요" data-astro-cid-f3qesd3f>2. 왜 이게 중요해요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-실험실에서는-뭘-확인했어요" data-toc="3-실험실에서는-뭘-확인했어요" data-astro-cid-f3qesd3f>3. 실험실에서는 뭘 확인했어요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-그럼-암-치료가-빨라지는-거예요" data-toc="4-그럼-암-치료가-빨라지는-거예요" data-astro-cid-f3qesd3f>4. 그럼 암 치료가 빨라지는 거예요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-nvidia-nemotron-coalition/" data-astro-cid-f3qesd3f>엔비디아 네이버 등과 열린 AI 연합, 여럿이 만든 AI 믿고 써도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-meta-muse-charm/" data-astro-cid-f3qesd3f>메타 뮤즈 참 판매 시작, 주머니 속 AI 비서 믿고 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-amazon-ergo-open-model/" data-astro-cid-f3qesd3f>아마존 첫 공개 AI 모델 에르고, 회사 안에서 돌리면 안심일까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261201-siri-news-partners/" data-astro-cid-f3qesd3f>애플 시리 AI 언론사 뉴스 제휴, AI가 전하는 오늘 소식 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 2일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-셀젬마가-뭐예요" data-astro-cid-l6a6buid>1. 셀젬마가 뭐예요?</a></li><li data-astro-cid-l6a6buid><a href="#2-왜-이게-중요해요" data-astro-cid-l6a6buid>2. 왜 이게 중요해요?</a></li><li data-astro-cid-l6a6buid><a href="#3-실험실에서는-뭘-확인했어요" data-astro-cid-l6a6buid>3. 실험실에서는 뭘 확인했어요?</a></li><li data-astro-cid-l6a6buid><a href="#4-그럼-암-치료가-빨라지는-거예요" data-astro-cid-l6a6buid>4. 그럼 암 치료가 빨라지는 거예요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>구글 딥마인드 공식 글(12월 1일)과 허깅페이스 모델 공개 정보를 직접 확인해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드의 캐릭터는 AI 이미지 생성이에요.</blockquote> <h1 id="구글-셀젬마-세포-반응-예측-공개-ai가-고른-암-연구-후보-믿어도-될까">구글 셀젬마 세포 반응 예측 공개, AI가 고른 암 연구 후보 믿어도 될까</h1>
+<p><img alt="셀젬마 세포 반응 예측 — AI가 고른 암 연구 후보, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.BDCaR3rZ_ZITvse.webp" ></p>
+<p class="cap">셀젬마 세포 반응 예측 — AI가 고른 암 연구 후보, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>옷가게에 옷이 1만 벌 있다고 해 볼게요. 하나하나 다 입어 보면 몇 달이 걸리죠. 그래서 요즘은 거울 앱으로 먼저 입혀 보고, 잘 맞아 보이는 몇 벌만 진짜로 입어 봐요.</p>
+<p><strong>구글 딥마인드가 12월 1일, 약이나 유전자를 바꿨을 때 사람 세포가 어떻게 달라질지 미리 예측하는 AI 모델 ‘셀젬마(CellGemma)‘를 누구나 쓸 수 있게 공개했어요.</strong> 세포 실험 앞에 놓는 ‘가상 피팅 거울’인 셈이에요.</p>
+<p><img alt="셀젬마가 일하는 순서 — 세포 기록으로 공부하고, 컴퓨터 속 가상 실험으로 후보를 고른 뒤, 진짜 세포로 확인해요 (구글 딥마인드 발표 숫자로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-cellgemma-flow.Z3XVbuM2_ZbswyV.webp" ></p>
+<p class="cap">셀젬마가 일하는 순서 — 세포 기록으로 공부하고, 컴퓨터 속 가상 실험으로 후보를 고른 뒤, 진짜 세포로 확인해요 (구글 딥마인드 발표 숫자로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 약·유전자를 바꿨을 때 세포 반응을 예측하는 공개 AI 모델이에요<br>② 컴퓨터 속 가상 실험을 100만 번 넘게 돌려 연구할 후보를 골랐어요<br>③ 갑상선암 세포 실험에서 일부 후보가 확인됐지만, 사람 치료와는 아직 거리가 멀어요<br>2026년 12월 2일 기준 · 구글 딥마인드 공식 글 확인</div>
+<hr>
+<h2 id="1-셀젬마가-뭐예요">1. 셀젬마가 뭐예요?</h2>
+<div class="talk kid"><b>궁금이</b>AI가 세포를 직접 들여다보는 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>아니요, 세포 기록을 아주 많이 읽고 "이렇게 하면 이렇게 바뀌겠다"고 미리 짐작하는 거예요.</div>
+<p>세포 안에는 켜졌다 꺼졌다 하는 스위치 같은 유전자가 수만 개 있어요. 약을 넣으면 어떤 스위치가 켜지고 꺼지는지가 바뀌어요. 셀젬마는 이 변화를 예측해요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>무엇을 바꾸면</th><th>셀젬마가 예측하는 것</th></tr></thead><tbody><tr><td>화학 약물, 몸속 신호 물질</td><td>세포 유전자 스위치가 어떻게 바뀌는지</td></tr><tr><td>유전자 가위로 유전자 끄기</td><td>하나 또는 여러 개를 함께 바꿨을 때</td></tr><tr><td>환자 종양 기록 속 실제 치료</td><td>치료 뒤 세포가 어떻게 달라졌는지</td></tr></tbody></table></div>
+<p>구글에 따르면 세포 상태 기록 5억 6천 4백만 개 넘게로 학습했어요. 구글의 작은 공개 모델 ‘젬마 4’의 E4B를 바탕으로 만들었어요.</p>
+<h2 id="2-왜-이게-중요해요">2. 왜 이게 중요해요?</h2>
+<div class="talk kid"><b>궁금이</b>그냥 실험실에서 다 해 보면 안 돼요?</div>
+<div class="talk bot"><b>AI 로봇</b>할 수는 있지만, 옷 1만 벌을 다 입어 보는 것처럼 돈과 시간이 너무 많이 들어요.</div>
+<p>구글은 셀젬마로 컴퓨터 속 가상 실험을 100만 번 넘게 돌렸다고 밝혔어요. 유전자 약 2만 개를 하나씩 끄는 실험과, 약 1만 5천 가지를 넣어 보는 실험을 화면 안에서 해 본 거예요. 그중 잘 맞을 것 같은 후보만 실험실로 가져가면 일이 훨씬 줄어요.</p>
+<p>크기도 눈여겨볼 점이에요. 구글은 지난해 비슷한 연구에 쓴 270억 크기 모델의 6분의 1 크기라서, 비싼 대형 클라우드 장비 없이도 돌릴 수 있다고 설명했어요.</p>
+<h2 id="3-실험실에서는-뭘-확인했어요">3. 실험실에서는 뭘 확인했어요?</h2>
+<p>구글은 갑상선암 세포로 시험했어요. 이 세포들은 면역 치료가 노리는 표시(GPNMB라는 단백질)가 거의 없어서 공격받기 어려워요. 셀젬마가 “이 표시를 늘릴 것 같은 약”을 골랐고, 그중 몇 가지가 실제로 표시를 늘렸다고 해요.</p>
+<p>그 약으로 먼저 처리한 암세포는 이 표시를 노리는 면역세포(CAR-T 세포)에 제거됐고, 면역세포만 넣었을 때는 그렇지 않았다고 구글은 밝혔어요. 가상 피팅 거울에서 골라 온 옷이 실제로도 맞은 셈이에요.</p>
+<div class="callout tip"><b class="ttl">💡 한 줄로</b>AI가 고른 후보가 접시 위 세포에서 예측대로 움직였다는 '개념 확인' 단계예요.</div>
+<h2 id="4-그럼-암-치료가-빨라지는-거예요">4. 그럼 암 치료가 빨라지는 거예요?</h2>
+<div class="talk kid"><b>궁금이</b>그럼 이 약으로 암을 고칠 수 있어요?</div>
+<div class="talk bot"><b>AI 로봇</b>그건 아직 아무도 몰라요. 접시 위 세포와 사람 몸은 아주 달라요.</div>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 실험은 실험실 접시 위 갑상선암 세포에서만 했어요. 사람에게 효과나 안전이 확인된 약은 없어요.<br>② "단순 평균보다 진짜 신호를 50% 가까이 더 잡았다", "32개 평가 모두에서 평균을 넘었다"는 숫자는 구글이 직접 잰 회사 발표예요.<br>③ 함께 낸 기술 보고서는 구글이 직접 올린 문서로, 아직 다른 연구자의 검증(학술지 심사)을 거치지 않았어요.</div>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>"AI가 암 치료제를 찾았다"는 말은 조심해서 듣기</b><span class="then">이번 소식은 연구할 후보를 빨리 고르는 도구 이야기예요. 치료나 약 선택은 꼭 의사와 상의해요.</span></li>
+<li><b>연구자라면 공개 모델 살펴보기</b><span class="then">허깅페이스에 아파치 2.0 사용 허락으로 올라왔고, 구글 코랩과 AI 스튜디오에서도 써 볼 수 있어요.</span></li>
+<li><b>비슷한 흐름 이어 보기</b><span class="then">세포마다 DNA 읽는 법을 다룬 지난 글도 함께 보면 흐름이 잡혀요.</span></li>
+</ol>
+<p>지난 글 이어 보기: <a href="/docs/news/20261112-alphagenome-2-cells/">알파지놈 2 공개, 세포마다 DNA 읽는 법을 AI가 알아낼까</a></p>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 셀젬마는 약·유전자를 바꿨을 때 세포 반응을 예측하는 구글 딥마인드의 공개 모델이에요<br>· 가상 실험 100만 번 넘게로 후보를 고르고, 갑상선암 세포에서 일부를 확인했어요<br>· 작은 모델이라 큰 장비 없이 돌릴 수 있고, 누구나 내려받을 수 있어요<br>· 성능 숫자는 회사 발표이고, 사람 치료 효과는 확인되지 않았어요</div>
+<p>오늘의 큰 흐름: AI가 ‘말 잘하는 도우미’를 넘어, 과학자 대신 수많은 실험을 먼저 해 보고 후보를 좁혀 주는 ‘가상 실험실’로 쓰이기 시작했어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 2일에 아래 원문을 직접 열어 확인했어요. 날짜는 미국 현지 기준이에요.</p>
+<ul>
+<li>무엇을 했고 무엇을 확인했는지 본 원문: <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">구글 딥마인드 — CellGemma: Predicting cell responses to help accelerate cancer research</a> (12월 1일) — 학습 데이터, 가상 실험 규모, 갑상선암 세포 실험, 공개 범위</li>
+<li>실제로 공개됐는지 본 곳: <a href="https://huggingface.co/google/cellgemma-e4b">허깅페이스 — google/cellgemma-e4b</a> — 모델 공개, 아파치 2.0, 젬마 4 E4B 바탕</li>
+</ul>
+<p>구글과 제휴하지 않았고, 이 글은 어떤 약이나 치료를 권하는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-nvidia-nemotron-coalition/" data-astro-cid-f3qesd3f>엔비디아 네이버 등과 열린 AI 연합, 여럿이 만든 AI 믿고 써도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-meta-muse-charm/" data-astro-cid-f3qesd3f>메타 뮤즈 참 판매 시작, 주머니 속 AI 비서 믿고 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261202-amazon-ergo-open-model/" data-astro-cid-f3qesd3f>아마존 첫 공개 AI 모델 에르고, 회사 안에서 돌리면 안심일까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261201-siri-news-partners/" data-astro-cid-f3qesd3f>애플 시리 AI 언론사 뉴스 제휴, AI가 전하는 오늘 소식 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
