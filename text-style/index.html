@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="theme-color" content="#f8f7fc">
 <!-- 글씨 뚝딱 — SECOND SYNTAX 제품 페이지판(2026-11-03). 원본: github.com/waneekim/text-style 4297881 -->
-<meta name="description" content="카톡·인스타·닉네임에 키보드로는 못 치는 글씨를 써요. 영문은 굵게·필기체·두 줄 아웃라인 등 22가지 유니코드 글씨체로, 한글은 닮은 외국 글자로 쓰는 외계어(ㅅr랑ㅎH)로 바꿔 줘요. 기기 안에서 도는 AI가 글 분위기에 맞는 글씨체를 골라 줘요. 설치·로그인 없음.">
+<meta name="description" content="카톡·인스타·닉네임에 키보드로는 못 치는 글씨를 써요. 영문은 굵게·필기체·두 줄 아웃라인 등 22가지 유니코드 글씨체로, 한글은 닮은 외국 글자로 쓰는 외계어(ㅅr랑ㅎH)로, 수식은 '루트 2', '2분의 1'처럼 읽는 대로 쓰면 √2·½·x² 같은 기호로 바꿔 줘요. 기기 안에서 도는 AI가 글 분위기에 맞는 글씨체를 골라 줘요. 설치·로그인 없음.">
 <title>글씨 뚝딱 — 키보드에 없는 글씨를 메신저에 · 영문 글씨체·한글 외계어 | SECOND SYNTAX</title>
 <link rel="canonical" href="https://second-syntax.com/text-style/">
 <meta property="og:type" content="website">
@@ -25,14 +25,14 @@
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}body{background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}button,textarea,a{-webkit-tap-highlight-color:transparent}button,textarea{font:inherit}button{color:inherit;cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}button:focus-visible,a:focus-visible{outline:2px solid #8261be;outline-offset:2px}svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}button svg{pointer-events:none}
 .shell{height:var(--app-height,100dvh);max-height:820px;max-width:760px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 12px calc(8px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;min-height:0}header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;flex:none;height:32px}.brand{display:flex;align-items:center;gap:7px;margin:0;font-size:16px;font-weight:800;letter-spacing:-.6px;white-space:nowrap}.mark{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:var(--navy);color:var(--lime);font:italic 700 20px Georgia,serif}
 .ss{display:flex;align-items:center;gap:6px;justify-self:start;min-width:0;color:var(--navy);text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.8px}.ss img{width:26px;height:26px;border-radius:8px;flex:none}.ss span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.head-tools{display:flex;gap:5px;justify-self:end}.icon-btn{display:flex;align-items:center;justify-content:center;gap:4px;height:29px;min-width:29px;padding:0 9px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:11px;font-weight:700;color:var(--navy)}.icon-btn svg{width:14px;height:14px}.icon-btn:hover{background:var(--purple)}
-.notice{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none;min-height:31px;border:1px solid #dce8bc;background:#eff6df;border-radius:9px;padding:6px 9px;font-size:11px}.notice .say{display:flex;align-items:center;gap:7px;min-width:0}.guide{width:24px;height:24px;border-radius:50%;flex:none;background:#fff;border:1px solid #c9d8f6}.notice strong{font-size:11px;white-space:nowrap}.notice .note-text{font-size:10px;color:#68734f;line-height:1.35;text-align:right}.notice.unsupported{background:#f3ecfc;border-color:#e0d4f1}.notice.unsupported .note-text{color:#765696}
-.results-head{display:flex;justify-content:space-between;align-items:center;gap:7px;flex:none;min-height:27px}.results-title{margin:0;font-size:12px;font-weight:750;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.results-title span{font-weight:400;color:var(--muted);font-size:10px}.order-note{min-width:0;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ai-picks{flex:none;border:1px solid #cdbfe8;background:#f6f3fc;border-radius:12px;padding:6px}.ai-failed .ai-picks{display:none}.ai-head{display:flex;align-items:baseline;gap:7px;min-width:0;margin:0 2px 5px}.ai-title{font-size:11px;font-weight:800;color:var(--navy);white-space:nowrap}.ai-status{min-width:0;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ai-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(min-content,1fr);gap:6px;min-height:clamp(36px,calc(var(--app-height,100dvh)*.085),84px)}.ai-card{border-color:#ddd3f0}.ai-card:hover:not(:disabled){border-color:#a996d4}.ai-card .style-name{color:#5b4a8a}.ai-card.wait{border-style:dashed;background:linear-gradient(90deg,#eee8f8 30%,#fcfbfe 50%,#eee8f8 70%) 0 0/200% 100%;animation:shimmer 1.3s linear infinite}.ai-card.wait .result-text{color:#6f5f99}.ai-card.idle{border-style:dashed;background:#fbf9fe}@keyframes shimmer{to{background-position:-200% 0}}
+.notice{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none;min-height:31px;border:1px solid #dce8bc;background:#eff6df;border-radius:9px;padding:6px 9px;font-size:11px}.notice .say{display:flex;align-items:center;gap:7px;min-width:0;flex:none}.guide{width:24px;height:24px;border-radius:50%;flex:none;background:#fff;border:1px solid #c9d8f6}.notice strong{font-size:11px;white-space:nowrap}.notice .note-text{font-size:10px;color:#68734f;line-height:1.35;text-align:right;min-width:0;flex:1 1 auto;overflow-wrap:anywhere;word-break:keep-all}.notice.unsupported{background:#f3ecfc;border-color:#e0d4f1}.notice.unsupported .note-text{color:#765696}
+.results-head{display:flex;justify-content:space-between;align-items:center;gap:7px;flex:none;min-height:27px}.results-title{margin:0;font-size:12px;font-weight:750;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.results-title span{font-weight:400;color:var(--muted);font-size:10px}.order-note{min-width:0;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ai-picks{flex:none;border:1px solid #cdbfe8;background:#f6f3fc;border-radius:12px;padding:6px}.ai-failed .ai-picks{display:none}.ai-head{display:flex;align-items:baseline;gap:7px;min-width:0;margin:0 2px 5px}.ai-title{font-size:11px;font-weight:800;color:var(--navy);white-space:nowrap}.ai-status{min-width:0;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ai-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(min-content,1fr);gap:6px;min-height:clamp(36px,calc(var(--app-height,100dvh)*.085),84px)}.ai-card{border-color:#ddd3f0}@media (hover:hover){.ai-card:hover:not(:disabled){border-color:#a996d4}}.ai-card .style-name{color:#5b4a8a}.ai-card.wait{border-style:dashed;background:linear-gradient(90deg,#eee8f8 30%,#fcfbfe 50%,#eee8f8 70%) 0 0/200% 100%;animation:shimmer 1.3s linear infinite}.ai-card.wait .result-text{color:#6f5f99}.ai-card.idle{border-style:dashed;background:#fbf9fe}@keyframes shimmer{to{background-position:-200% 0}}
 /* 모든 글씨체를 한꺼번에 — 다섯 줄 남짓 보이고 위아래로 민다(2026-11-29). 줄 높이는 칸 높이에서 계산, cqh 를 모르는 브라우저는 62px */
-.results{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;container-type:size;--gap:6px;touch-action:pan-y}.ai-picks,.notice,.results-head{touch-action:pan-y}.slide{animation:slide .18s ease-out}@keyframes slide{from{opacity:.35;transform:translateX(var(--from,0))}}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(min-content,62px);grid-auto-rows:minmax(min-content,calc((100cqh - 5*var(--gap))/5.4));gap:var(--gap)}.result-card[hidden]{display:none}.result-card{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;width:100%;overflow:hidden;padding:7px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;transition:background .12s,border-color .12s}.grid .result-card:nth-child(even){background:#f5f2fa}.result-card:hover:not(:disabled){border-color:#b0bd98}.result-card:active:not(:disabled){background:#e4efcc}.result-card.copied{background:#e0f5ac!important;border-color:#8caf4a}.card-meta{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:4px;flex:none}.style-name{color:var(--muted);font-size:9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.copy-icon{display:flex;align-items:center;justify-content:center;color:#93998b;flex:none}.copy-icon svg{width:12px;height:12px}.copied .copy-icon{color:#4f7522}.result-card:disabled .copy-icon{opacity:.25}.result-text{font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2",var(--font);font-size:clamp(12px,3.7vw,22px);line-height:1.35;letter-spacing:-.2px;white-space:nowrap;display:block;overflow:hidden;text-overflow:ellipsis;max-height:1.35em;min-height:0;flex-shrink:0}.result-card:disabled .result-text{font:12px/1.3 var(--font);color:#a1a697}
-.input-panel{flex:none;background:#fff;border:1px solid #d5dcce;border-radius:12px;padding:8px 10px;box-shadow:0 -2px 15px #25291f04}.input-panel:focus-within{border-color:#8ba75c;box-shadow:0 0 0 2px #dcf78b66}.input-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:4px}.input-top label{font-size:11px;font-weight:750}.input-tools{display:flex;gap:6px;align-items:center}.counter{font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums}.clear,.done{height:25px;border:0;border-radius:6px;font-size:10px;padding:3px 7px;background:#f0f2eb}.clear{display:flex;align-items:center;justify-content:center;width:25px;padding:0}.done{background:var(--lime);font-weight:700}.input-row{display:flex;align-items:center;gap:6px}textarea#source{width:100%;display:block;flex:1;height:39px;min-height:0;max-height:39px;padding:6px 0;resize:none;border:0;outline:0;background:transparent;color:var(--ink);font-size:16px;line-height:1.45}textarea::placeholder{color:#9a9f91}.sample{flex:none;border:1px solid var(--line);border-radius:7px;background:#fafbf7;padding:6px;font-size:9px;color:#68705d}
+.results{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;container-type:size;--gap:6px;touch-action:pan-y}.ai-picks,.notice,.results-head{touch-action:pan-y}.slide{animation:slide .18s ease-out}@keyframes slide{from{opacity:.35;transform:translateX(var(--from,0))}}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(min-content,62px);grid-auto-rows:minmax(min-content,calc((100cqh - 5*var(--gap))/5.4));gap:var(--gap)}.result-card[hidden]{display:none}.result-card{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:0;width:100%;overflow:hidden;padding:7px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;transition:background .12s,border-color .12s}.grid .result-card:nth-child(even){background:#f5f2fa}@media (hover:hover){.result-card:hover:not(:disabled){border-color:#b0bd98}}.result-card:active:not(:disabled){background:#e4efcc}.result-card.copied{background:#e0f5ac!important;border-color:#8caf4a}.card-meta{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:4px;flex:none}.style-name{color:var(--muted);font-size:9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.copy-icon{display:flex;align-items:center;justify-content:center;color:#93998b;flex:none}.copy-icon svg{width:12px;height:12px}.copied .copy-icon{color:#4f7522}.result-card:disabled .copy-icon{opacity:.25}.result-text{font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2",var(--font);font-size:clamp(12px,3.7vw,22px);line-height:1.35;letter-spacing:-.2px;white-space:nowrap;display:block;overflow:hidden;text-overflow:ellipsis;max-height:1.35em;min-height:0;flex-shrink:0}.result-card:disabled .result-text{font:12px/1.3 var(--font);color:#a1a697}
+.input-panel{flex:none;background:#fff;border:1px solid #d5dcce;border-radius:12px;padding:8px 10px;box-shadow:0 -2px 15px #25291f04}.input-panel:focus-within{border-color:#8ba75c;box-shadow:0 0 0 2px #dcf78b66}.input-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:4px}.input-top label{font-size:11px;font-weight:750}.input-tools{display:flex;gap:6px;align-items:center;flex:none}.counter{font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.clear{height:25px;border:0;border-radius:6px;font-size:10px;padding:3px 7px;background:#f0f2eb}.clear{display:flex;align-items:center;justify-content:center;width:25px;padding:0}.input-row{display:flex;align-items:center;gap:6px}textarea#source{width:100%;display:block;flex:1;height:39px;min-height:0;max-height:39px;padding:6px 0;resize:none;border:0;outline:0;background:transparent;color:var(--ink);font-size:16px;line-height:1.45}textarea::placeholder{color:#9a9f91}.sample{flex:none;border:1px solid var(--line);border-radius:7px;background:#fafbf7;padding:6px;font-size:9px;color:#68705d}
 footer{flex:none;display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:9px;line-height:1.2;color:var(--muted)}footer a{display:flex;align-items:center;gap:3px;color:inherit;text-decoration:none}footer svg{width:11px;height:11px}.toast{position:fixed;left:50%;top:12px;transform:translate(-50%,-8px);opacity:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:11px;font-size:12px;box-shadow:0 4px 20px #25291f22;z-index:50;white-space:nowrap;pointer-events:none;transition:opacity .15s,transform .15s}.toast.show{opacity:1;transform:translate(-50%,0)}dialog{width:min(90vw,420px);max-height:90dvh;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff;color:var(--ink)}dialog::backdrop{background:#20231e75}dialog h2{margin:0 0 8px;font-size:17px}dialog p{font-size:12px;line-height:1.5;color:var(--muted);word-break:keep-all}dialog textarea{width:100%;height:80px;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:16px}dialog button{float:right;margin-top:10px;padding:8px 18px;border:0;border-radius:8px;background:var(--lime);font-weight:700}
 .compact .shell{gap:5px;padding-top:5px;padding-bottom:5px}.compact header{height:26px}.compact .mark{height:24px;width:24px;font-size:17px}.compact .brand{font-size:14px}.compact .icon-btn{height:24px;min-width:24px}.compact .ss img{width:22px;height:22px}.compact .guide{width:20px;height:20px}.compact .notice{min-height:24px;padding:4px 7px}.compact .results{--gap:4px}.compact .result-card{padding:4px 6px;border-radius:8px}.compact .card-meta{margin-bottom:2px}.compact .result-text{font-size:16px;-webkit-line-clamp:1;max-height:1.25em;white-space:nowrap;text-overflow:ellipsis;display:block}.compact .input-panel{padding:5px 8px}.compact #source{height:30px;max-height:30px;padding:3px 0}.compact .input-top{margin-bottom:1px}.compact .ai-picks{padding:4px}.compact .ai-head{margin-bottom:3px}.compact .ai-row{gap:4px}.tiny footer{display:none}
-.tiny .shell{gap:4px}.tiny header{height:22px}.tiny .ss span{display:none}.tiny .notice{min-height:22px}.tiny .notice strong{font-size:10px}.tiny .notice .note-text{font-size:9px}.tiny .results-head{display:none}.tiny .card-meta{display:none}.tiny .result-card{padding:2px 5px;justify-content:center}.tiny .result-text{font-size:14px}.tiny .ai-head{display:none}.tiny .input-top label{font-size:10px}.tiny .input-panel{padding:4px 7px}.tiny .input-tools{gap:4px}.tiny .clear,.tiny .done{height:21px}
+.tiny .shell{gap:4px}.tiny header{height:22px}.tiny .ss span{display:none}.tiny .notice{min-height:22px}.tiny .notice strong{font-size:10px}.tiny .notice .note-text{font-size:9px}.tiny .results-head{display:none}.tiny .card-meta{display:none}.tiny .result-card{padding:2px 5px;justify-content:center}.tiny .result-text{font-size:14px}.tiny .ai-head{display:none}.tiny .input-top label{font-size:10px}.tiny .input-panel{padding:4px 7px}.tiny .input-tools{gap:4px}.tiny .clear{height:21px}
 @media(min-width:700px){.ai-row{gap:9px}.ai-title{font-size:12px}.ai-status{font-size:11px}.shell{padding-left:20px;padding-right:20px;gap:10px}.results{--gap:9px}.result-card{padding:10px 13px}.style-name{font-size:11px}.result-text{font-size:25px}.notice{font-size:12px}.notice strong{font-size:12px}}@media(max-width:340px){.shell{padding-left:8px;padding-right:8px;gap:6px}.notice .note-text{font-size:9px}.notice strong{font-size:10px}.result-card{padding-left:6px;padding-right:6px}.style-name{font-size:8px}.sample{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 /* SECOND SYNTAX 제품 소개 — PC 는 왼쪽 칸, 폰은 ⓘ 로 여는 아래 시트(2026-11-03) */
 .intro{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px}.intro-art{position:relative;margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;justify-content:center}.intro-art img{display:block;width:100%;height:auto;max-height:min(40vh,330px);object-fit:contain}.intro-art figcaption{position:absolute;left:8px;bottom:8px;font-size:10px;color:var(--muted);background:#ffffffd9;padding:2px 8px;border-radius:999px}
@@ -43,6 +43,30 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 @media(max-width:420px){.ss span,.icon-btn .lbl{display:none}.icon-btn{padding:0}}
 /* 한글판(2026-11-03) — 영문·한글 탭, 한글 칸은 섞어 쓴 라틴 글자가 한글과 같은 글꼴로 보이게 */
 .lang{display:flex;gap:2px;padding:2px;border:1px solid #d3e3a9;border-radius:8px;background:#fff}.lang button{border:0;border-radius:6px;background:transparent;padding:3px 11px;font-size:11px;font-weight:750;color:#5b6a3f;white-space:nowrap}.lang button[aria-pressed=true]{background:var(--navy);color:var(--lime)}.lang button:hover:not([aria-pressed=true]){background:#f3f8e6}.unsupported .lang{border-color:#e0d4f1}.compact .lang button{padding:2px 9px}.tiny .lang button{padding:1px 8px;font-size:10px}
+/* 수식 탭(2026-12-02) — 기호 단추는 입력 칸 바로 위 두 줄(2026-12-03 happy_various "수식입력창 위에 … 기호 입력기를 넣어줘"). 누르면 입력 칸에 들어간다. 좁으면 옆으로 민다 */
+.math-keys{display:none;flex:none;gap:4px;padding:4px;border:1px solid #cdbfe8;background:#f6f3fc;border-radius:12px}html.math .math-keys{display:flex}html.math .ai-picks{display:none}
+.keys-grid{flex:1;min-width:0;display:grid;grid-template-columns:repeat(var(--cols,12),minmax(22px,1fr));gap:3px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.keys-grid::-webkit-scrollbar{display:none}.keys-grid button{height:30px;min-width:0;padding:0;border:1px solid #ddd3f0;border-radius:7px;background:#fff;color:var(--ink);font:15px/1 "Cambria Math","STIX Two Math","Noto Sans Math",var(--font)}@media (hover:hover){.keys-grid button:hover{background:#efeaf8}}.keys-grid button:active{background:#e4efcc}.compact .keys-grid button{height:26px;font-size:14px}.tiny .keys-grid button{height:22px;font-size:13px}@media(min-width:700px){.math-keys{gap:6px;padding:5px}.keys-grid{gap:5px}.keys-grid button{height:34px;font-size:18px}}@media(max-width:360px){.lang button{padding:3px 8px}.math-keys{gap:3px;padding:3px}.keys-grid{gap:2px;grid-template-columns:repeat(var(--cols,12),minmax(19px,1fr))}.keys-grid button{font-size:13px}}
+/* 공식집(2026-12-03 happy_various "기호 입력기 오른쪽에 버튼 … 누르면 오른쪽에 공식집 패널 … 위쪽에는 검색 … 가나다 순") */
+.book-open{flex:none;width:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;border:0;border-radius:8px;background:var(--navy);color:var(--lime);font-size:10px;font-weight:800;letter-spacing:-.3px}.book-open svg{width:16px;height:16px}.book-open:active{background:#2c2149}@media(max-width:360px){.book-open{width:38px;font-size:9px}}
+.book{position:fixed;z-index:70;top:0;right:0;bottom:0;width:min(88vw,400px);display:flex;flex-direction:column;gap:8px;padding:calc(12px + env(safe-area-inset-top)) 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-left:1px solid var(--line);border-radius:18px 0 0 18px;box-shadow:-10px 0 40px #1f1a3333;transform:translateX(105%);visibility:hidden;transition:transform .2s,visibility .2s}.book.open{transform:none;visibility:visible}
+.book-scrim{position:fixed;inset:0;z-index:65;background:#1f1a3366;opacity:0;pointer-events:none;transition:opacity .2s}.book-scrim.open{opacity:1;pointer-events:auto}
+.book-head{display:flex;align-items:center;gap:8px;flex:none}.book-head strong{font-size:16px;letter-spacing:-.4px}.book-count{flex:1;font-size:11px;color:var(--muted)}.book-close{width:32px;height:32px;border:0;border-radius:50%;background:var(--purple);display:grid;place-items:center;flex:none}
+#book-search{flex:none;width:100%;height:40px;border:1px solid #d5dcce;border-radius:10px;padding:0 12px;font-size:16px;background:#fbfdf6;color:var(--ink);outline:0}#book-search:focus{border-color:#8ba75c;box-shadow:0 0 0 2px #dcf78b66}
+.book-fields{display:flex;gap:5px;flex:none;overflow-x:auto;scrollbar-width:none;scroll-padding-inline:34px}.book-fields::-webkit-scrollbar{display:none}.book-fields-wrap{position:relative;flex:none}.book-arrow{position:absolute;top:0;bottom:0;width:34px;padding:0;border:0;display:flex;align-items:center;color:var(--navy);cursor:pointer}.book-arrow svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.book-arrow[hidden]{display:none}.book-arrow.prev{left:0;justify-content:flex-start;background:linear-gradient(90deg,#fff 55%,#fff0)}.book-arrow.next{right:0;justify-content:flex-end;background:linear-gradient(270deg,#fff 55%,#fff0)}@media (hover:hover){.book-fields{cursor:grab}.book-fields.dragging,.book-fields.dragging button{cursor:grabbing}}.book-fields button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700;color:var(--muted)}.book-fields button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--lime)}
+.book-list{list-style:none;margin:0;padding:0;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line)}.book-list button{display:block;width:100%;min-width:0;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:9px 4px;color:var(--ink)}@media (hover:hover){.book-list button:hover{background:#faf8fe}}.book-list button:active{background:#e4efcc}
+.book-name{display:block;font-size:13px;font-weight:750;letter-spacing:-.2px}.book-meta{display:block;margin-top:1px;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.book-f{display:block;margin-top:4px;font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2",var(--font);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.book-f.img{white-space:normal;overflow:visible}.book-f img{display:block;max-width:100%;max-height:4.2em;width:auto;height:auto}.book-empty{padding:24px 4px;font-size:12px;line-height:1.5;color:var(--muted)}
+/* 글씨 칸은 세 칸 격자 — 수식 탭도 영문·한글과 같다. LaTeX 칸만 고정폭 글꼴 */
+.result-card.tex .result-text,.preview.tex .preview-text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;letter-spacing:0}.grid .result-card.tex .result-text{font-size:clamp(11px,3.2vw,17px)}.result-card.picked{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+/* 미리보기(2026-12-03 happy_various "선택하면 복사와 함께 미리보기 창을 둬서 … 길게 미리볼 수 있게. 미리보기는 한글, 영어도") — 누른 칸의 글씨를 줄을 바꿔 끝까지. 높이는 고정, 더 길면 안에서 민다 */
+/* 자동 완성(2026-12-03 happy_various "자동 완성 … 강제로 자동으로 변환시키지는 말고 … 탭이나 뭐 이런 걸로" → '둘 다') — 수식 탭 입력 칸 위 추천 줄과 입력 칸 안 회색 미리 글씨 */
+.suggest{display:none;flex:none;align-items:center;gap:5px;min-height:30px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:0 2px}html.math .suggest{display:flex}html.math .suggest:empty{display:none}.suggest::-webkit-scrollbar{display:none}
+.suggest button{flex:none;height:28px;padding:0 11px;border:1px solid #cdbfe8;border-radius:999px;background:#fff;font-size:13px;font-weight:700;color:var(--navy);white-space:nowrap}.suggest button.on{background:var(--navy);border-color:var(--navy);color:var(--lime)}.suggest button.fix{border-style:dashed}.suggest button:active{background:#e4efcc;color:var(--ink)}.suggest small{font-size:10px;font-weight:600;opacity:.7;margin-left:4px}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.suggest .keys-help{flex:none;font-size:10px;color:var(--muted);white-space:nowrap;padding:0 4px}.suggest-keys{flex:none;font-size:10px;line-height:1.3;color:var(--muted);padding:0 6px}.suggest-keys[hidden]{display:none}.suggest kbd{font:inherit;font-size:10px;opacity:.75;margin-left:5px}.input-name{display:flex;align-items:baseline;gap:6px;min-width:0}.input-name label{flex:none}.input-hint{display:none;min-width:0;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}html.math .input-hint{display:block}.hint-keys{display:none}@media (pointer:fine){.hint-keys{display:inline}.hint-touch{display:none}}@media (max-width:360px){.hint-more{display:none!important}}
+.compact .suggest{min-height:26px}.compact .suggest button{height:24px;font-size:12px;padding:0 9px}
+.src-wrap{position:relative;flex:1;min-width:0;display:block}.ghost{position:absolute;inset:0;pointer-events:none;overflow:hidden;white-space:pre-wrap;overflow-wrap:break-word;font-family:var(--font);font-size:16px;line-height:1.45;padding:6px 0;color:transparent}.ghost .g{color:#a49bc0}.compact .ghost{padding:3px 0}
+.note-text[data-act=alt],.note-text[data-act=undo]{color:#5b3fa0;font-weight:750;text-decoration:underline;text-underline-offset:2px;cursor:pointer}.preview{position:relative;flex:none;touch-action:pan-y}.preview-share{position:absolute;top:4px;right:30px;display:flex;align-items:center;gap:3px;height:22px;padding:0 9px;border:0;border-radius:999px;background:var(--navy);color:var(--lime);font-size:10px;font-weight:800}.preview-share svg{width:12px;height:12px}.preview.img .preview-card .style-name{padding-right:64px}.preview-share[hidden]{display:none}.preview-card{display:flex;flex-direction:column;width:100%;min-width:0;padding:6px 10px;border:1px solid #c9d8a8;border-radius:11px;background:#fbfdf6;text-align:left}.preview-card:active:not(:disabled){background:#e4efcc}.preview-card.copied{background:#e0f5ac;border-color:#8caf4a}.preview-card .style-name{color:#5b6a3f}.preview-text{display:block;height:2.7em;overflow-y:auto;overscroll-behavior:contain;font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2",var(--font);font-size:clamp(14px,4.4vw,22px);line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere;scrollbar-width:thin}.preview-card:disabled .preview-text{font:12px/1.35 var(--font);color:#a1a697}.ko .preview-text{font-family:var(--font),"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2"}.preview.tex .preview-text{font-size:clamp(12px,3.6vw,17px)}
+/* 교과서 수식(2026-12-03) — 칸에는 그림 앞부분만(넘치면 잘린다), 미리보기에는 위아래로 길게 전체를 */
+.result-card.img .result-text{display:flex;align-items:center;height:2.2em;max-height:none;overflow:hidden}.result-card.img .result-text img{display:block;flex:none;max-height:100%;width:auto;height:auto}.result-card.img .result-text.tall{align-items:flex-start}.preview.img .preview-text{height:auto;min-height:2.7em;max-height:min(32vh,240px);overflow:auto;white-space:normal}.preview.img .preview-text img{display:block;max-width:100%;height:auto;margin:2px 0}.compact .preview.img .preview-text{max-height:20vh}dialog img{display:block;max-width:100%;margin:6px auto;border:1px solid var(--line);border-radius:8px;background:#fff}#share-img{margin-right:8px;background:var(--navy);color:#fff}
+.compact .preview-card{padding:3px 8px}.compact .preview-card .card-meta{margin-bottom:1px}.compact .preview-text{font-size:15px}.tiny .preview-text{height:1.35em}@media(min-width:700px){.preview-card{padding:8px 13px}.preview-text{font-size:24px}}
 .ko .result-text{font-family:var(--font),"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2"}.result-card.bear .result-text{font-family:"Helvetica Neue",Helvetica,Arial,var(--font)}.result-card.said:not(.copied){background:#f6f3fc!important;border-color:#cdbfe8}.said .style-name{color:#5b4a8a}
 /* 빼빼로데이 이벤트 (2026-11-09 happy_various) — 11/10~11/11 KST 에만 html.ev 가 붙어 보인다. 한 줄, 움직임 없음 */
 .ev1111{display:none}html.ev .ev1111{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none;min-height:31px;border:1px solid #e8d3bd;background:#fbf2e8;border-radius:9px;padding:4px 6px 4px 9px;font-size:11px}.ev-title{font-weight:800;color:#5a3a22;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}.ev-title .pp{width:1.35em;height:1.35em;vertical-align:-.3em;margin-right:4px}.result-card.ev .style-name::before{content:'';display:inline-block;width:1.25em;height:1.25em;margin-right:3px;vertical-align:-.25em;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPCEtLSDrubzrubzroZwg7J2066qo7KeAKDIwMjYtMTEtMDkgaGFwcHlfdmFyaW91cyAi7J2066qo7KeA66W8IOyngeygkSDrp4zrk6TslrTrtJAiKSDigJQg67mE7Iqk65Os7ZWcIOy0iOy9nOumvyDrp4nrjIAg65GYKOychCDstIjsvZzrpr8gwrcg7JWE656YIOunqCDqs7zsnpAg7IaQ7J6h7J20KS4g7IOB7ZGcIOuqqOyWkcK37Y+s7J6lIOyXhuydjCAtLT4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgzOCAxNiAxNikiPgogICAgPHJlY3QgeD0iOSIgeT0iMyIgd2lkdGg9IjQuNCIgaGVpZ2h0PSIyMSIgcng9IjIuMiIgZmlsbD0iIzViMzIyMCIvPgogICAgPHBhdGggZD0iTTkgMjIuNGg0LjR2NS40YTEuNiAxLjYgMCAwIDEtMS42IDEuNmgtMS4yYTEuNiAxLjYgMCAwIDEtMS42LTEuNnoiIGZpbGw9IiNlY2MyN2MiLz4KICAgIDxyZWN0IHg9IjEwIiB5PSI0LjYiIHdpZHRoPSIxLjIiIGhlaWdodD0iMTUuNSIgcng9Ii42IiBmaWxsPSIjOGI1ODM4Ii8+CiAgICA8cmVjdCB4PSIxOC40IiB5PSIzIiB3aWR0aD0iNC40IiBoZWlnaHQ9IjIxIiByeD0iMi4yIiBmaWxsPSIjNmIzZDI3Ii8+CiAgICA8cGF0aCBkPSJNMTguNCAyMi40aDQuNHY1LjRhMS42IDEuNiAwIDAgMS0xLjYgMS42aC0xLjJhMS42IDEuNiAwIDAgMS0xLjYtMS42eiIgZmlsbD0iI2YyY2Q4YyIvPgogICAgPHJlY3QgeD0iMTkuNCIgeT0iNC42IiB3aWR0aD0iMS4yIiBoZWlnaHQ9IjE1LjUiIHJ4PSIuNiIgZmlsbD0iIzliNjc0NSIvPgogIDwvZz4KPC9zdmc+Cg==') center/contain no-repeat}.ev-sub{display:none;font-weight:600;color:#7a5a40;margin-left:6px}.ev-chips{display:flex;gap:4px;flex:none}.ev-chips button{border:1px solid #e8d3bd;background:#fff;border-radius:999px;padding:3px 9px;font-size:11px;font-weight:750;color:#5a3a22;white-space:nowrap}.ev-chips button:hover{background:#f6e6d4}.compact .ev1111{min-height:24px;padding-top:2px;padding-bottom:2px}.compact .ev-chips button{padding:1px 7px}@media(min-width:700px){html.ev .ev1111{font-size:12px}.ev-sub{display:inline}}@media(max-width:360px){.ev-chips button{padding:2px 6px;font-size:10px}}
@@ -55,28 +79,101 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 <figure class="intro-art"><picture><source media="(min-width:980px)" srcset="assets/page-full.webp"><img src="assets/page-bust.webp" alt="글씨 뚝딱 캐릭터 PAGE 가 빛나는 두루마리와 펜을 들고 있어요" width="420" height="385"></picture><figcaption>PAGE · 글씨 뚝딱 담당 (AI 이미지 생성)</figcaption></figure>
 <p class="intro-eyebrow">SECOND SYNTAX · TYPE · TAP · COPY</p>
 <h2>글씨 뚝딱</h2>
-<p class="intro-lead">키보드로는 못 치는 글씨를 메신저에 써요. 영문은 22가지 유니코드 글씨체로, 한글은 외계어로 바꿔 주고, 마음에 드는 칸을 누르면 복사돼요.</p>
-<ol class="steps"><li><b>쓰기</b>아래 칸에 영문이나 한글을 입력해요. 옆으로 밀면 영문·한글이 바뀌어요</li><li><b>고르기</b>맨 위 3칸은 AI 추천, 아래는 많이 쓰는 순서예요. 위아래로 밀어 골라요</li><li><b>복사</b>누르면 끝 — 소개글·닉네임·댓글에 붙여넣어요</li></ol>
-<ul class="facts"><li>설치·로그인 없음, 입력한 글자는 서버로 보내지 않아요 · 복사한 횟수를 글씨체별로, 방문 수를 쿠키 없이 세요</li><li>✨ AI 추천은 글 분위기에 맞는 글씨체 3개를 골라요 — 페이지 안의 작은 분위기 모델(약 0.9MB)이 고르고, 글은 밖으로 나가지 않아요. 한글 글은 아는 낱말을 영어 낱말로 바꿔 같은 모델이 읽어요</li><li>AI 모델: potion-retrieval-32M(MIT)을 바탕으로 직접 학습</li><li>한글판은 외계어 — 자음·모음을 생김새가 닮은 외국 글자(라틴·가나·한자·기호)로 바꿔 써요. 진짜 글자라 어디에 붙여도 모양이 그대로예요</li><li>한자·영어 장난 — 한두 글자만 소리 같은 한자·영어로 바꿔요(있어要 · 오늘道 · 火이팅 · GO마워). 아는 말은 이모지로도(🎂), 영어 소리(saranghae)로도 적어 줘요</li><li>숫자는 일부 스타일만 바뀌어요</li><li>긴 문구도 전체가 복사돼요</li></ul>
+<p class="intro-lead">키보드로는 못 치는 글씨를 메신저에 써요. 영문은 22가지 유니코드 글씨체로, 한글은 외계어로, 수식은 읽는 대로 쓰면 x²·√·½ 같은 기호로 바꿔 주고, 마음에 드는 칸을 누르면 복사돼요.</p>
+<ol class="steps"><li><b>쓰기</b>아래 칸에 영문이나 한글, 수식을 입력해요. 옆으로 밀면 영문·한글·수식이 바뀌어요</li><li><b>고르기</b>맨 위 3칸은 AI 추천, 아래는 많이 쓰는 순서예요. 위아래로 밀어 골라요</li><li><b>복사</b>누르면 끝 — 위 미리보기 칸에 긴 글도 끝까지 보여요. 소개글·닉네임·댓글에 붙여넣어요</li></ol>
+<ul class="facts"><li>설치·로그인 없음, 입력한 글자는 서버로 보내지 않아요 · 복사한 횟수를 글씨체별로, 방문 수를 쿠키 없이 세요</li><li>✨ AI 추천은 글 분위기에 맞는 글씨체 3개를 골라요 — 페이지 안의 작은 분위기 모델(약 0.9MB)이 고르고, 글은 밖으로 나가지 않아요. 한글 글은 아는 낱말을 영어 낱말로 바꿔 같은 모델이 읽어요</li><li>AI 모델: potion-retrieval-32M(MIT)을 바탕으로 직접 학습</li><li>한글판은 외계어 — 자음·모음을 생김새가 닮은 외국 글자(라틴·가나·한자·기호)로 바꿔 써요. 진짜 글자라 어디에 붙여도 모양이 그대로예요</li><li>한자·영어 장난 — 한두 글자만 소리 같은 한자·영어로 바꿔요(있어要 · 오늘道 · 火이팅 · GO마워). 아는 말은 이모지로도(🎂), 영어 소리(saranghae)로도 적어 줘요</li><li>수식 탭 — 읽는 대로 써요. 3 곱하기 4 · 루트 2 · 2분의 1 · x 제곱 · 근의 공식처럼 쓰면 3 × 4 · √2 · ½ · x² · 근의 공식이 나와요. 숫자는 숫자로 써요. 먼저 페이지 안의 낱말 표(규칙)로 바꿔요</li><li>자동 완성 — 수식 탭에서 한글을 쓰면 입력 칸 위에 이어 쓸 말이 떠요(제 → 제곱·제곱근, 분의 뒤 → 괄호 열고, 덜 닫은 괄호 → 괄호 닫고, 잘못 쓴 말 → 고쳐 쓰기). 에프 → F·f, 이 → 2·E·e처럼 대문자·소문자·숫자도 골라요. 누르거나, 컴퓨터에서는 Tab으로 옮기고 Enter로 넣어요. 추천이 떠 있을 때 줄 바꿈은 Shift+Enter, 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요. 그냥 계속 쓰면 아무것도 바뀌지 않아요</li><li>긴 분수 요령 —분자·분모가 길면 말만으로는 어디까지인지 알 수 없어요. 괄호 열고 … 괄호 닫고로 묶거나(2a분의 괄호 열고 마이너스 b 플러스 마이너스 루트 괄호 열고 b 제곱 마이너스 4ac 괄호 닫고 괄호 닫고), 근의 공식처럼 공식 이름을 써요</li><li>기호로 쳐도 돼요 — x^2 · a_n · 1/2 · sqrt(2) · pi · &lt;= · +- 가 x² · aₙ · ½ · √2 · π · ≤ · ±로 바뀌어요. 위 단추로 기호를 바로 넣어도 돼요</li><li>교과서 수식 — 강의 자료처럼 분수는 위아래로, 루트는 지붕을 씌워 그림으로 그려요. 글꼴 여섯 가지(New Computer Modern · STIX Two · Pagella · Schola · Fira · DejaVu)이고, 누르면 같은 수식이 글자로 복사돼요. 그림은 미리보기의 '보내기'로 카카오톡을 골라 사진처럼 보내요. 글자 칸은 어디든 글자로, LaTeX 칸은 노션·구글 문서 수식에 붙여요. MathJax(Apache-2.0)로 페이지 안에서 그리고, 처음 한 번 jsdelivr에서 받아요. 입력한 글은 보내지 않아요</li><li>공식집 — 기호 단추 옆 '공식집'을 누르면 수학·확률·물리·화학·생물·천문·공학·경제·AI 공식 300여 개가 가나다 순으로 나와요. 공식 이름, 만든 사람 이름, 영어 이름, 초성(ㅍㅌㄱㄹㅅ)으로 찾고, 누르면 입력 칸에 들어가요. 화학식은 ce(2H2 + O2 -> 2H2O)처럼 써요</li><li>읽는 말 AI — 규칙이 다 못 읽은 한국어 문장은 페이지 안의 작은 AI(숫자 약 280만 개, 3.9MB)가 대신 읽어요. 규칙이 다 읽었는데 AI가 다르게 읽으면 규칙 답을 두고, 위 안내의 '바꿔 보기'로 AI 읽기를 골라 볼 수 있어요(되돌리기 됨). 수식 탭에서 한글을 쓸 때 처음 한 번 받고, 입력한 글은 밖으로 나가지 않아요</li><li>논문·행렬 — 행렬은 [a b; c d] 또는 [[a,b],[c,d]], 굵은 글자는 bb(a), 필기체 글자는 cc(L), 글은 "따옴표" 안에 써요. L_global처럼 첨자 낱말도 돼요. 줄을 바꾸면 교과서 칸에 여러 줄로 쌓여요</li><li>유니코드에 없는 첨자(위첨자 q 같은)는 ^·_로 남아요. 문서에 붙일 LaTeX 코드도 함께 나와요. 수식 탭 복사는 세지 않아요</li><li>숫자는 일부 스타일만 바뀌어요</li><li>긴 문구도 전체가 복사돼요</li></ul>
 <div class="intro-actions"><button class="btn primary" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg>친구에게 공유</button><a class="btn" href="/">SECOND SYNTAX 홈</a></div>
 </aside>
 <main class="shell">
 <header><a class="ss" href="/" aria-label="SECOND SYNTAX 홈"><img src="data:image/webp;base64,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" alt=""><span>SECOND SYNTAX</span></a><h1 class="brand"><span class="mark" aria-hidden="true">Aa</span>글씨 뚝딱</h1><div class="head-tools"><button class="icon-btn" type="button" data-share aria-label="글씨 뚝딱 링크 공유"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg><span class="lbl">공유</span></button><button class="icon-btn info-btn" id="info" type="button" aria-label="글씨 뚝딱 소개" aria-controls="intro" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></button></div></header>
 <section class="ev1111" id="ev1111" aria-label="빼빼로데이 문구 넣기"><span class="ev-title"><img class="pp" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPCEtLSDrubzrubzroZwg7J2066qo7KeAKDIwMjYtMTEtMDkgaGFwcHlfdmFyaW91cyAi7J2066qo7KeA66W8IOyngeygkSDrp4zrk6TslrTrtJAiKSDigJQg67mE7Iqk65Os7ZWcIOy0iOy9nOumvyDrp4nrjIAg65GYKOychCDstIjsvZzrpr8gwrcg7JWE656YIOunqCDqs7zsnpAg7IaQ7J6h7J20KS4g7IOB7ZGcIOuqqOyWkcK37Y+s7J6lIOyXhuydjCAtLT4KICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgzOCAxNiAxNikiPgogICAgPHJlY3QgeD0iOSIgeT0iMyIgd2lkdGg9IjQuNCIgaGVpZ2h0PSIyMSIgcng9IjIuMiIgZmlsbD0iIzViMzIyMCIvPgogICAgPHBhdGggZD0iTTkgMjIuNGg0LjR2NS40YTEuNiAxLjYgMCAwIDEtMS42IDEuNmgtMS4yYTEuNiAxLjYgMCAwIDEtMS42LTEuNnoiIGZpbGw9IiNlY2MyN2MiLz4KICAgIDxyZWN0IHg9IjEwIiB5PSI0LjYiIHdpZHRoPSIxLjIiIGhlaWdodD0iMTUuNSIgcng9Ii42IiBmaWxsPSIjOGI1ODM4Ii8+CiAgICA8cmVjdCB4PSIxOC40IiB5PSIzIiB3aWR0aD0iNC40IiBoZWlnaHQ9IjIxIiByeD0iMi4yIiBmaWxsPSIjNmIzZDI3Ii8+CiAgICA8cGF0aCBkPSJNMTguNCAyMi40aDQuNHY1LjRhMS42IDEuNiAwIDAgMS0xLjYgMS42aC0xLjJhMS42IDEuNiAwIDAgMS0xLjYtMS42eiIgZmlsbD0iI2YyY2Q4YyIvPgogICAgPHJlY3QgeD0iMTkuNCIgeT0iNC42IiB3aWR0aD0iMS4yIiBoZWlnaHQ9IjE1LjUiIHJ4PSIuNiIgZmlsbD0iIzliNjc0NSIvPgogIDwvZz4KPC9zdmc+Cg==" alt="" width="16" height="16">11.11 빼빼로데이<span class="ev-sub">막대 글씨로 마음 전하기</span></span><span class="ev-chips" role="group" aria-label="문구 예시"><button type="button" data-ev="0">축하</button><button type="button" data-ev="1">고백</button><button type="button" data-ev="2">응원</button><button type="button" data-ev="3">가족</button></span></section>
-<div class="notice" id="language-note"><span class="say"><img class="guide" src="data:image/webp;base64,UklGRoALAABXRUJQVlA4IHQLAAAQLQCdASpgAGAAPkkci0QioaEVXf4AKASEsQBncBcoO6RPq9yGLL3I58vRHtpvMB5t34ze77yjutR9HDpgr9A7Tv6p4U+Hn0j7Rf1XmodK+Y38V+vv4X+wftvyW8Aj8e/mX+K/Ljh47KegF7c/VP9F+ZP9s9M3+y9DPrL7AH80/nX+b/M/1mfDKoE/yH+lf77++fkB8Yn+R/i/8l+5ntu/Nf8B/vf7p/kf2N+wr+U/0f/X/3r8oPnJ9mf7Vey3+xza5c10ux4n+wHQnc8cub+oeVdShrdKTu8zRjoXv54Yf4ZzGQhjcTsAdjUmbUZXuZ8lFYq1aZo+Z/umrZWF+2q9Efmjzyr6yLYloIUPcJ2Hleg+jFEviZ+ERvdGSJ8Sn2wjO9jxv99ZS03m6XDPntwyzjErEtAdCaNDrdZZyKhcom8ctnD7nity0BVOyZwqMBnukyYN34NFpMuU9coRXsgOzaNlQPyOk1BcXACf+zP0mgAA/v72KGC6fxYVPxhC/Skneo7waCuR+HrA93B7UhN1p7bMw6f51I21n84djr+eCq4oct+QRo4v5pJg6LNWEAJwh4D/hN/rS/lwSId+AfnW+7d+1Jo713Z5MzV/57XQ//MO48/Zt4QD3IBcFpA/+PcUkem5tOdaDtWU/RBsIcBj9OrotnAkmbzvrEkYMsuEaoXXnHli3uDM23qvpjgDF2eE8DaxxUCrZRFl6PyJ+k8N0jAebGLX/Mq1ishJro/Xc82whL5EtXFXE1nRY1mg8rMi3M/8wOBZ81MiaXxyNLNbeC5m27Q1Dr8IJ3CUUf084+GINR8qE772njXkI6ci8Xzzj4zMkBR/20Hy8/s/R3cz49N6FW/FhfLqvMIwACoLHf8MCJqYG2SYMYZEXoJ5upfC3+njuMEGQOtjN6AZn/xzG4ZeO+mM7aweYMh4P0u6NNVHDWVKTIDEcdmhDSGjqKm1HhSJOCg2r0v0R4mRBP3C2ocQwJCyF21oiNBRx3aVtSaPGltqwWR2Z5fU5kLZ/i6Qf/KoAGKKTlCO1WhoaE/DR1WiSlnbtPD7I6jLQER8OA+kwJuYq25A5Grk6IVrhLs0XP0kYaA4UkWa5eZfZvkRxQRwIhB2dEIogpUL1peW2Wgw2OvM1Vg4OflJ2P0sz8sj09C2uir6v7WqoxfZ56cEc2Cy2WN8E+z2XKoycR+AOrZvrfqT0YSFcpxAnInx1jLRqhnveCC4kzN4cJT/4P/bUYKuB+YtB1a9J5dVJo/Tt9B1TxPTIcf3iD1MhJDeJ2zYGaBOgOH9NmJ/bmtSsOhHTPLyJBUr351xx6RDxVtqIqpkscS2IKHIVZ00IK7BavtbMW1hlr1k3ZwSexZbAZPpIAyvHKBs4aSzmffS8usNxkCNJGeEPxN403biwpwwIr1TBhXdLOW4PKszS43gEk+Mz0chcvwYwW3BFGkzLvZlYeh9D3oc6a4x3qFf+/GiW2aY+0CMxPr01YdIXgiL2O6BHE481nfFDda1d3CkumvGaYWIdHjB9gCZOsIxL3QeIVamUt3gYZzQwBSObOzYPPFQpJt8uSMNKRym9Ru8SdZlw7XsxCu0fH+GKAi8LtA72sMp9979xCYpm8VN8pwoZ/bWm46EkVzAOz1ExsX+OCM6sg3Yn3qVS55ciiTwo+OK3KUhnh5lD4QIxN1q7X7i12KyoXb/1JE3A2havpLDn/xm5un8qgf+m4Gnf/9sJcsShqpIM//5oV8tJLc3n2pk/5nvBlEpVZLSh/oYP4vMJqcZeqv9CnXCp7pdNG5Vq4s3F0vbV4Kx5h1RfPzPQgZbCxnZe3erCWbbsiggFrlggn/BL2D4b24zckQJvIg3cintS3zGPi7jxLFPj51DtUAD/28sEUSKtD/TvU2UWgHVyMiUvUAePWwQ+XTa43c/0B5dW5fuXZ6x7JiCcRyWD98IRmfeQHE39saVDuvpTiOJmtzgTtdq56/g6zMhuuL/pIIjxWBa6q447mtMkcJan6WAgZ1T29zcPZ65+Di7AyETsvVco5diHiGG/LL5RUCBN0ZHx3aGjIUSuRK9h3LwpvkKGq82sOrNM9/lg3/HJAWY+XhBZikohqaqVOjxQMVrnc3/sisOEjJoEN4LtXv3Igs8w62j0gNxIGOV/UJCM1TD4HUGySgqFRRC1XWhfVV/OPcIENgurODLuWH2c0kHEeANQIjefm6ci5bUUTG8rlOqPKju0AB2o01LLXywoTgW3HO3ypqbGL3RlbPTv1NChlTCe37eoVQfK2e8mHhEUtbdYr6EQAapX/WRN34dTEvciZxw57O1U084KqgAeGIaQ3SM3BLazL9M1taUTdFVP9c70JPbMvyKHjjXr0ioD2Oj7zI/vPaNyHZ//A3TeAOi4z/GIV/v85WyHy2Nwk9Q+1xenWnFKCDFoOVeJacIM/AO8qf4lHUdsjkyKS1LSnLCnk1i70yOtWngp7ZBeU9rivk1ukuUzOhe76To8Dwks/HchElBK6vCnA4iS7B7AvMronLxIltQQtkv9fPprymx081HI6gpk7BgK3FhcEJHENBFTNj4L0DTaZvDMQiCn2ru0u6RuY4Q1978fM8tqWIcHG9gTLzG3jzy9vx0L+ncC0P12/n2H0ioi9ksXV4+SZkx69CEsPe2tj9OYj5Dr50jSzwkAqDIInLb/avBhbYjwi6XQv/7+utsm5Dsgnre1jnAlX9S488EzFzsI8//FZxWtRxwk5J5eUTUvcnXfIZo9qSK/s3j7Yx6kxVcfM0Kz735MdvLvt5fDodO8Zcx/kJUzT2LqNbojYk/+P5QeXAcSt1gErSB6qNGj/5f/sOy5239/Uh+98oMwdpUFLDd//0YGeEhhOCcZ4tTQUnNIQrZmWWAAoVIJutZhG3GdTnxDIkdOUFMfWcVEBNws460focdPpV7NEFGAO+yRLR/4D8XHRddLPVReZbCGHxiF6/RLnNEXxaLPJhSldTMj/9idZuFKSLMqC/5RVKxqtiiEL4tm+nB1aziOzz1p2/3a7ExutB81JcoxUsczCX3MU08MmSUszlCSFKYI7KETGfm/J3FR52zCqSsCKVDcz0R5Z5KmV1tmmy1G9MUVfyJ3ykUQBwdAaJAgwBj7s39ULKrJb31/6wTKJJvta+bzhU//x74Di45CWoGdq0zmA//4axVmOxXPRNpO49DMZnINRY5+m//xzQfWyUqOqkTelJ9zMDvI+cQLyG01PgUSFSKPrqXmtJYOw4Am+HHcA8X0BSC5kugM9c9cEnNtLkiwcoDOYJVuhPU7K0fjHGInt0KxBNHmoJpietbLpGbPDwFQQ17hjs+Y0+eRq2vlCYMcW5q3Dw+WxNdg7Z4wBCebMxPscGZKBrYFWLDBXlyf7+UiUrbqmzU0WBupmHp9YrnquNTtCdXmHe+A5z0/q3w2IkbseZ1YR/DzIsBNOKNXcxUZ5oqo8XiuyPM2CboV9BRv43KEi8wsC3espey2SHxz/3LnHTB8k3n5QrLgNUxJxvKJp++z0ZOR3XA0rjGMZYRUpi/XAnTb2VkNGFk4f2PZ8quBkJet9eJfyf6wDl+E4ui5Ri+ACHo+XmfMT9Fq3pQ3xewE5EP0hi012mlea8qnAbLlGoEFiGH4K/6+wo0391pISOHGeRwpv0yVYc+oJnANir5QifpB3bV8cdqxtWwu2zzOa/wcq3t6yP6Tt84DQFlbdxgMa2aa8XMnDicDuzQovdO/QS5Gxr6ZMtjmXLAN4IiiX1Bd5Nat0pO59P26wkHTGrSoYinIaocztUB/gh/ywjnIunZ6vsVphWepBoOxG1Sz3na1xVlRYzdjBWSBO4X8wWT+EgXHLQAmk04XRQwVtYUofWKATIfGKHD0C5ytZ8uU/AUA+W91+5YX50toYIa3E1QBU1cwAf7R4y07IrPUAAA" alt="PAGE"><span class="lang" role="group" aria-label="바꿀 글자"><button type="button" data-lang="en" aria-pressed="true">영문</button><button type="button" data-lang="ko" aria-pressed="false">한글</button></span></span><span class="note-text" id="note-text">숫자는 일부 스타일만 지원</span></div>
+<div class="notice" id="language-note"><span class="say"><img class="guide" src="data:image/webp;base64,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" alt="PAGE"><span class="lang" role="group" aria-label="바꿀 글자"><button type="button" data-lang="en" aria-pressed="true">영문</button><button type="button" data-lang="ko" aria-pressed="false">한글</button><button type="button" data-lang="math" aria-pressed="false">수식</button></span></span><span class="note-text" id="note-text">숫자는 일부 스타일만 지원</span></div>
+<section class="preview" id="preview" aria-label="고른 글씨 미리보기"><button type="button" class="preview-card" id="preview-card"><span class="card-meta"><span class="style-name" id="preview-name">미리보기</span><span class="copy-icon"></span></span><span class="preview-text" id="preview-text"></span></button><button class="preview-share" id="preview-share" type="button" hidden aria-label="수식 그림 보내기, 카카오톡 같은 앱으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg>보내기</button></section>
 <section class="ai-picks" id="ai-picks" aria-label="AI 추천 스타일 3개"><div class="ai-head"><strong class="ai-title" id="ai-box-title">✨ AI 추천</strong><span class="ai-status" id="ai-status" role="status"></span></div><div class="ai-row" id="ai-row"></div></section>
 <div class="results-head"><h2 class="results-title">모든 글씨 <span id="count"></span></h2><span class="order-note" id="legend">많이 쓰는 순 · ↕&#xFE0E; 더 보기 · ↔&#xFE0E; 한글</span></div>
 <section class="results" id="results" aria-label="변환된 모든 스타일"><div class="grid" id="grid"></div></section>
+<section class="math-keys" id="math-keys" aria-label="수식 기호 넣기"><div class="keys-grid" id="keys-grid"></div><button class="book-open" id="book-open" type="button" aria-label="공식집 열기" aria-controls="book" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>공식집</button></section>
+<span class="sr-only" id="suggest-help">수식 탭에서 한글을 쓰면 입력 칸 위에 추천이 떠요. 컴퓨터에서는 Tab과 Shift+Tab으로 추천을 옮기고 Enter로 넣어요. 추천이 떠 있을 때 줄 바꿈은 Shift+Enter, 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요.</span><section class="suggest" id="suggest" aria-label="자동 완성 추천 — 누르거나 Tab 으로 옮기고 Enter 로 넣기"></section>
+<div class="suggest-keys" id="suggest-keys" hidden></div>
 <section class="input-panel" id="input-panel" aria-label="영문 텍스트 입력">
-<div class="input-top"><label for="source" id="input-label">영문 입력</label><div class="input-tools"><span class="counter" id="counter">7 / 500</span><button class="clear" id="clear" type="button" aria-label="입력 지우기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button><button class="done" id="done" type="button">완료</button></div></div>
-<div class="input-row"><textarea id="source" rows="1" maxlength="500" placeholder="영문 입력 → 위에서 골라 복사" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="note-text">INJEONG</textarea><button class="sample" type="button" data-sample="Daebak!!" aria-label="Daebak 예시 입력">예시</button></div>
+<div class="input-top"><div class="input-name"><label for="source" id="input-label">영문 입력</label><span class="input-hint">한글로 쓰면 위에 추천이 떠요<span class="hint-more hint-touch"> · 눌러서 넣어요</span><span class="hint-more hint-keys"> · Tab 으로 옮기고 Enter 로 넣어요</span></span></div><div class="input-tools"><span class="counter" id="counter">7 / 500</span><button class="clear" id="clear" type="button" aria-label="입력 지우기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div></div>
+<div class="input-row"><span class="src-wrap"><span class="ghost" id="ghost" aria-hidden="true"></span><textarea id="source" rows="1" maxlength="500" placeholder="영문 입력 → 위에서 골라 복사" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="note-text suggest-help">INJEONG</textarea></span><button class="sample" type="button" data-sample="Daebak!!" aria-label="Daebak 예시 입력">예시</button></div>
 </section>
 <footer><a href="/">© SECOND SYNTAX by WY · 캐릭터 AI 이미지 생성</a><a href="./index.html" download="text-style.html" id="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>HTML 저장</a></footer>
 </main>
 </div>
 <div class="scrim" id="scrim"></div>
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
-<dialog id="manual-copy" aria-labelledby="manual-title"><h2 id="manual-title">글씨를 길게 눌러 복사해주세요</h2><p>이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.</p><textarea id="manual-text" readonly aria-label="복사할 텍스트"></textarea><button id="close-dialog" type="button">닫기</button></dialog>
+<div class="book-scrim" id="book-scrim"></div>
+<aside class="book" id="book" aria-label="공식집"><div class="book-head"><strong>공식집</strong><span class="book-count" id="book-count"></span><button class="book-close" id="book-close" type="button" aria-label="공식집 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div><input id="book-search" type="search" placeholder="공식 이름 · 사람 이름 · 영어로 찾기" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="공식 찾기"><div class="book-fields-wrap"><button type="button" class="book-arrow prev" id="book-prev" aria-label="앞 분야 보기" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><div class="book-fields" id="book-fields" role="group" aria-label="분야"></div><button type="button" class="book-arrow next" id="book-next" aria-label="뒤 분야 보기" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div><ul class="book-list" id="book-list"></ul></aside>
+<script type="text/plain" id="speak-worker">
+// 읽는 말 AI 일꾼(Web Worker, 2026-12-03) — LLM Kit @second-syntax/llm-sdk/local-seq2seq(local-seq2seq-v1)와 같은 계산을 페이지 안에 옮겼다.
+// 화면이 멈추지 않게 따로 돈다. 받는 것은 assets/speak-model.json 하나, 입력한 글은 밖으로 보내지 않는다. site/math/speak/check-model.js 가 Kit 결과와 같은지 본다
+let M=null,loading=null;
+const b64=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;};
+function tensor(t){
+ const n=t.shape.reduce((a,b)=>a*b,1);
+ if(t.f!==undefined){const u=b64(t.f),v=new DataView(u.buffer),o=new Float32Array(n);for(let i=0;i<n;i++)o[i]=v.getFloat32(i*4,true);return o;}
+ const q=b64(t.q),sv=new DataView(b64(t.scale).buffer),rows=t.shape[0],cols=n/rows,o=new Float32Array(n);
+ for(let r=0;r<rows;r++){const s=sv.getFloat32(r*4,true);for(let j=0;j<cols;j++)o[r*cols+j]=((q[r*cols+j]<<24)>>24)*s;}
+ return o;
+}
+function load(file){
+ if(!file||file.schema!=='second-syntax-llm/local-seq2seq-v1')throw new Error('모델 형식이 다름');
+ const c=file.config,T=n=>{if(!file.tensors[n])throw new Error('없는 무게 '+n);return tensor(file.tensors[n]);};
+ const lin=n=>({w:T(n+'.weight'),b:T(n+'.bias')}),att=n=>({q:lin(n+'.q'),k:lin(n+'.k'),v:lin(n+'.v'),o:lin(n+'.o')});
+ return{c,src:new Map(file.srcVocab.map((ch,i)=>[ch,i+4])),tgt:file.tgtVocab,V:file.tgtVocab.length+4,
+  srcEmb:T('src_emb.weight'),tgtEmb:T('tgt_emb.weight'),srcPos:T('src_pos.weight'),tgtPos:T('tgt_pos.weight'),
+  enc:Array.from({length:c.encLayers},(_,i)=>({n1:lin(`enc.${i}.n1`),att:att(`enc.${i}.att`),n2:lin(`enc.${i}.n2`),f1:lin(`enc.${i}.f1`),f2:lin(`enc.${i}.f2`)})),
+  dec:Array.from({length:c.decLayers},(_,i)=>({n1:lin(`dec.${i}.n1`),self:att(`dec.${i}.self_att`),n2:lin(`dec.${i}.n2`),cross:att(`dec.${i}.cross`),n3:lin(`dec.${i}.n3`),f1:lin(`dec.${i}.f1`),f2:lin(`dec.${i}.f2`)})),
+  encNorm:lin('enc_norm'),decNorm:lin('dec_norm'),outBias:T('out_bias')};
+}
+// 탐욕 디코딩 — 글과 확신 점수(고른 글자의 로그 확률 평균, 0 이 가장 확실)
+function decode(m,input){
+ const{d,heads,ff}=m.c,dh=d/heads,sc=1/Math.sqrt(dh);
+ const apply=(l,x,n)=>{const k=x.length,y=new Float32Array(n);for(let o=0;o<n;o++){let s=l.b[o];const b=o*k;for(let i=0;i<k;i++)s+=l.w[b+i]*x[i];y[o]=s;}return y;};
+ const norm=(l,x)=>{let mu=0,va=0;for(const a of x)mu+=a;mu/=x.length;for(const a of x)va+=(a-mu)*(a-mu);const inv=1/Math.sqrt(va/x.length+1e-5),y=new Float32Array(x.length);for(let i=0;i<x.length;i++)y[i]=(x[i]-mu)*inv*l.w[i]+l.b[i];return y;};
+ const add=(x,y)=>{for(let i=0;i<x.length;i++)x[i]+=y[i];};
+ const ffn=(L,x)=>{const h=apply(L.f1,x,ff);for(let i=0;i<ff;i++)if(h[i]<0)h[i]=0;return apply(L.f2,h,d);};
+ const attend=(q,K,Vs)=>{const out=new Float32Array(d),w=new Float64Array(K.length);
+  for(let h=0;h<heads;h++){const off=h*dh;let mx=-Infinity;
+   for(let j=0;j<K.length;j++){let s=0;const k=K[j];for(let i=0;i<dh;i++)s+=q[off+i]*k[off+i];w[j]=s*sc;if(w[j]>mx)mx=w[j];}
+   let sum=0;for(let j=0;j<K.length;j++){w[j]=Math.exp(w[j]-mx);sum+=w[j];}
+   for(let j=0;j<Vs.length;j++){const p=w[j]/sum,v=Vs[j];for(let i=0;i<dh;i++)out[off+i]+=p*v[off+i];}}
+  return out;};
+ const row=(A,r)=>A.slice(r*d,(r+1)*d);
+ const ids=Array.from(input).slice(0,m.c.srcMax).map(ch=>m.src.get(ch)??3);
+ if(!ids.length)return{text:'',score:0};
+ let xs=ids.map((id,t)=>{const x=row(m.srcEmb,id);add(x,row(m.srcPos,t));return x;});
+ for(const L of m.enc){
+  const ys=xs.map(x=>norm(L.n1,x)),ks=ys.map(y=>apply(L.att.k,y,d)),vs=ys.map(y=>apply(L.att.v,y,d));
+  xs=xs.map((x,t)=>{const o=Float32Array.from(x);add(o,apply(L.att.o,attend(apply(L.att.q,ys[t],d),ks,vs),d));return o;});
+  for(const x of xs)add(x,ffn(L,norm(L.n2,x)));
+ }
+ const mem=xs.map(x=>norm(m.encNorm,x)),cK=m.dec.map(L=>mem.map(x=>apply(L.cross.k,x,d))),cV=m.dec.map(L=>mem.map(x=>apply(L.cross.v,x,d)));
+ const sK=m.dec.map(()=>[]),sV=m.dec.map(()=>[]);let tok=1,out='',lp=0,steps=0;
+ for(let t=0;t<m.c.tgtMax;t++){
+  const x=row(m.tgtEmb,tok);add(x,row(m.tgtPos,t));
+  m.dec.forEach((L,l)=>{const y=norm(L.n1,x);sK[l].push(apply(L.self.k,y,d));sV[l].push(apply(L.self.v,y,d));
+   add(x,apply(L.self.o,attend(apply(L.self.q,y,d),sK[l],sV[l]),d));
+   add(x,apply(L.cross.o,attend(apply(L.cross.q,norm(L.n2,x),d),cK[l],cV[l]),d));
+   add(x,ffn(L,norm(L.n3,x)));});
+  const h=norm(m.decNorm,x),lg=new Float64Array(m.V);let best=0,bs=-Infinity;
+  for(let v=0;v<m.V;v++){let s=m.outBias[v];const b=v*d;for(let i=0;i<d;i++)s+=m.tgtEmb[b+i]*h[i];lg[v]=s;if(s>bs){bs=s;best=v;}}
+  let sum=0;for(const s of lg)sum+=Math.exp(s-bs);lp+=-Math.log(sum);steps++;
+  if(best===2)break;if(best>=4)out+=m.tgt[best-4];tok=best;
+ }
+ return{text:out,score:steps?lp/steps:0};
+}
+onmessage=async e=>{
+ const{url,id,text}=e.data;
+ try{
+  if(!M){loading=loading||fetch(url).then(r=>{if(!r.ok)throw new Error('모델을 받지 못함 '+r.status);return r.json();}).then(load);M=await loading;}
+  postMessage({id,...decode(M,text)});
+ }catch(err){postMessage({id,error:String(err&&err.message||err)});}
+};
+</script>
+<dialog id="manual-copy" aria-labelledby="manual-title"><h2 id="manual-title">글씨를 길게 눌러 복사해주세요</h2><p id="manual-note">이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.</p><textarea id="manual-text" readonly aria-label="복사할 텍스트"></textarea><img id="manual-img" alt="복사할 수식 그림" hidden><button id="close-dialog" type="button">닫기</button><button id="share-img" type="button" hidden>공유하기</button></dialog>
 <script>
 'use strict';
 // STYLE ENGINE: only ASCII letters and digits are replaced. Other text stays intact.
@@ -458,6 +555,896 @@ const graphemes=text=>{try{return Array.from(new Intl.Segmenter(undefined,{granu
 function bearEars(text){return graphemes(text).map(c=>/[\p{L}\p{N}\p{Extended_Pictographic}]/u.test(c)?'ʕ'+c+'ʔ':c).join('');}
 const BEAR_STYLES=[{id:'bear-crowd',name:'곰 떼',fn:bearCrowd,bear:true},{id:'bear-ears',name:'곰 귀',fn:bearEars}].map((s,i)=>({...s,salt:70001+i*7919}));
 styles.push(...BEAR_STYLES);koStyles.push(...BEAR_STYLES);
+// 수식 탭 (2026-12-02 happy_various "수식을 만들어주는 글씨 뚝딱" → "자연어와 이미지는 빼고 간단히 키보드로 치기 힘든 것부터 해보자").
+// 키보드로 치는 약속(x^2 · a_n · 1/2 · sqrt(x) · pi · <= · +-)을 메신저에 붙는 유니코드 수식으로 바꾼다. 약속은 AsciiMath 의 쉬운 부분을 따랐다.
+// 2026-12-03 부터 한글로 읽은 말(4 곱하기 5 · 루트 4 · 근의 공식)도 받는다 — 아래 '읽는 말'이 먼저 위 약속으로 옮긴다.
+// ^ _ 뒤 한 덩어리(숫자, 아는 낱말, 글자 하나, 괄호 묶음)가 첨자가 되고 괄호 묶음은 괄호를 벗긴다(x^(n+1) → xⁿ⁺¹). / 는 앞뒤 한 덩어리씩 나눈다.
+// 유니코드에 첨자 글자가 없으면(위첨자 q, 아래첨자 y, 화살표 …) ^ _ 를 그대로 남긴다. 페이지 안에서만 돈다 — 서버로 보내지 않는다.
+// 표: 쓰는 말 · 기호 · LaTeX · 종류(v 값 — 분수의 위·아래가 될 수 있음, o 연산자, f 함수 이름 — 기울이지 않음, r 루트 — 뒤 덩어리를 감쌈)
+const mathTable=s=>s.split('|').map(e=>{const [w,u,tex,k]=e.trim().split(' ');return{w,u,tex,k};});
+const MATH_WORD_LIST=mathTable(`alpha α \\alpha v|beta β \\beta v|gamma γ \\gamma v|delta δ \\delta v|epsilon ε \\varepsilon v|zeta ζ \\zeta v|eta η \\eta v|
+ theta θ \\theta v|iota ι \\iota v|kappa κ \\kappa v|lambda λ \\lambda v|mu μ \\mu v|nu ν \\nu v|xi ξ \\xi v|pi π \\pi v|rho ρ \\rho v|sigma σ \\sigma v|
+ tau τ \\tau v|phi φ \\varphi v|chi χ \\chi v|psi ψ \\psi v|omega ω \\omega v|Gamma Γ \\Gamma v|Delta Δ \\Delta v|Theta Θ \\Theta v|Lambda Λ \\Lambda v|
+ Xi Ξ \\Xi v|Pi Π \\Pi v|Sigma Σ \\Sigma v|Phi Φ \\Phi v|Psi Ψ \\Psi v|Omega Ω \\Omega v|inf ∞ \\infty v|infinity ∞ \\infty v|oo ∞ \\infty v|
+ deg ° ^{\\circ} v|partial ∂ \\partial v|nabla ∇ \\nabla v|emptyset ∅ \\emptyset v|hbar ℏ \\hbar v|RR ℝ \\mathbb{R} v|NN ℕ \\mathbb{N} v|ZZ ℤ \\mathbb{Z} v|
+ QQ ℚ \\mathbb{Q} v|CC ℂ \\mathbb{C} v|sum ∑ \\sum o|prod ∏ \\prod o|int ∫ \\int o|iint ∬ \\iint o|oint ∮ \\oint o|in ∈ \\in o|notin ∉ \\notin o|
+ subset ⊂ \\subset o|subseteq ⊆ \\subseteq o|supset ⊃ \\supset o|cup ∪ \\cup o|cap ∩ \\cap o|forall ∀ \\forall o|exists ∃ \\exists o|therefore ∴ \\therefore o|
+ because ∵ \\because o|triangle △ \\triangle v|angle ∠ \\angle o|perp ⊥ \\perp o|parallel ∥ \\parallel o|cdot · \\cdot o|times × \\times o|div ÷ \\div o|approx ≈ \\approx o|equiv ≡ \\equiv o|
+ prop ∝ \\propto o|neq ≠ \\ne o|leq ≤ \\le o|geq ≥ \\ge o|sqrt √ \\sqrt r|cbrt ∛ \\sqrt[3] r|
+ sin sin \\sin f|cos cos \\cos f|tan tan \\tan f|sec sec \\sec f|csc csc \\csc f|cot cot \\cot f|sinh sinh \\sinh f|cosh cosh \\cosh f|tanh tanh \\tanh f|
+ arcsin arcsin \\arcsin f|arccos arccos \\arccos f|arctan arctan \\arctan f|log log \\log f|ln ln \\ln f|exp exp \\exp f|lim lim \\lim f|max max \\max f|
+ min min \\min f|det det \\det f|gcd gcd \\gcd f|lcm lcm \\operatorname{lcm} f|mod mod \\bmod f|
+ KL KL \\operatorname{KL} f|softmax softmax \\operatorname{softmax} f|argmax argmax \\operatorname{argmax} f|argmin argmin \\operatorname{argmin} f|
+ Var Var \\operatorname{Var} f|Cov Cov \\operatorname{Cov} f|
+ cc script \\mathcal m|bb serif-bold \\mathbf m|bbb double-struck \\mathbb m|tt monospace \\mathtt m|fr fraktur \\mathfrak m|sf none \\mathsf m|text none \\text m|ce none \\ce m|
+ vec - \\vec a|hat - \\hat a|bar - \\bar a|dot - \\dot a|ddot - \\ddot a|tilde - \\tilde a|iiint ∭ \\iiint o`);
+// a: 글자 위 표시 — 뒤에 괄호가 올 때만(bar(x) → x̄, hat(y) → ŷ, vec(v) → v⃗). ce(…): 화학식(MathJax mhchem) — ce(2H2 + O2 -> 2H2O) (2026-12-03 공식집)
+const MATH_ACC={vec:0x20D7,hat:0x302,bar:0x304,dot:0x307,ddot:0x308,tilde:0x303};
+// 화학식 글자판: 원소 뒤 숫자는 아래첨자, 이온 전하(H+ · OH- · SO4^2-)는 위첨자, -> <=> 는 화살표
+function chemText(v){
+ const sub=s=>Array.from(s,c=>MATH_SUB.to.get(c)||c).join(''),sup=s=>Array.from(s,c=>MATH_SUP.to.get(c)||c).join('');
+ return v.replace(/<=>/g,'⇌').replace(/->/g,'→').replace(/<-/g,'←')
+  .replace(/\^(\d*[+-])/g,(_,c)=>sup(c)).replace(/([A-Za-z\])])([+-])(?=\s|$|[\])])/g,(_,a,c)=>a+sup(c))
+  .replace(/([A-Za-z)\]])(\d+)/g,(_,a,d)=>a+sub(d));
+}
+// m: 글꼴 바꾸기 — 뒤에 괄호가 올 때만(cc(L) → ℒ, bb(a) → 굵은 a). 논문 수식(2026-12-03 happy_various 그림: ℒ_global · KL · 굵은 벡터 a · 행렬 C)
+// 기호로 치는 것 — 긴 것부터 맞춘다(<=> 가 <= 보다 먼저). - 는 빼기 기호(−)가 된다.
+const MATH_OP_LIST=mathTable(`<=> ⇔ \\Leftrightarrow o|<-> ↔ \\leftrightarrow o|... … \\dots v|<= ≤ \\le o|>= ≥ \\ge o|!= ≠ \\ne o|=> ⇒ \\Rightarrow o|
+ -> → \\to o|+- ± \\pm o|-+ ∓ \\mp o|~= ≈ \\approx o|~~ ≈ \\approx o|<< ≪ \\ll o|>> ≫ \\gg o|* × \\times o|- − - o`);
+const MATH_WORDS=new Map(MATH_WORD_LIST.map(e=>[e.w,e])),MATH_OPS=new Map(MATH_OP_LIST.map(e=>[e.w,e]));
+const MATH_WORD_MAX=Math.max(...MATH_WORD_LIST.map(e=>e.w.length));
+// 이미 기호로 넣은 것(위 단추, 붙여 넣은 π·√·≤)도 같은 뜻으로 읽는다 — LaTeX 칸이 \pi·\sqrt 로 쓰게.
+const MATH_UNI=new Map();for(const e of [...MATH_OP_LIST,...MATH_WORD_LIST])if(e.k!=='f'&&e.k!=='m'&&e.k!=='a'&&Array.from(e.u).length===1&&!MATH_UNI.has(e.u))MATH_UNI.set(e.u,e);
+MATH_UNI.set('∜',{w:'∜',u:'∜',tex:'\\sqrt[4]',k:'r'});
+// 위·아래첨자로 쓸 수 있는 글자 (유니코드에 있는 것만)
+const mathScript=(from,to)=>{const a=Array.from(from),b=Array.from(to),m=new Map(a.map((c,i)=>[c,b[i]])),back=new Map();a.forEach((c,i)=>{if(!back.has(b[i]))back.set(b[i],c);});return{to:m,back};};
+const MATH_SUP=mathScript('0123456789+-−=()abcdefghijklmnoprstuvwxyzABDEGHIJKLMNOPRTUVWαβγδεθιφχ','⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖʳˢᵗᵘᵛʷˣʸᶻᴬᴮᴰᴱᴳᴴᴵᴶᴷᴸᴹᴺᴼᴾᴿᵀᵁⱽᵂᵅᵝᵞᵟᵋᶿᶥᵠᵡ');
+const MATH_SUB=mathScript('0123456789+-−=()aehijklmnoprstuvxβγρφχ','₀₁₂₃₄₅₆₇₈₉₊₋₋₌₍₎ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓᵦᵧᵨᵩᵪ');
+const MATH_VULGAR={'1/2':'½','1/3':'⅓','2/3':'⅔','1/4':'¼','3/4':'¾','1/5':'⅕','2/5':'⅖','3/5':'⅗','4/5':'⅘','1/6':'⅙','5/6':'⅚','1/7':'⅐','1/8':'⅛','3/8':'⅜','5/8':'⅝','7/8':'⅞','1/9':'⅑','1/10':'⅒'};
+const MATH_OPEN={'(':')','[':']','{':'}'};
+// 읽기: 글 → 마디 목록. 마디 k: raw(그대로) num var(글자 하나) fn sym grp(괄호) seq(괄호 벗긴 묶음) sup sub frac root
+function mathParse(src){
+ const cs=Array.from(src);let i=0;
+ const isDigit=c=>c>='0'&&c<='9',isLetter=c=>!!c&&/^[A-Za-z]$/.test(c);
+ const symNode=e=>({k:'sym',u:e.u,tex:e.tex,val:e.k==='v'});
+ function op(){for(const len of [3,2,1]){const s=cs.slice(i,i+len);if(s.length===len&&MATH_OPS.has(s.join('')))return MATH_OPS.get(s.join(''));}return null;}
+ function word(at=i){let end=at;while(isLetter(cs[end]))end++;for(let len=Math.min(end-at,MATH_WORD_MAX);len>=2;len--){const e=MATH_WORDS.get(cs.slice(at,at+len).join(''));if(e&&((e.k!=='m'&&e.k!=='a')||cs[at+len]==='('))return e;}return null;}
+ // 괄호 안을 그대로 — text(…) · ce(…) 는 수식으로 읽지 않는다. 안쪽 괄호 짝도 센다
+ function rawArg(){if(cs[i]!=='(')return null;let d=0,j=i;for(;j<cs.length;j++){if(cs[j]==='(')d++;else if(cs[j]===')'&&--d===0)break;}if(j>=cs.length)return null;const v=cs.slice(i+1,j).join('');i=j+1;return v;}
+ function entry(e){
+  if(e.k==='r')return{k:'root',u:e.u,tex:e.tex,a:arg(true)||{k:'seq',kids:[]}};
+  if(e.w==='text'||e.w==='ce'){const v=rawArg();if(v!==null)return{k:e.w==='ce'?'chem':'text',v};}
+  if(e.k==='m')return{k:'font',st:e.u,tex:e.tex,a:arg(true)||{k:'seq',kids:[]}};
+  if(e.k==='a')return{k:'acc',w:e.w,tex:e.tex,a:arg(true)||{k:'seq',kids:[]}};
+  return e.k==='f'?{k:'fn',v:e.w,tex:e.tex}:symNode(e);
+ }
+ // 행렬 (2026-12-03 happy_various 그림 "이러한 행렬곱도") — AsciiMath [[a,b],[c,d]] 와 MATLAB [a b; c d](칸은 쉼표, 없으면 띄어쓰기). 닫히지 않았으면(치는 중) 괄호 그대로
+ function matrix(o,r){
+  if(!r.closed)return null;
+  const sp=x=>x.k==='raw'&&x.v===' ';
+  const cut=(kids,sep)=>{const out=[[]];for(const x of kids){if(x.k==='raw'&&x.v===sep)out.push([]);else out[out.length-1].push(x);}return out;};
+  const cell=kids=>{let a=0,b=kids.length;while(a<b&&sp(kids[a]))a++;while(b>a&&sp(kids[b-1]))b--;return{k:'seq',kids:kids.slice(a,b)};};
+  const mat=rows=>({k:'mat',o,c:MATH_OPEN[o],rows});
+  const parts=cut(r.kids,',').map(p=>p.filter(x=>!sp(x)));
+  if(parts.every(p=>p.length===1&&p[0].k==='grp'&&p[0].c&&p[0].o===parts[0][0].o)&&(parts.length>1||(o==='['&&parts[0][0].o==='[')))
+   return mat(parts.map(p=>cut(p[0].kids,',').map(cell)));
+  if(r.kids.some(x=>x.k==='raw'&&x.v===';'))
+   return mat(cut(r.kids,';').map(row=>row.some(x=>x.k==='raw'&&x.v===',')?cut(row,',').map(cell):cut(row,' ').map(cell).filter(x=>x.kids.length)).filter(row=>row.length));
+  return null;
+ }
+ // 글(설명) — 따옴표 "…" 안, 한글, 띄어 쓴 영어 낱말(세 글자 넘고 아는 말이 아닌 것)은 기울이지 않고 글로 둔다(Z_s the logits of the student model)
+ const edge=p=>p<0||p>=cs.length||!/[A-Za-z0-9_^]/.test(cs[p]);
+ const isHanC=c=>!!c&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(c);
+ function plainWord(at,end){
+  const w=cs.slice(at,end).join('');
+  if(w.length<3||!/^[A-Za-z][a-z]+$/.test(w)||MATH_WORDS.has(w))return false;
+  const k=word(at);return !(k&&w.length-k.w.length<=1);   // 2pir · sinx 는 수식
+ }
+ function prose(){
+  if(!isLetter(cs[i])||!edge(i-1))return null;
+  const toks=[];let p=i;
+  while(isLetter(cs[p])){let e=p;while(isLetter(cs[e]))e++;if(!edge(e)&&cs[e]!=='(')break;
+   const w=cs.slice(p,e).join('');toks.push({end:e,prose:plainWord(p,e),short:w.length<=2&&/^[a-z]+$/.test(w)&&!MATH_WORDS.has(w)});
+   if(cs[e]!==' '||!isLetter(cs[e+1]))break;p=e+1;}
+  let n=0;while(n<toks.length&&(toks[n].prose||(toks[n].short&&toks[n+1]&&toks[n+1].prose)))n++;
+  if(!n)return null;
+  const v=cs.slice(i,toks[n-1].end).join('');i=toks[n-1].end;return{k:'text',v,prose:true};
+ }
+ function atom(){
+  const c=cs[i];if(c===undefined)return null;
+  if(MATH_OPEN[c]){i++;const r=seq(MATH_OPEN[c]);return matrix(c,r)||{k:'grp',o:c,c:r.closed?MATH_OPEN[c]:'',kids:r.kids};}
+  if(isDigit(c)||(c==='.'&&isDigit(cs[i+1]))){let v='';while(isDigit(cs[i])||(cs[i]==='.'&&isDigit(cs[i+1])))v+=cs[i++];return{k:'num',v};}
+  if(isLetter(c)){const e=word();if(e){i+=e.w.length;return entry(e);}i++;return{k:'var',v:c};}
+  const e=MATH_UNI.get(c);if(e&&e.k!=='o'){i++;return entry(e);}
+  return null;
+ }
+ // ^ _ √ 뒤 한 덩어리 — 괄호 묶음은 괄호를 벗기고, 앞의 +·−는 같이 가져간다(x^-1 → x⁻¹)
+ function arg(skipSpace){
+  if(skipSpace)while(cs[i]===' ')i++;
+  const c=cs[i];
+  if(MATH_OPEN[c]){i++;return{k:'seq',kids:seq(MATH_OPEN[c]).kids};}
+  if((c==='-'||c==='+'||c==='−')&&!'>+-'.includes(cs[i+1]||'>')){const save=i++,a=atom();if(a)return{k:'seq',kids:[c==='+'?{k:'raw',v:'+'}:symNode(MATH_OPS.get('-')),a]};i=save;return null;}
+  // 첨자 낱말 — 세 글자 넘거나 대문자 둘 넘으면 한 덩어리 글로(L_global · L_CE · ^hardDistill)
+  if(!skipSpace&&isLetter(c)&&!word()){let e=i;while(isLetter(cs[e]))e++;const w=cs.slice(i,e).join('');if(w.length>=3||/^[A-Z]{2,}$/.test(w)){i=e;return{k:'text',v:w};}}
+  return atom();
+ }
+ // 분모: 한 덩어리와 거기 붙은 첨자(1/x^2)
+ function operand(){
+  const a=arg(true);if(!a)return null;const kids=[a];
+  while(cs[i]==='^'||cs[i]==='_'){const k=cs[i]==='^'?'sup':'sub';i++;const s=arg();if(!s){i--;break;}kids.push({k,a:s});}
+  return kids.length===1?a:{k:'seq',kids};
+ }
+ const isOperand=n=>['num','var','grp','root','frac','seq','font','mat','acc','chem'].includes(n.k)||(n.k==='sym'&&n.val)||(n.k==='raw'&&/[\p{L}\p{N}]/u.test(n.v));
+ // 분자: 바로 앞 덩어리와 거기 붙은 첨자(x^2/2) — 사이 띄어쓰기는 지운다
+ function popOperand(out){
+  let j=out.length;while(j>0&&out[j-1].k==='raw'&&out[j-1].v===' ')j--;
+  let s=j;while(s>0&&(out[s-1].k==='sup'||out[s-1].k==='sub'))s--;
+  if(s===0||!isOperand(out[s-1]))return null;
+  const kids=out.slice(s-1,j);out.length=s-1;
+  const n=kids.length===1?kids[0]:{k:'seq',kids};
+  return n.k==='grp'?{k:'seq',kids:n.kids}:n;
+ }
+ function seq(close){
+  const out=[];
+  while(i<cs.length){
+   const c=cs[i];
+   if(close&&c===close){i++;return{kids:out,closed:true};}
+   if(c==='^'||c==='_'){i++;const a=arg();out.push(a?{k:c==='^'?'sup':'sub',a}:{k:'raw',v:c});continue;}
+   if(c==='/'){
+    const at=i,before=out.slice(),n=popOperand(out);
+    if(n){i++;const d=operand();if(d){out.push({k:'frac',n,d});continue;}i=at;out.splice(0,out.length,...before);}   // 분모가 아직 없으면(치는 중) / 를 그대로
+    i++;out.push({k:'raw',v:'/'});continue;
+   }
+   if(MATH_SUP.back.has(c)||MATH_SUB.back.has(c)){const t=MATH_SUP.back.has(c)?MATH_SUP:MATH_SUB;let s='';while(i<cs.length&&t.back.has(cs[i]))s+=t.back.get(cs[i++]);out.push({k:t===MATH_SUP?'sup':'sub',a:{k:'seq',kids:mathParse(s)}});continue;}
+   if(c==='"'){const j=cs.indexOf('"',i+1);if(j>i){out.push({k:'text',v:cs.slice(i+1,j).join('')});i=j+1;continue;}}
+   if(isHanC(c)){let j=i;while(isHanC(cs[j])||(cs[j]===' '&&isHanC(cs[j+1])))j++;out.push({k:'text',v:cs.slice(i,j).join('')});i=j;continue;}
+   const t=prose();if(t){out.push(t);continue;}
+   const o=op();if(o){i+=Array.from(o.w).length;out.push(symNode(o));continue;}
+   if(MATH_UNI.has(c)&&MATH_UNI.get(c).k==='o'){i++;out.push(symNode(MATH_UNI.get(c)));continue;}
+   const a=atom();if(a){out.push(a);continue;}
+   out.push({k:'raw',v:c});i++;
+  }
+  return{kids:out,closed:false};
+ }
+ return seq('').kids;
+}
+// 읽는 말 (2026-12-03 happy_various "말로 표현하는 것이 더 나을 것 같아 … 4 곱하기 5 … 루트 4 … 근의 공식 … E는 MC 스퀘어 … AI가 필요 없고 그냥 읽는 그대로").
+// 한글로 읽은 말을 위의 약속(x^2 · 1/2 · √)으로 옮긴 뒤 같은 길로 보낸다. AI 없이 표만 본다 — 숫자는 숫자로 쓴다. 페이지 안에서만 돈다.
+// 한글 덩어리는 표의 말로 끝까지 읽힐 때만 바꾼다(사과 → 그대로). 표의 _ 는 띄어도 붙여도 되는 자리(근의_공식).
+// 종류: t 값 · l 글자 이름 · b 사이 기호(앞뒤 한 칸) · e 은/는(= 이 되거나 뒤의 비교에 자리를 내준다) · c 뒤에서 읽는 비교(x는 3보다 크다 → x > 3) · s 가
+//  p 앞 덩어리에 붙는 것(제곱) · r 뒤 덩어리에 붙는 것(루트) · q 앞 덩어리를 감싸는 루트 · f 함수 이름 · g 범위를 받는 기호(1부터 n까지) · m 마이너스 · d 도 · n 이름으로 부르는 공식
+//  F 분의 · P 의 · W 승 · A 부터 · Z 까지 · L 로 갈 때 · D 점 · U 대문자 · V 절댓값 — 자리를 보고 푼다. 못 풀면 쓴 글 그대로 둔다
+const speakTable=s=>s.split('|').flatMap(e=>{const [ws,v,k]=e.trim().split(' ');return ws.split(',').map(w=>[w,{v,k}]);});
+const SPEAK=new Map(speakTable(`더하기,플러스 + b|빼기 - b|마이너스 - m|곱하기,곱 × b|나누기 ÷ b|플러스_마이너스 ± b|는,은 = e|이퀄,등호 = b|약,대략 ≈ b|
+ 같다,와_같다,과_같다 = c|같지_않다,와_같지_않다,과_같지_않다 ≠ c|보다_크다,초과 > c|보다_작다,미만 < c|크거나_같다,보다_크거나_같다,이상 ≥ c|
+ 작거나_같다,보다_작거나_같다,이하 ≤ c|의_원소,에_속한다 ∈ c|가 가 s|제곱,스퀘어 ^2 p|세제곱,큐브 ^3 p|네제곱 ^4 p|팩토리얼 ! p|퍼센트,프로 % p|도 ° d|
+ 루트,제곱근,스퀘어_루트 √ r|세제곱근 ∛ r|네제곱근 ∜ r|의_제곱근 √ q|의_세제곱근 ∛ q|각 ∠ r|삼각형 △ r|사인 sin f|코사인 cos f|탄젠트 tan f|로그 log f|
+ 자연로그 ln f|리미트,극한 lim f|시그마 ∑ g|적분,인테그랄 ∫ g|분의 / F|의 의 P|승 승 W|부터,에서 부터 A|까지 까지 Z|으로_갈_때,로_갈_때 → L|점 . D|
+ 이다,입니다,이에요,예요,이야,야,이죠,죠,다,요,임,이었다,였다 - z|이고,이며,이면 , a|합,총합 합 H|
+ 대문자 대문자 U|필기체 cc C|굵은,볼드 bb C|절댓값,절대값 abs V|괄호_열고,괄호_열기,여는_괄호 ( (|괄호_닫고,괄호_닫기,닫는_괄호 ) )|화살표 → b|따라서,그러므로 ∴ b|왜냐하면 ∵ b|
+ 수직 ⊥ b|평행 ∥ b|교집합 ∩ b|합집합 ∪ b|부분집합 ⊂ b|공집합 ∅ t|무한대,무한 ∞ t|파이,원주율 π t|알파 α t|베타 β t|감마 γ t|델타 Δ t|소문자_델타 δ t|
+ 엡실론,입실론 ε t|제타 ζ t|에타 η t|세타,쎄타 θ t|카파 κ t|람다 λ t|뮤 μ t|뉴 ν t|소문자_시그마 σ t|타우 τ t|카이 χ t|프사이 ψ t|오메가 ω t|
+ 대문자_오메가,옴 Ω t|에이 a l|비 b l|씨 c l|디 d l|이 e l|에프 f l|지 g l|에이치 h l|아이 i l|제이 j l|케이 k l|엘 l l|엠 m l|엔 n l|오 o l|피 p l|
+ 큐 q l|알 r l|에스 s l|티 t l|유 u l|브이 v l|더블유 w l|엑스 x l|와이 y l|제트 z l`));
+// 이름으로 부르는 공식
+const MATH_NAMED={'근의_공식':'x = (-b +- sqrt(b^2-4ac))/(2a)','피타고라스_정리,피타고라스의_정리':'a^2 + b^2 = c^2','이차방정식':'ax^2 + bx + c = 0','판별식':'D = b^2 - 4ac',
+ '원의_넓이,원_넓이':'S = pir^2','원의_둘레,원_둘레':'l = 2pir','구의_부피':'V = 4/3 pir^3','구의_겉넓이':'S = 4pir^2','삼각형의_넓이':'S = 1/2 ah',
+ '곱셈_공식':'(a+b)^2 = a^2 + 2ab + b^2','등차수열':'a_n = a_1 + (n-1)d','등비수열':'a_n = a_1 r^(n-1)','오일러_공식,오일러_등식':'e^(ipi) + 1 = 0',
+ '질량_에너지,질량_에너지_등가':'E = mc^2','뉴턴의_운동_법칙,운동_법칙,가속도의_법칙':'F = ma','옴의_법칙':'V = IR','이상기체,이상기체_방정식':'PV = nRT'};
+for(const [ws,v] of Object.entries(MATH_NAMED))for(const w of ws.split(','))SPEAK.set(w,{v,k:'n'});
+// 읽어서 나온 것이 널리 쓰는 모양과 대소문자만 다르면 그 모양으로 (E는 MC 스퀘어 · 이는 엠씨 제곱 → E = mc²)
+const MATH_FAMOUS={'e=mc^2':'E = mc^2','f=ma':'F = ma','v=ir':'V = IR','pv=nrt':'PV = nRT'};
+const SPEAK_FLIP={'≥':'≤','≤':'≥','>':'<','<':'>'},SPEAK_FN='sin|cos|tan|log|ln';
+const SPEAK_AT=new Map();for(const e of [...SPEAK].sort((a,b)=>b[0].length-a[0].length)){const c=e[0][0];if(!SPEAK_AT.has(c))SPEAK_AT.set(c,[]);SPEAK_AT.get(c).push(e);}
+const isHan=c=>!!c&&c>='가'&&c<='힣';
+// 글 → 조각. a 쓴 그대로(숫자·영문·기호) · x 못 읽은 한글 · ' ' 띄어쓰기 · 그 밖은 표의 종류. 긴 말부터 맞춰 보고, 덩어리가 중간에 막히면 더 짧은 말로 다시 읽는다
+function speakItems(text){
+ const cs=Array.from(text),items=[],memo=new Map();
+ const match=(p,w)=>{for(const c of w){if(c==='_'){while(cs[p]===' ')p++;}else if(cs[p++]!==c)return -1;}return p;};
+ function read(p){
+  if(memo.has(p))return memo.get(p);
+  let r=null;
+  for(const [w,e] of SPEAK_AT.get(cs[p])||[]){
+   const end=match(p,w);if(end<0)continue;
+   const rest=isHan(cs[end])?read(end):{items:[],end};
+   if(rest){r={items:[{...e,w:cs.slice(p,end).join('')},...rest.items],end:rest.end};break;}
+  }
+  memo.set(p,r);return r;
+ }
+ for(let i=0;i<cs.length;){
+  let j=i;
+  if(isHan(cs[i])){const r=read(i);if(r){for(const x of r.items)items.push({...x,g:i});i=r.end;continue;}while(isHan(cs[j]))j++;items.push({k:'x',v:cs.slice(i,j).join('')});}
+  else if(cs[i]===' '){j++;items.push({k:' ',v:' '});}
+  else{while(j<cs.length&&cs[j]!==' '&&!isHan(cs[j]))j++;items.push({k:'a',v:cs.slice(i,j).join('')});}
+  i=j;
+ }
+ return items;
+}
+// 띄어쓰기 없는 한 덩어리 — s 의 끝(dir<0)이나 처음(dir>0)에서. 괄호 안의 띄어쓰기는 넘어간다
+function speakChunk(s,dir){
+ const open=dir>0?'([{':')]}',close=dir>0?')]}':'([{';let d=0,i=dir>0?0:s.length-1;
+ for(;i>=0&&i<s.length;i+=dir){const c=s[i];if(open.includes(c))d++;else if(close.includes(c)){if(--d<0)break;}else if((c===' '&&!d)||(c>='\uE000'&&c<='\uE002'))break;}
+ return dir>0?s.slice(0,i):s.slice(i+1);
+}
+// 이미 괄호 한 쌍으로 다 감싼 것(괄호 열고 … 닫고로 말한 분자)은 한 번 더 감싸지 않는다(QA TEXT-006 예시가 \frac{(…)} 로 그려졌다)
+const speakWrapped=s=>{if(s[0]!=='(')return false;let d=0;for(let i=0;i<s.length;i++){if(s[i]==='(')d++;else if(s[i]===')'&&--d===0)return i===s.length-1;}return false;};
+const speakWrap=s=>/^(\d+(\.\d+)?|\p{L})$/u.test(s)||speakWrapped(s)?s:'('+s+')';
+// 조각 → 위의 약속으로 쓴 글
+function speakText(list){
+ // 문장으로 읽은 것(2026-12-03 happy_various "a의 제곱 더하기 b의 제곱은 c의 제곱이다. … 이런식으로 읽은 것을 수식화로") — 끝말(이다 · 입니다 · 이에요)은 뺀다
+ const it=list.filter(x=>x.k!=='z');
+ // 쓴 글로 되돌리기 — 같이 읽은 옆의 글자 이름도 되돌린다(지도 → g도 가 아니라 지도)
+ const raw=i=>{const g=it[i].g;for(const d of [-1,1])for(let j=i+d;it[j]&&it[j].k==='l'&&it[j].g===g;j+=d)it[j]={k:'x',v:it[j].w};it[i]={k:'x',v:it[i].w};};
+ const near=(i,d)=>{do i+=d;while(it[i]&&it[i].k===' ');return i;};
+ const ends=x=>!!x&&('tlp)'.includes(x.k)||(x.k==='a'&&/[\p{L}\p{N})\]}]$/u.test(x.v)));
+ const starts=x=>!!x&&('tlr(V'.includes(x.k)||(x.k==='a'&&/^[\p{L}(\[{√∛∜]/u.test(x.v)));
+ const part=(s,e)=>speakText(it.slice(s,e)).replace(/ /g,'');
+ // 이름 붙은 공식이 은/는 앞에 오면 그 공식의 왼쪽만(원의 넓이는 파이 r 제곱 → S = πr²)
+ for(let i=0;i<it.length;i++)if(it[i].k==='n'){const j=near(i,1);if(it[j]&&it[j].k==='e'){const lhs=it[i].v.split('=')[0].trim();if(lhs)it[i]={k:'l',v:lhs,w:it[i].w};}}
+ // 1부터 n까지 k의 합 → ∑_(k=1)^(n) k — 더하는 글자는 합 앞의 글자 하나(없으면 k)
+ for(let h=0;h<it.length;h++){
+  if(it[h].k!=='H')continue;
+  let z=h-1;while(z>=0&&it[z].k!=='Z')z--;let a=z-1;while(a>=0&&it[a].k!=='A')a--;
+  const lo=near(a,-1);if(z<0||a<0||!it[lo]||!'atl'.includes(it[lo].k))continue;
+  const p=near(h,-1),end=it[p]&&it[p].k==='P'?p:h,body=it.slice(z+1,end);
+  const idx=(body.find(x=>'al'.includes(x.k)&&/^[a-z]$/.test(x.v))||{v:'k'}).v;
+  it.splice(lo,h-lo+1,{k:'f',v:'sum_('+idx+'='+it[lo].v+')^('+part(a+1,z)+')'},{k:' ',v:' '},...body);h=lo;
+ }
+ // 사인 세타의 제곱 → sin^2 θ — 삼각함수 값 전체의 제곱이지 각의 제곱이 아니다(QA TEXT-007). p: '의' 자리, q: 제곱 낱말 자리. 바꿨으면 true
+ const fnPow=(p,q)=>{const a=near(p,-1),f=a>=0?near(a,-1):-1;
+  if(!it[f]||it[f].k!=='f'||!/^(sin|cos|tan|sec|csc|cot)$/.test(it[f].v)||!'atl'.includes(it[a].k)||/[()]/.test(it[a].v))return false;   // (사인 x)의 제곱 은 그대로 (sin x)²
+  it[f]={...it[f],v:it[f].v+it[q].v};it.splice(p,q-p+1);return true;};
+ // 대문자 에이 → A · 3점 14 → 3.14 · x의 3제곱 · 2의 n승 · 10의 마이너스 3승 → ^(…)
+ for(let i=0;i<it.length;i++){
+  const x=it[i],k=x.k;
+  if(k==='U'||k==='C'){   // 대문자 에이 → A · 필기체 엘 → cc(L) → ℒ · 굵은 에이 → bb(a)
+   const j=near(i,1),n=it[j];
+   if(n&&(n.k==='l'||(n.k==='a'&&/^[A-Za-z]/.test(n.v)))){const ch=n.k==='l'?n.v:n.v[0],rest=n.k==='l'?'':n.v.slice(1);
+    it.splice(i,j-i+1,{...n,v:k==='U'?ch.toUpperCase()+rest:x.v+'('+(x.v==='cc'?ch.toUpperCase():ch)+')'+rest});}
+  }
+  else if(k==='D'){const a=it[i-1],j=it[i+1]&&it[i+1].k===' '?i+2:i+1,b=it[j];if(a&&a.k==='a'&&/\d$/.test(a.v)&&b&&b.k==='a'&&/^\d/.test(b.v)){it.splice(i-1,j-i+2,{k:'a',v:a.v+'.'+b.v});i--;}}
+  else if(k==='P'){const j=near(i,1);if(it[j]&&it[j].k==='p'&&it[j].w!=='제곱'){if(!(/^\^\d$/.test(it[j].v)&&fnPow(i,j)))it.splice(i,1);i--;}}   // 사인 세타의 세제곱 → sin^3 θ
+  else if(k==='W'||x.w==='제곱'){
+   let j=i-1,n=0;while(j>=0&&n<4&&' atlm'.includes(it[j].k)){if(it[j].k!==' ')n++;j--;}
+   const has=j>=0&&it[j].k==='P',s=has?j:i-1;
+   const mid=has?it.slice(j+1,i).filter(y=>y.k!==' '):k==='W'&&i&&'atl'.includes(it[i-1].k)?[it[i-1]]:[];
+   if(mid.length){it.splice(s,i-s+1,{k:'p',v:'^('+mid.map(y=>y.k==='m'?'-':y.v).join('')+')'});i=s;}
+   else if(has){if(fnPow(j,i))i=j-1;else{it.splice(j,1);i--;}}   // x의 제곱 · 사인 세타의 제곱 → sin^2 θ
+  }
+ }
+ // 시그마 k는 1부터 n까지 → ∑_(k=1)^(n) · 리미트 x가 0으로 갈 때 → lim_(x->0) · 로그 2의 8 → log_(2) 8
+ for(let i=0;i<it.length;i++){
+  const x=it[i];
+  if(x.v==='log'){const a=near(i,1);if(it[a]&&'atl'.includes(it[a].k)&&it[a+1]&&it[a+1].k==='P')it.splice(i,a-i+2,{k:'f',v:'log_('+it[a].v+')'});continue;}
+  if(x.k!=='g'&&x.v!=='lim')continue;
+  let z=i+1;while(it[z]&&!'gfZL'.includes(it[z].k))z++;
+  if(!it[z]||it[z].k!==(x.k==='g'?'Z':'L'))continue;
+  if(x.k==='g'){let a=i+1;while(a<z&&it[a].k!=='A')a++;const lo=a<z?part(i+1,a):'',hi=part(a<z?a+1:i+1,z);it.splice(i,z-i+1,{k:'g',v:x.v+(lo&&'_('+lo+')')+(hi&&'^('+hi+')')});}
+  else{let s=i+1;while(s<z&&it[s].k!=='s'&&it[s].w!=='이')s++;if(s<z)it.splice(i,z-i+1,{k:'f',v:'lim_('+part(i+1,s)+'->'+part(s+1,z)+')'});}
+ }
+ // x는 3보다 크다 → x > 3 — 비교가 앞의 은/는/이/가 자리로 간다. 그런 자리가 없으면 제자리에
+ for(let i=0;i<it.length;i++){
+  if(it[i].k!=='c')continue;
+  const v=it[i].v;let j=i-1,s=i;while(s&&it[s-1].k===' ')s--;
+  while(j>=0&&!'es'.includes(it[j].k)&&!it[j].sub&&!(it[j].w==='이'&&j&&'atl'.includes(it[j-1].k)))j--;
+  if(j>=0&&!it[j].sub){it[j]={k:'b',v,sub:true};it.splice(s,i-s+1);i=s-1;continue;}
+  if(j>=0&&SPEAK_FLIP[v]&&SPEAK_FLIP[it[j].v]){   // x는 3 이상 5 이하 → 3 ≤ x ≤ 5
+   let m=j+1,a=j;while(it[m].k===' ')m++;let e=m;while(e<s&&it[e].k!==' ')e++;let c=e;while(c<s&&it[c].k===' ')c++;
+   while(a&&it[a-1].k!=='b')a--;while(it[a].k===' ')a++;
+   if(c<s){const seg=[...it.slice(m,e),{k:'b',v:SPEAK_FLIP[it[j].v]},...it.slice(a,j),{k:'b',v},...it.slice(c,s)];it.splice(a,i-a+1,...seg);i=a+seg.length-1;continue;}
+  }
+  let a=s;while(a&&!' b'.includes(it[a-1].k))a--;   // 앞에 은/는이 없으면 비교할 값 앞으로 (3 이상 → ≥ 3)
+  it.splice(s,i-s+1);it.splice(a,0,{k:'b',v});i=a;
+ }
+ // 자리가 맞지 않은 말은 쓴 글로 되돌린다
+ for(let i=0;i<it.length;i++){
+  const x=it[i],k=x.k,p=it[near(i,-1)],n=it[near(i,1)];
+  if(k==='e'){if(n&&n.k==='b'&&n.v==='≈'){it.splice(i,1);i--;}else it[i]={k:'b',v:'='};}   // 파이는 약 3.14 → π ≈ 3.14
+  else if('sPWAZLDUCH'.includes(k))raw(i);
+  else if(k==='d'){if(p&&p.k==='a'&&/\d$/.test(p.v))it[i]={k:'p',v:'°'};else raw(i);}
+  else if(k==='r'&&'∠△'.includes(x.v)&&!(n&&(n.k==='l'||(n.k==='a'&&/^[A-Za-z]/.test(n.v)))))raw(i);
+  else if(k==='m')it[i]={k:ends(p)?'b':'r',v:'-'};   // 앞에 값이 있으면 빼기, 없으면 음수
+ }
+ // 붙이기: 읽는 말 사이의 띄어쓰기는 뜻이 없다 — 사이 기호는 앞뒤 한 칸, 붙는 것은 붙이고, 읽어서 나온 값끼리는 붙인다(2 파이 r → 2πr). 숫자 앞 띄어쓰기는 둔다
+ let out='',tight=false;
+ it.forEach((x,i)=>{
+  const k=x.k,L=it[near(i,-1)],R=it[near(i,1)];
+  if(k===' '){
+   if((L&&'bfgr(FV'.includes(L.k))||(R&&'bfgp)Fq'.includes(R.k))||(ends(L)&&starts(R)&&(L.k!=='a'||R.k!=='a')&&!(L.k==='p'&&R.k==='a')))return;
+   out+=' ';return;
+  }
+  if(k==='b')out+=(out&&!out.endsWith(' ')?' ':'')+x.v+(R?' ':'');
+  else if(k==='f'||k==='g')out+=(out&&!tight&&!/[ ([{]$/.test(out)?' ':'')+x.v+(R&&!'bp)('.includes(R.k)&&!(R.k==='a'&&/^[(^_]/.test(R.v))?' ':'');
+  else out+=k==='F'?'\uE000':k==='q'?'\uE001'+x.v:k==='V'?'\uE002':x.v;
+  tight='r(FV'.includes(k);
+ });
+ // 2분의 1 → 1/2 (앞 덩어리가 분모) · 2의 제곱근 → √2 · 절댓값 x → |x|
+ for(let m;(m=/[\uE000-\uE002]/.exec(out));){
+  const A=out.slice(0,m.index),B=out.slice(m.index+1);
+  if(m[0]==='\uE000'){
+   let d=speakChunk(A,-1),n=speakChunk(B,1);   // 함수 이름은 뒤의 값과 한 덩어리 (코사인 세타 분의 사인 세타)
+   if(d){const f=new RegExp('(?:^|[ (])((?:'+SPEAK_FN+') )$').exec(A.slice(0,A.length-d.length));if(f)d=f[1]+d;}
+   if(new RegExp('^('+SPEAK_FN+')$').test(n)&&B[n.length]===' ')n+=' '+speakChunk(B.slice(n.length+1),1);
+   out=d&&n?A.slice(0,A.length-d.length)+speakWrap(n)+'/'+speakWrap(d)+B.slice(n.length):A+'분의'+B;
+  }else if(m[0]==='\uE001'){const a=speakChunk(A,-1);out=A.slice(0,A.length-a.length)+B[0]+(a&&speakWrap(a))+B.slice(1);}
+  else{const a=speakChunk(B,1);out=A+(a?'|'+a.replace(/^\(([^()]*)\)$/,'$1')+'|':'|')+B.slice(a.length);}
+ }
+ return out;
+}
+// 한 줄의 열쇠 — 끝의 마침표를 뺀다. AI 결과도 이 열쇠로 둔다
+const speakKey=line=>line.replace(/[.。!?]+\s*$/,'');
+// 읽는 말 AI 가 쓰는 줄: 열쇠 → 수식 약속. 비어 있으면 규칙만 쓴다. 화면 쪽 speakDone·speakToggle 이 채운다.
+// 규칙이 다 못 읽은 줄(한글이 남은 줄)은 AI 가 확신하면 저절로 들어가고, 규칙이 다 읽은 줄은 사용자가 '바꿔 보기'를 눌렀을 때만 들어간다(QA TEXT-005)
+const SPEAK_AI=new Map();
+// 규칙만으로 한 줄 읽기(공식집 이름과 AI 는 보지 않는다)
+function speakRule(line){const out=speakText(speakItems(line));return MATH_FAMOUS[out.replace(/ /g,'').toLowerCase()]||out;}
+function mathSpeak(text){
+ if(!/[가-힣]/.test(text))return text;
+ return text.split('\n').map(line=>{
+  if(!/[가-힣]/.test(line))return line;
+  line=speakKey(line);
+  const named=bookSay(line);if(named)return named;
+  const ai=SPEAK_AI.get(line);if(ai!==undefined)return ai;
+  return speakRule(line);
+ }).join('\n');
+}
+// 공식집 이름을 한국어로 그대로 쓰면 그 공식(2026-12-03 happy_various "공식집을 그대로 한국어로 읽어서 썼을때도 이 공식이 나왔으면").
+// 한 줄 전체가 이름일 때만 — 띄어쓰기·'의'·괄호 속은 보지 않는다(피타고라스의 정리 = 피타고라스 정리). 끝의 공식·정리·법칙·방정식은 빼고도 찾는다(피타고라스 → 피타고라스 정리).
+// 같은 이름이 여럿이면 넷까지 줄을 바꿔 모두(맥스웰 방정식 → 네 줄). 한국어 다른 이름(가속도의 법칙)도 찾는다
+let BOOK_SAY=null;
+const bookKey=s=>s.normalize('NFC').replace(/\([^)]*\)/g,'').replace(/[\s·\-의]/g,'').toLowerCase();
+const bookKeyShort=k=>k.replace(/(공식|정리|법칙|방정식|원리)$/,'');
+function bookSay(line){
+ if(!BOOK_SAY){
+  const full=new Map(),short=new Map(),add=(m,k,e)=>{if(!k)return;if(!m.has(k))m.set(k,[]);if(!m.get(k).includes(e))m.get(k).push(e);};
+  for(const e of FORMULA_BOOK){
+   for(const n of [e.name,...e.alias.split(',').filter(a=>/[가-힣]/.test(a))]){const k=bookKey(n);add(full,k,e);add(short,bookKeyShort(k),e);}
+   add(full,e.name.normalize('NFC').replace(/[\s·\-의]/g,'').toLowerCase(),e);   // 괄호까지 쓴 이름(등가속도 운동 (거리))
+  }
+  BOOK_SAY={full,short};
+ }
+ const k=bookKey(line),raw=line.normalize('NFC').replace(/[\s·\-의]/g,'').toLowerCase();
+ const hit=BOOK_SAY.full.get(raw)||BOOK_SAY.full.get(k)||BOOK_SAY.short.get(bookKeyShort(k));
+ return hit&&hit.length<=4?hit.map(e=>e.f).join('\n'):null;
+}
+let mathMemo=['',[]];
+const mathNodes=text=>mathMemo[0]===text?mathMemo[1]:(mathMemo=[text,mathParse(mathSpeak(text))])[1];
+// 쓰기: 마디 → 유니코드. 글자 모양(m)만 다르게 — 기본 · 기울임 · 산뜻한 기울임 · 굵게 · 작은 분수
+const mathLetters=st=>c=>{const n=c.charCodeAt(0);return n>=65&&n<=90?st.upper[n-65]:n>=97&&n<=122?st.lower[n-97]:c;};
+// 유니코드 숫자는 굵게·깔끔한 굵게·두 줄·타자기 모양만 있다(기울인 숫자, 필기체 숫자는 없다). 산뜻한 숫자(𝟤)는 폰 기본 글꼴의 숫자와 닮아서 쓰지 않는다.
+const MATH_MODES=(()=>{
+ const by=id=>styles.find(s=>s.id===id),same=x=>x;
+ const base={v:same,f:same,d:same,vulgar:true};
+ const full=(st,fn=true)=>{const L=mathLetters(st);return{v:L,f:fn?w=>Array.from(w,L).join(''):same,d:s=>Array.from(s,c=>c>='0'&&c<='9'?st.digits[c.charCodeAt(0)-48]:c).join(''),vulgar:false};};
+ return{plain:{...base,vulgar:false},basic:base,small:{...base,small:true},italic:{...base,v:mathLetters(by('serif-italic'))},sans:{...base,v:mathLetters(by('sans-italic'))},
+  script:{...base,v:mathLetters(by('script'))},bold:full(by('serif-bold')),sansBold:full(by('sans-bold')),double:full(by('double-struck'),false),mono:full(by('monospace'))};
+})();
+function mathScriptText(a,t){const s=Array.from(mathNode(a,MATH_MODES.plain)).filter(c=>c!==' ');if(!s.length||!s.every(c=>t.to.has(c)))return null;return s.map(c=>t.to.get(c)).join('');}
+const mathMulti=a=>a.k==='seq'&&a.kids.filter(x=>!(x.k==='raw'&&x.v===' ')&&x.k!=='sup'&&x.k!=='sub').length>1;
+function mathWrapped(a,m){const t=mathNode(a,m);return mathMulti(a)||(a.k==='frac'&&t.includes('/'))?'('+t+')':t;}
+const mathText=(nodes,m)=>nodes.map((n,i)=>mathNode(n,m,nodes[i-1])).join('');
+// 작은 분수 바로 앞에 덩어리가 붙어 있으면 지수처럼 읽힌다(n(n+1)/2 → nⁿ⁺¹⁄₂) — 그때는 빗금으로 쓴다
+const mathTouches=p=>!!p&&!(p.k==='raw'&&!/[\p{L}\p{N})\]}]/u.test(p.v))&&!(p.k==='sym'&&!p.val);
+function mathNode(n,m,prev){
+ switch(n.k){
+  case 'num':return m.d(n.v);
+  case 'var':return m.v(n.v);
+  case 'fn':return m.f(n.v);
+  case 'sym':return n.u;
+  case 'grp':return n.o+mathText(n.kids,m)+n.c;
+  case 'seq':return mathText(n.kids,m);
+  case 'sup':case 'sub':{const t=mathScriptText(n.a,n.k==='sup'?MATH_SUP:MATH_SUB);return t!==null?t:(n.k==='sup'?'^':'_')+mathWrapped(n.a,m);}
+  case 'root':return n.u+mathWrapped(n.a,m);
+  case 'text':return n.v;
+  case 'chem':return chemText(n.v);
+  case 'acc':return mathNode(n.a,m)+String.fromCharCode(MATH_ACC[n.w]);
+  case 'font':{const t=mathNode(n.a,{...m,v:x=>x,d:x=>x,f:x=>x}),st=styles.find(s=>s.id===n.st);if(!st)return t;const L=mathLetters(st);
+   return Array.from(t,c=>/[A-Za-z]/.test(c)?L(c):c>='0'&&c<='9'&&st.digits?st.digits[c.charCodeAt(0)-48]:c).join('');}
+  case 'mat':return n.o+n.rows.map(r=>r.map(x=>mathNode(x,m)).join(', ')).join('; ')+n.c;   // 글자 칸은 한 줄 — 위아래로 쌓은 행렬은 교과서 칸에서
+  case 'frac':{
+   if(m.vulgar&&n.n.k==='num'&&n.d.k==='num'&&MATH_VULGAR[n.n.v+'/'+n.d.v])return MATH_VULGAR[n.n.v+'/'+n.d.v];
+   if(m.small&&!mathTouches(prev)){const a=mathScriptText(n.n,MATH_SUP),b=mathScriptText(n.d,MATH_SUB);if(a!==null&&b!==null)return a+'⁄'+b;}
+   return mathWrapped(n.n,m)+'/'+mathWrapped(n.d,m);
+  }
+  default:return n.v;
+ }
+}
+// LaTeX 칸 — 노션·문서에 붙여 넣을 코드
+const TEX_ESC={'%':'\\%','#':'\\#','&':'\\&','$':'\\$','_':'\\_','^':'\\^{}','\\':'\\backslash ','~':'\\sim '};
+const texJoin=parts=>parts.reduce((a,p)=>a+(/\\[A-Za-z]+$/.test(a)&&/^[A-Za-z]/.test(p)?' ':'')+p,'');
+const texArg=a=>{const t=texNode(a);return Array.from(t).length===1?t:'{'+t+'}';};
+// 글 옆 띄어쓰기는 수식 안에서 사라지니 \ 로 남긴다(반대쪽이 = + 같은 기호면 수식이 알아서 띄운다)
+const texGap=(nodes,i)=>{const a=nodes[i-1]||{},b=nodes[i+1]||{},o=a.k==='text'?b:b.k==='text'?a:null;return !!o&&!!o.k&&!(o.k==='sym'&&!o.val)&&!(o.k==='raw'&&/^[=<>+\-*/]$/.test(o.v));};
+const texText=nodes=>texJoin(nodes.map((n,i)=>n.k==='raw'&&n.v===' '&&texGap(nodes,i)?'\\ ':texNode(n)));
+const TEX_ENV={'[':'bmatrix','(':'pmatrix','{':'Bmatrix'};
+function texNode(n){
+ switch(n.k){
+  case 'raw':return TEX_ESC[n.v]||n.v;
+  case 'text':return '\\text{'+n.v.replace(/[\\{}~]/g,'').replace(/[%#&$_^]/g,'\\$&')+'}';
+  case 'font':case 'acc':return n.tex+'{'+texNode(n.a)+'}';
+  case 'chem':return '\\ce{'+n.v.replace(/[\\{}]/g,'')+'}';
+  case 'mat':{const env=TEX_ENV[n.o]||'bmatrix';return '\\begin{'+env+'}'+n.rows.map(r=>r.map(texNode).join(' & ')).join(' \\\\ ')+'\\end{'+env+'}';}
+  case 'fn':case 'sym':return n.tex;
+  case 'grp':{   // 분수·행렬을 감싼 괄호는 키에 맞춰 늘린다(\left( … \right))
+   const tallIn=kids=>kids.some(k=>k.k==='frac'||k.k==='mat'||((k.k==='grp'||k.k==='seq')&&tallIn(k.kids)));
+   const tall=n.c&&tallIn(n.kids),o=n.o==='{'?'\\{':n.o,c=n.c==='}'?'\\}':n.c;
+   return tall?'\\left'+o+texText(n.kids)+'\\right'+c:o+texText(n.kids)+c;
+  }
+  case 'seq':return texText(n.kids);
+  case 'sup':return '^'+texArg(n.a);
+  case 'sub':return '_'+texArg(n.a);
+  case 'root':return n.tex+'{'+texNode(n.a)+'}';
+  case 'frac':return '\\frac{'+texNode(n.n)+'}{'+texNode(n.d)+'}';
+  default:return n.v;
+ }
+}
+const MATH_STYLES=[
+ {id:'math-basic',name:'기본 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.basic)},
+ {id:'math-italic',name:'기울인 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.italic)},
+ {id:'math-frac',name:'작은 분수',fn:t=>mathText(mathNodes(t),MATH_MODES.small)},
+ {id:'math-sans',name:'산뜻한 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.sans)},
+ {id:'math-bold',name:'굵은 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.bold)},
+ {id:'math-sans-bold',name:'깔끔한 굵은 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.sansBold)},
+ {id:'math-script',name:'필기체 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.script)},
+ {id:'math-double',name:'두 줄 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.double)},
+ {id:'math-mono',name:'타자기 수식',fn:t=>mathText(mathNodes(t),MATH_MODES.mono)},
+ {id:'math-latex',name:'LaTeX 코드',tex:true,fn:t=>texText(mathNodes(t)).trim()}
+];
+// 모양이 같은 칸은 숨긴다(2026-12-03 happy_various "굵은 수식과 Latex 코드을 제외하고 나머지 수식은 전부 같은 글꼴로 보여 … 다른 글꼴로 보이는 것만").
+// 기울임·산뜻한·필기체는 글자에만, 작은 분수는 분수에만 쓰여서 숫자뿐인 수식에서는 기본 수식과 같다. 앞 칸과 글이 같으면 뺀다. LaTeX 칸은 늘 둔다
+function mathShown(text){
+ const typeset=TYPESET.state==='failed'?[]:TYPESET_STYLES;
+ if(!text.trim())return[...typeset,...MATH_STYLES];
+ const seen=new Set();
+ return[...typeset,...MATH_STYLES.filter(s=>{if(s.tex)return true;const t=s.fn(text,s);if(seen.has(t))return false;seen.add(t);return true;})];
+}
+// 교과서 수식 (2026-12-03 happy_various "일반 강의 자료에서 보는 것 같은 수식 … 세로로 길게 표현이 되는 것도 좋아 … 외부 라이브러리 … 수식 표현에 강한 모듈").
+// LaTeX 칸의 코드를 MathJax 4(Apache-2.0)가 그린다 — 분수는 위아래로, 루트는 지붕을 씌워서. 복사는 그림(PNG)이다.
+// MathJax 는 한 문서에 글꼴 하나라서 글꼴마다 보이지 않는 틀(iframe)을 하나씩 둔다. 수식 탭을 처음 쓸 때 jsdelivr 에서 받는다 — 받기만 하고 입력한 글은 보내지 않는다.
+// 글꼴은 아홉 개를 그려 보고 서로 달라 보이는 여섯을 골랐다(termes·bonum·asana 는 stix2·schola·pagella 와 닮았다).
+const MATHJAX_SRC='https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-svg-nofont.js';
+const TYPESET_STYLES=[['newcm','교과서 수식'],['stix2','논문 수식'],['pagella','책 수식'],['schola','학습지 수식'],['fira','발표 수식'],['dejavu','고딕 교과서']]
+ .map(([f,name])=>({id:'typeset-'+f,name,img:true,font:'mathjax-'+f,fn:t=>typesetTex(t)}));
+// 여러 줄(논문처럼 수식 · 설명 · 수식)은 줄마다 왼쪽 맞춤으로 쌓는다. 분수는 줄마다 크게(displaystyle)
+let typesetMemo=['',''];
+function typesetTex(t){
+ if(typesetMemo[0]===t)return typesetMemo[1];
+ const lines=mathSpeak(t).split('\n').map(l=>texText(mathParse(l)).trim()).filter(Boolean);   // 이름 하나가 여러 줄 공식이 되기도 한다(맥스웰 방정식)
+ const tex=lines.length>1?'\\begin{array}{l}'+lines.map(l=>'\\displaystyle '+l).join(' \\\\[6pt] ')+'\\end{array}':lines[0]||'';
+ typesetMemo=[t,tex];return tex;
+}
+const TYPESET={state:'idle',frames:new Map(),cache:new Map()};
+// 받는 것은 MathJax 와 글꼴 파일 두 개뿐 — 화면 읽기용 말소리 자료(sre)는 끈다
+function typesetFrame(font){
+ if(TYPESET.frames.has(font))return TYPESET.frames.get(font);
+ const f=document.createElement('iframe');f.title='';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.style.cssText='position:fixed;left:-9999px;top:0;width:10px;height:10px;border:0;visibility:hidden';
+ const off='enableMenu:false,enableEnrichment:false,enableSpeech:false,enableBraille:false,enableExplorer:false,enableAssistiveMml:false,menuOptions:{settings:{enrich:false,speech:false,braille:false,assistiveMml:false,collapsible:false,explorer:false}}';
+ // 화학식(mhchem)이 쓰는 글꼴 보탬 파일은 MathJax 가 판 번호 없이 받으려 한다 — 4.1.3 으로 못 박는다
+ const paths='"mathjax-mhchem-extension":"https://cdn.jsdelivr.net/npm/@mathjax/mathjax-mhchem-font-extension@4.1.3"';
+ f.srcdoc='<!doctype html><meta charset="utf-8"><script>MathJax={loader:{paths:{'+paths+'}},output:{font:"'+font+'"},svg:{fontCache:"local"},startup:{typeset:false},options:{'+off+'}};<\/script><script src="'+MATHJAX_SRC+'"><\/script>';
+ const ready=new Promise((ok,bad)=>{
+  const stop=setTimeout(()=>bad(new Error('MathJax '+font+' 시간 초과')),25000);
+  f.addEventListener('load',()=>{const w=f.contentWindow;const wait=()=>{const s=w.MathJax&&w.MathJax.startup;if(s&&s.promise)s.promise.then(()=>{clearTimeout(stop);ok(w);},bad);else setTimeout(wait,40);};wait();});
+ });
+ document.body.append(f);TYPESET.frames.set(font,ready);return ready;
+}
+// TeX → {url(그림 주소), w, h(px)}. 1ex 는 8px 로 잡는다. 못 그리면 null
+const TYPESET_EX=8;
+function typesetCached(font,tex){return TYPESET.cache.get(font+'\n'+tex);}
+function typeset(font,tex){
+ const key=font+'\n'+tex;if(TYPESET.cache.has(key))return Promise.resolve(TYPESET.cache.get(key));
+ if(TYPESET.state==='idle')TYPESET.state='loading';
+ return typesetFrame(font).then(async w=>{
+  TYPESET.state='on';
+  const node=await w.MathJax.tex2svgPromise(tex,{display:true}),svg=node.querySelector('svg');
+  let r=null;
+  if(svg&&!node.querySelector('[data-mjx-error],merror,mjx-merror')){
+   const ex=a=>parseFloat(svg.getAttribute(a))*TYPESET_EX,w=ex('width'),h=ex('height');
+   svg.setAttribute('width',w.toFixed(1)+'px');svg.setAttribute('height',h.toFixed(1)+'px');   // 그림으로 쓸 때 ex 는 글꼴마다 달라진다 — px 로 못 박는다
+   r={url:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg.outerHTML),w,h};
+  }
+  if(TYPESET.cache.size>300)TYPESET.cache.clear();
+  TYPESET.cache.set(key,r);return r;
+ },err=>{TYPESET.state='failed';throw err;});
+}
+// 그림을 흰 바탕 PNG 로 — 메신저에 붙여도 어두운 화면에서 보이게. 세 배로 그려 또렷하게
+function typesetPNG(r,scale=3){
+ return new Promise((ok,bad)=>{
+  const im=new Image();
+  im.onload=()=>{const pad=Math.round(10*scale),c=document.createElement('canvas');c.width=Math.ceil(r.w*scale)+2*pad;c.height=Math.ceil(r.h*scale)+2*pad;
+   const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,pad,pad,r.w*scale,r.h*scale);c.toBlob(b=>b?ok(b):bad(new Error('PNG')),'image/png');};
+  im.onerror=()=>bad(new Error('그림'));im.src=r.url;
+ });
+}
+// 공식집 (2026-12-03 happy_various "입력기에 공식집도 넣어줘 … 넣을 수 있는 모든 유명한 공식은 전부 … 수학, 물리, 화학등도 전부 … 발명한 사람 이름 또는 대표 공식 이름 등으로 검색").
+// 한 줄에 하나: 이름 :: 분야 :: 사람(쉼표로) :: 다른 이름·영어 이름(쉼표로) :: 수식(이 탭의 입력 약속). 목록은 가나다 순으로 보인다.
+// 수식을 더할 때: 세 글자 넘게 붙여 쓴 소문자(mgh)는 글이 되니 띄어 쓴다(m g h). node site/math/check.js 가 공식집 수식을 모두 읽어 본다.
+const BOOK_FIELDS=['수학','확률·통계','물리','화학','생물','천문','공학','경제','AI'];
+const FORMULA_BOOK=`
+근의 공식 :: 수학 :: 알콰리즈미,al-Khwarizmi :: quadratic formula,이차방정식의 해 :: x = (-b +- sqrt(b^2-4ac))/(2a)
+이차방정식 :: 수학 :: :: quadratic equation :: a x^2 + b x + c = 0
+판별식 :: 수학 :: :: discriminant :: D = b^2 - 4ac
+근과 계수의 관계 :: 수학 :: 비에트,Vieta :: Vieta's formulas,비에타 :: alpha + beta = -b/a, alpha beta = c/a
+완전제곱식 :: 수학 :: :: perfect square,곱셈 공식 :: (a + b)^2 = a^2 + 2a b + b^2
+합차 공식 :: 수학 :: :: difference of squares,곱셈 공식 :: (a + b)(a - b) = a^2 - b^2
+세제곱 전개 :: 수학 :: :: cube of a sum,곱셈 공식 :: (a + b)^3 = a^3 + 3a^2 b + 3a b^2 + b^3
+이항정리 :: 수학 :: 뉴턴,파스칼,Newton,Pascal :: binomial theorem :: (a + b)^n = sum_(k=0)^n ((n),(k)) a^(n - k) b^k
+조합 :: 수학 :: :: combination,이항계수 :: ((n),(k)) = (n!)/(k! (n - k)!)
+순열 :: 수학 :: :: permutation :: P(n, r) = (n!)/((n - r)!)
+지수법칙 :: 수학 :: :: exponent law :: a^m a^n = a^(m + n)
+로그의 성질 :: 수학 :: 네이피어,Napier :: logarithm rules :: log_a (x y) = log_a x + log_a y
+로그의 밑변환 공식 :: 수학 :: :: change of base :: log_a b = (log_c b)/(log_c a)
+등차수열의 일반항 :: 수학 :: :: arithmetic sequence :: a_n = a_1 + (n - 1) d
+등차수열의 합 :: 수학 :: :: arithmetic series :: S_n = (n(a_1 + a_n))/2
+1부터 n까지의 합 :: 수학 :: 가우스,Gauss :: sum of integers :: sum_(k=1)^n k = (n(n + 1))/2
+제곱의 합 :: 수학 :: :: sum of squares :: sum_(k=1)^n k^2 = (n(n + 1)(2n + 1))/6
+등비수열의 합 :: 수학 :: :: geometric series :: S_n = (a(1 - r^n))/(1 - r)
+무한등비급수 :: 수학 :: :: infinite geometric series :: sum_(n=0)^oo a r^n = a/(1 - r), |r| < 1
+산술-기하 평균 부등식 :: 수학 :: 코시,Cauchy :: AM-GM inequality,산술기하 :: (a + b)/2 >= sqrt(a b)
+코시-슈바르츠 부등식 :: 수학 :: 코시,슈바르츠,Cauchy,Schwarz :: Cauchy-Schwarz inequality :: (sum a_i b_i)^2 <= (sum a_i^2)(sum b_i^2)
+삼각부등식 :: 수학 :: :: triangle inequality :: |a + b| <= |a| + |b|
+오일러 공식 :: 수학 :: 오일러,Euler :: Euler's formula :: e^(i theta) = cos theta + i sin theta
+오일러 등식 :: 수학 :: 오일러,Euler :: Euler's identity,가장 아름다운 공식 :: e^(i pi) + 1 = 0
+드무아브르 정리 :: 수학 :: 드무아브르,de Moivre :: de Moivre's formula :: (cos theta + i sin theta)^n = cos(n theta) + i sin(n theta)
+오일러 다면체 정리 :: 수학 :: 오일러,Euler :: Euler characteristic,다면체 :: V - E + F = 2
+페르마의 마지막 정리 :: 수학 :: 페르마,와일스,Fermat,Wiles :: Fermat's Last Theorem :: x^n + y^n = z^n (n >= 3 이면 자연수 해 없음)
+페르마의 소정리 :: 수학 :: 페르마,Fermat :: Fermat's little theorem :: a^(p - 1) equiv 1 (mod p)
+윌슨의 정리 :: 수학 :: 윌슨,Wilson :: Wilson's theorem :: (p - 1)! equiv -1 (mod p)
+소수 정리 :: 수학 :: 가우스,르장드르,아다마르,Gauss,Legendre,Hadamard :: prime number theorem :: pi(x) ~ x/(ln x)
+피타고라스 정리 :: 수학 :: 피타고라스,Pythagoras :: Pythagorean theorem,직각삼각형 :: a^2 + b^2 = c^2
+코사인 법칙 :: 수학 :: :: law of cosines,제이 코사인 :: c^2 = a^2 + b^2 - 2a b cos C
+사인 법칙 :: 수학 :: :: law of sines :: a/(sin A) = b/(sin B) = c/(sin C) = 2R
+헤론의 공식 :: 수학 :: 헤론,Heron :: Heron's formula,삼각형 넓이 :: S = sqrt(s(s - a)(s - b)(s - c)), s = (a + b + c)/2
+삼각형의 넓이 :: 수학 :: :: area of triangle :: S = 1/2 a b sin C
+원의 넓이 :: 수학 :: 아르키메데스,Archimedes :: area of circle :: S = pir^2
+원의 둘레 :: 수학 :: :: circumference :: l = 2pir
+원주율 :: 수학 :: 아르키메데스,Archimedes :: pi :: pi = l/(2r) approx 3.14159
+구의 부피 :: 수학 :: 아르키메데스,Archimedes :: volume of sphere :: V = 4/3 pir^3
+구의 겉넓이 :: 수학 :: 아르키메데스,Archimedes :: surface area of sphere :: S = 4pir^2
+원기둥의 부피 :: 수학 :: :: volume of cylinder :: V = pir^2 h
+원뿔의 부피 :: 수학 :: :: volume of cone :: V = 1/3 pir^2 h
+부채꼴의 넓이 :: 수학 :: :: area of sector :: S = 1/2 r^2 theta = 1/2 r l
+두 점 사이의 거리 :: 수학 :: :: distance formula :: d = sqrt((x_2 - x_1)^2 + (y_2 - y_1)^2)
+점과 직선 사이의 거리 :: 수학 :: :: point-line distance :: d = (|a x_1 + b y_1 + c|)/(sqrt(a^2 + b^2))
+원의 방정식 :: 수학 :: :: equation of circle :: (x - a)^2 + (y - b)^2 = r^2
+타원의 방정식 :: 수학 :: :: ellipse :: x^2/a^2 + y^2/b^2 = 1
+쌍곡선의 방정식 :: 수학 :: :: hyperbola :: x^2/a^2 - y^2/b^2 = 1
+포물선의 방정식 :: 수학 :: :: parabola :: y^2 = 4p x
+평면의 방정식 :: 수학 :: :: equation of plane :: a x + b y + c z + d = 0
+삼각함수의 기본 성질 :: 수학 :: :: Pythagorean identity :: sin^2 theta + cos^2 theta = 1
+사인 덧셈정리 :: 수학 :: :: angle addition :: sin(alpha + beta) = sin alpha cos beta + cos alpha sin beta
+코사인 덧셈정리 :: 수학 :: :: angle addition :: cos(alpha + beta) = cos alpha cos beta - sin alpha sin beta
+탄젠트 덧셈정리 :: 수학 :: :: angle addition :: tan(alpha + beta) = (tan alpha + tan beta)/(1 - tan alpha tan beta)
+배각 공식 :: 수학 :: :: double angle :: sin 2theta = 2 sin theta cos theta, cos 2theta = cos^2 theta - sin^2 theta
+반각 공식 :: 수학 :: :: half angle :: sin^2 (theta/2) = (1 - cos theta)/2
+극좌표 :: 수학 :: :: polar coordinates :: x = r cos theta, y = r sin theta
+쌍곡선 함수 :: 수학 :: :: hyperbolic cosine :: cosh x = (e^x + e^(-x))/2
+미분의 정의 :: 수학 :: 뉴턴,라이프니츠,Newton,Leibniz :: derivative :: f'(x) = lim_(h->0) (f(x + h) - f(x))/h
+곱의 미분법 :: 수학 :: 라이프니츠,Leibniz :: product rule :: (f g)' = f' g + f g'
+몫의 미분법 :: 수학 :: :: quotient rule :: (f/g)' = (f' g - f g')/g^2
+연쇄법칙 :: 수학 :: 라이프니츠,Leibniz :: chain rule,합성함수 미분 :: (dy)/(dx) = (dy)/(du) (du)/(dx)
+거듭제곱의 미분 :: 수학 :: :: power rule :: d/(dx) x^n = n x^(n - 1)
+지수함수의 미분 :: 수학 :: :: derivative of exponential :: d/(dx) e^x = e^x
+로그함수의 미분 :: 수학 :: :: derivative of logarithm :: d/(dx) ln x = 1/x
+삼각함수의 미분 :: 수학 :: :: derivative of sine :: d/(dx) sin x = cos x, d/(dx) cos x = -sin x
+삼각함수의 극한 :: 수학 :: :: sinx over x :: lim_(x->0) (sin x)/x = 1
+자연상수 e :: 수학 :: 베르누이,오일러,Bernoulli,Euler :: Euler's number :: e = lim_(n->oo) (1 + 1/n)^n
+미적분학의 기본정리 :: 수학 :: 뉴턴,라이프니츠,Newton,Leibniz :: fundamental theorem of calculus :: int_a^b f(x) dx = F(b) - F(a)
+거듭제곱의 적분 :: 수학 :: :: power rule integral :: int x^n dx = x^(n + 1)/(n + 1) + C
+부분적분 :: 수학 :: :: integration by parts :: int u dv = u v - int v du
+치환적분 :: 수학 :: :: substitution :: int f(g(x)) g'(x) dx = int f(u) du
+테일러 급수 :: 수학 :: 테일러,Taylor :: Taylor series :: f(x) = sum_(n=0)^oo (f^((n))(a))/(n!) (x - a)^n
+매클로린 급수 :: 수학 :: 매클로린,Maclaurin :: Maclaurin series :: e^x = sum_(n=0)^oo x^n/(n!) = 1 + x + x^2/(2!) + ...
+로피탈의 정리 :: 수학 :: 로피탈,베르누이,L'Hopital,Bernoulli :: L'Hôpital's rule :: lim_(x->a) (f(x))/(g(x)) = lim_(x->a) (f'(x))/(g'(x))
+뉴턴-랩슨 방법 :: 수학 :: 뉴턴,랩슨,Newton,Raphson :: Newton's method :: x_(n + 1) = x_n - (f(x_n))/(f'(x_n))
+가우스 적분 :: 수학 :: 가우스,Gauss :: Gaussian integral :: int_(-oo)^oo e^(-x^2) dx = sqrt(pi)
+바젤 문제 :: 수학 :: 오일러,Euler :: Basel problem :: sum_(n=1)^oo 1/n^2 = pi^2/6
+라이프니츠 급수 :: 수학 :: 라이프니츠,Leibniz :: Leibniz formula for pi :: sum_(n=0)^oo (-1)^n/(2n + 1) = pi/4
+스털링 근사 :: 수학 :: 스털링,Stirling :: Stirling's approximation :: n! approx sqrt(2pi n) (n/e)^n
+리만 제타 함수 :: 수학 :: 리만,Riemann :: Riemann zeta function :: zeta(s) = sum_(n=1)^oo 1/n^s
+오일러 곱 :: 수학 :: 오일러,Euler :: Euler product :: zeta(s) = prod_p 1/(1 - p^(-s))
+감마 함수 :: 수학 :: 오일러,Euler :: gamma function :: Gamma(z) = int_0^oo t^(z - 1) e^(-t) dt
+푸리에 급수 :: 수학 :: 푸리에,Fourier :: Fourier series :: f(x) = a_0/2 + sum_(n=1)^oo (a_n cos(n x) + b_n sin(n x))
+푸리에 변환 :: 수학 :: 푸리에,Fourier :: Fourier transform :: hat(f)(xi) = int_(-oo)^oo f(x) e^(-2pi i x xi) dx
+라플라스 변환 :: 수학 :: 라플라스,Laplace :: Laplace transform :: F(s) = int_0^oo f(t) e^(-s t) dt
+라플라스 방정식 :: 수학 :: 라플라스,Laplace :: Laplace's equation :: nabla^2 phi = 0
+코시-리만 방정식 :: 수학 :: 코시,리만,Cauchy,Riemann :: Cauchy-Riemann equations :: (partial u)/(partial x) = (partial v)/(partial y), (partial u)/(partial y) = -(partial v)/(partial x)
+그린 정리 :: 수학 :: 그린,Green :: Green's theorem :: oint_C (L dx + M dy) = iint_D ((partial M)/(partial x) - (partial L)/(partial y)) dx dy
+스토크스 정리 :: 수학 :: 스토크스,Stokes :: Stokes' theorem :: oint_(partial S) bb(F) cdot d bb(r) = iint_S (nabla times bb(F)) cdot d bb(S)
+발산 정리 :: 수학 :: 가우스,Gauss :: divergence theorem,가우스 정리 :: iiint_V (nabla cdot bb(F)) dV = oint_(partial V) bb(F) cdot d bb(S)
+극좌표 이중적분 :: 수학 :: :: polar double integral :: iint f(x, y) dx dy = iint f(r cos theta, r sin theta) r dr d theta
+오일러-라그랑주 방정식 :: 수학 :: 오일러,라그랑주,Euler,Lagrange :: Euler-Lagrange equation,변분법 :: (partial L)/(partial q) - d/(dt) (partial L)/(partial dot(q)) = 0
+피보나치 수열 :: 수학 :: 피보나치,Fibonacci :: Fibonacci sequence :: F_(n + 2) = F_(n + 1) + F_n
+비네 공식 :: 수학 :: 비네,Binet :: Binet's formula,피보나치 일반항 :: F_n = (phi^n - (1 - phi)^n)/(sqrt(5))
+황금비 :: 수학 :: 유클리드,Euclid :: golden ratio :: phi = (1 + sqrt(5))/2
+하노이 탑 :: 수학 :: 뤼카,Lucas :: Tower of Hanoi :: a_n = 2^n - 1
+피크의 정리 :: 수학 :: 피크,Pick :: Pick's theorem,격자점 :: A = i + b/2 - 1
+프톨레마이오스 정리 :: 수학 :: 프톨레마이오스,Ptolemy :: Ptolemy's theorem,톨레미 :: A C cdot B D = A B cdot C D + A D cdot B C
+체바의 정리 :: 수학 :: 체바,Ceva :: Ceva's theorem :: (A F)/(F B) cdot (B D)/(D C) cdot (C E)/(E A) = 1
+중선 정리 :: 수학 :: 파푸스,아폴로니오스,Pappus,Apollonius :: Apollonius's theorem,파푸스 정리 :: A B^2 + A C^2 = 2(A M^2 + B M^2)
+벡터의 내적 :: 수학 :: :: dot product :: bb(a) cdot bb(b) = |bb(a)| |bb(b)| cos theta
+벡터의 외적 :: 수학 :: 해밀턴,깁스,Hamilton,Gibbs :: cross product :: |bb(a) times bb(b)| = |bb(a)| |bb(b)| sin theta
+벡터의 크기 :: 수학 :: :: vector norm :: |bb(v)| = sqrt(v_1^2 + v_2^2 + v_3^2)
+행렬의 곱 :: 수학 :: 케일리,Cayley :: matrix multiplication :: [a b; c d] [e f; g h] = [a e + b g, a f + b h; c e + d g, c f + d h]
+행렬식 :: 수학 :: 라이프니츠,Leibniz :: determinant :: det [a b; c d] = a d - b c
+역행렬 :: 수학 :: :: inverse matrix :: [a b; c d]^(-1) = 1/(a d - b c) [d, -b; -c, a]
+회전변환 :: 수학 :: :: rotation matrix :: [x'; y'] = [cos theta, -sin theta; sin theta, cos theta] [x; y]
+고윳값 방정식 :: 수학 :: 힐베르트,Hilbert :: eigenvalue equation :: A bb(v) = lambda bb(v)
+특성방정식 :: 수학 :: :: characteristic equation :: det(A - lambda I) = 0
+케일리-해밀턴 정리 :: 수학 :: 케일리,해밀턴,Cayley,Hamilton :: Cayley-Hamilton theorem :: A^2 - (a + d) A + (a d - b c) I = O
+복소수의 절댓값 :: 수학 :: :: modulus of complex number :: |z| = sqrt(a^2 + b^2), z bar(z) = |z|^2
+평균 :: 확률·통계 :: :: mean,산술평균 :: bar(x) = 1/n sum_(i=1)^n x_i
+분산 :: 확률·통계 :: :: variance :: sigma^2 = 1/n sum_(i=1)^n (x_i - mu)^2
+표준편차 :: 확률·통계 :: :: standard deviation :: sigma = sqrt(1/n sum_(i=1)^n (x_i - mu)^2)
+정규분포 :: 확률·통계 :: 가우스,드무아브르,Gauss,de Moivre :: normal distribution,가우스 분포 :: f(x) = 1/(sigma sqrt(2pi)) e^(-(x - mu)^2/(2sigma^2))
+표준화 :: 확률·통계 :: :: z-score :: Z = (X - mu)/sigma
+베이즈 정리 :: 확률·통계 :: 베이즈,라플라스,Bayes,Laplace :: Bayes' theorem :: P(A|B) = (P(B|A) P(A))/(P(B))
+조건부확률 :: 확률·통계 :: :: conditional probability :: P(A|B) = (P(A cap B))/(P(B))
+확률의 덧셈정리 :: 확률·통계 :: :: addition rule :: P(A cup B) = P(A) + P(B) - P(A cap B)
+이항분포 :: 확률·통계 :: 베르누이,Bernoulli :: binomial distribution :: P(X = k) = ((n),(k)) p^k (1 - p)^(n - k)
+이항분포의 평균과 분산 :: 확률·통계 :: :: binomial mean variance :: E(X) = n p, V(X) = n p(1 - p)
+푸아송 분포 :: 확률·통계 :: 푸아송,Poisson :: Poisson distribution :: P(X = k) = (lambda^k e^(-lambda))/(k!)
+기댓값 :: 확률·통계 :: 하위헌스,파스칼,Huygens,Pascal :: expected value :: E(X) = sum_i x_i p_i
+분산과 기댓값 :: 확률·통계 :: :: variance formula :: V(X) = E(X^2) - (E(X))^2
+중심극한정리 :: 확률·통계 :: 라플라스,Laplace :: central limit theorem :: bar(X) ~ N(mu, sigma^2/n)
+신뢰구간 :: 확률·통계 :: 네이만,Neyman :: confidence interval :: bar(x) +- z_(alpha/2) sigma/(sqrt(n))
+상관계수 :: 확률·통계 :: 피어슨,골턴,Pearson,Galton :: correlation coefficient :: r = (sum (x_i - bar(x))(y_i - bar(y)))/(sqrt(sum (x_i - bar(x))^2) sqrt(sum (y_i - bar(y))^2))
+최소제곱법 회귀 직선 :: 확률·통계 :: 가우스,르장드르,Gauss,Legendre :: least squares,linear regression :: b = (sum (x_i - bar(x))(y_i - bar(y)))/(sum (x_i - bar(x))^2), a = bar(y) - b bar(x)
+체비쇼프 부등식 :: 확률·통계 :: 체비쇼프,Chebyshev :: Chebyshev's inequality :: P(|X - mu| >= k sigma) <= 1/k^2
+정보 엔트로피 :: 확률·통계 :: 섀넌,Shannon :: Shannon entropy :: H(X) = -sum_i p_i log_2 p_i
+뉴턴의 운동 제2법칙 :: 물리 :: 뉴턴,Newton :: Newton's second law,가속도의 법칙 :: bb(F) = m bb(a)
+운동량 :: 물리 :: 뉴턴,Newton :: momentum :: bb(p) = m bb(v)
+충격량 :: 물리 :: :: impulse :: bb(J) = bb(F) Delta t = Delta bb(p)
+운동량 보존 법칙 :: 물리 :: 데카르트,Descartes :: conservation of momentum :: m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'
+등가속도 운동 (속도) :: 물리 :: 갈릴레이,Galileo :: kinematics :: v = v_0 + a t
+등가속도 운동 (거리) :: 물리 :: 갈릴레이,Galileo :: kinematics :: s = v_0 t + 1/2 a t^2
+등가속도 운동 (시간 없이) :: 물리 :: 갈릴레이,Galileo :: kinematics :: v^2 = v_0^2 + 2a s
+만유인력 법칙 :: 물리 :: 뉴턴,Newton :: universal gravitation,중력 :: F = G (m_1 m_2)/r^2
+운동 에너지 :: 물리 :: 코리올리,Coriolis :: kinetic energy :: E_k = 1/2 m v^2
+위치 에너지 :: 물리 :: :: potential energy,중력 퍼텐셜 :: E_p = m g h
+탄성 퍼텐셜 에너지 :: 물리 :: 훅,Hooke :: elastic potential energy :: E = 1/2 k x^2
+훅의 법칙 :: 물리 :: 훅,Hooke :: Hooke's law,탄성력 :: F = -k x
+일 :: 물리 :: 코리올리,Coriolis :: work :: W = F s cos theta
+일률 :: 물리 :: 와트,Watt :: power :: P = W/t = F v
+역학적 에너지 보존 :: 물리 :: :: conservation of mechanical energy :: 1/2 m v_1^2 + m g h_1 = 1/2 m v_2^2 + m g h_2
+구심력 :: 물리 :: 하위헌스,Huygens :: centripetal force :: F = (m v^2)/r = m r omega^2
+단진자의 주기 :: 물리 :: 갈릴레이,하위헌스,Galileo,Huygens :: simple pendulum :: T = 2pi sqrt(l/g)
+용수철 진자의 주기 :: 물리 :: 훅,Hooke :: spring oscillator :: T = 2pi sqrt(m/k)
+케플러 제3법칙 :: 물리 :: 케플러,Kepler :: Kepler's third law,조화의 법칙 :: T^2 = (4pi^2)/(G M) a^3
+탈출 속도 :: 물리 :: :: escape velocity :: v = sqrt((2G M)/r)
+돌림힘 :: 물리 :: 아르키메데스,Archimedes :: torque,토크 :: bb(tau) = bb(r) times bb(F)
+각운동량 :: 물리 :: :: angular momentum :: bb(L) = bb(r) times bb(p) = I bb(omega)
+회전 운동 에너지 :: 물리 :: :: rotational kinetic energy :: E = 1/2 I omega^2
+마찰력 :: 물리 :: 쿨롱,아몽통,Coulomb,Amontons :: friction :: f = mu N
+압력 :: 물리 :: 파스칼,Pascal :: pressure :: P = F/A
+밀도 :: 물리 :: :: density :: rho = m/V
+아르키메데스의 원리 :: 물리 :: 아르키메데스,Archimedes :: buoyancy,부력 :: F_B = rho V g
+파스칼의 원리 :: 물리 :: 파스칼,Pascal :: Pascal's principle,유압 :: F_1/A_1 = F_2/A_2
+베르누이 방정식 :: 물리 :: 베르누이,Bernoulli :: Bernoulli's equation,유체 :: P + 1/2 rho v^2 + rho g h = 일정
+연속 방정식 :: 물리 :: :: continuity equation,유체 :: A_1 v_1 = A_2 v_2
+나비에-스토크스 방정식 :: 물리 :: 나비에,스토크스,Navier,Stokes :: Navier-Stokes equations,유체 :: rho ((partial bb(v))/(partial t) + bb(v) cdot nabla bb(v)) = -nabla p + mu nabla^2 bb(v) + bb(f)
+라그랑지안 :: 물리 :: 라그랑주,Lagrange :: Lagrangian :: L = T - V
+해밀턴 방정식 :: 물리 :: 해밀턴,Hamilton :: Hamilton's equations :: dot(q) = (partial H)/(partial p), dot(p) = -(partial H)/(partial q)
+이상기체 상태방정식 :: 물리 :: 클라페롱,Clapeyron :: ideal gas law :: P V = n R T
+보일의 법칙 :: 물리 :: 보일,Boyle :: Boyle's law :: P_1 V_1 = P_2 V_2
+샤를의 법칙 :: 물리 :: 샤를,Charles :: Charles's law :: V_1/T_1 = V_2/T_2
+보일-샤를 법칙 :: 물리 :: 보일,샤를,Boyle,Charles :: combined gas law :: (P_1 V_1)/T_1 = (P_2 V_2)/T_2
+열역학 제1법칙 :: 물리 :: 클라우지우스,Clausius :: first law of thermodynamics,에너지 보존 :: Delta U = Q - W
+엔트로피 :: 물리 :: 클라우지우스,Clausius :: entropy,열역학 제2법칙 :: Delta S = Q/T
+볼츠만 엔트로피 :: 물리 :: 볼츠만,Boltzmann :: Boltzmann entropy :: S = k_B ln W
+카르노 효율 :: 물리 :: 카르노,Carnot :: Carnot efficiency,열기관 효율 :: eta = 1 - T_C/T_H
+열량 :: 물리 :: 블랙,Black :: heat,비열 :: Q = m c Delta T
+푸리에 열전도 법칙 :: 물리 :: 푸리에,Fourier :: Fourier's law,열전도 :: bb(q) = -k nabla T
+기체 분자의 평균 운동 에너지 :: 물리 :: 볼츠만,맥스웰,Boltzmann,Maxwell :: kinetic theory :: E = 3/2 k_B T
+슈테판-볼츠만 법칙 :: 물리 :: 슈테판,볼츠만,Stefan,Boltzmann :: Stefan-Boltzmann law,흑체 복사 :: P = sigma A T^4
+빈의 변위 법칙 :: 물리 :: 빈,Wien :: Wien's displacement law :: lambda_max T = b
+플랑크 복사 법칙 :: 물리 :: 플랑크,Planck :: Planck's law,흑체 복사 :: B(nu, T) = (2h nu^3)/c^2 1/(e^((h nu)/(k_B T)) - 1)
+파동의 속력 :: 물리 :: :: wave speed :: v = f lambda
+진동수와 주기 :: 물리 :: :: frequency :: f = 1/T
+파동 방정식 :: 물리 :: 달랑베르,d'Alembert :: wave equation :: (partial^2 u)/(partial t^2) = c^2 (partial^2 u)/(partial x^2)
+스넬의 법칙 :: 물리 :: 스넬,Snell :: Snell's law,굴절 법칙 :: n_1 sin theta_1 = n_2 sin theta_2
+굴절률 :: 물리 :: :: refractive index :: n = c/v
+렌즈 공식 :: 물리 :: :: thin lens equation,거울 공식 :: 1/f = 1/d_o + 1/d_i
+도플러 효과 :: 물리 :: 도플러,Doppler :: Doppler effect :: f' = f (v + v_o)/(v - v_s)
+영의 이중 슬릿 :: 물리 :: 영,Young :: double-slit,간섭 :: d sin theta = m lambda
+브래그 법칙 :: 물리 :: 브래그,Bragg :: Bragg's law,X선 회절 :: 2d sin theta = n lambda
+말뤼스 법칙 :: 물리 :: 말뤼스,Malus :: Malus's law,편광 :: I = I_0 cos^2 theta
+소리의 세기 :: 물리 :: 벨,Bell :: decibel,데시벨 :: beta = 10 log(I/I_0)
+쿨롱의 법칙 :: 물리 :: 쿨롱,Coulomb :: Coulomb's law,전기력 :: F = k (q_1 q_2)/r^2
+전기장 :: 물리 :: 패러데이,Faraday :: electric field :: bb(E) = bb(F)/q
+옴의 법칙 :: 물리 :: 옴,Ohm :: Ohm's law :: V = I R
+전력 :: 물리 :: 와트,Watt :: electric power :: P = V I = I^2 R = V^2/R
+전기 저항 :: 물리 :: 옴,Ohm :: resistivity,비저항 :: R = rho l/A
+저항의 직렬연결 :: 물리 :: :: series resistors :: R = R_1 + R_2 + ...
+저항의 병렬연결 :: 물리 :: :: parallel resistors :: 1/R = 1/R_1 + 1/R_2 + ...
+축전기 :: 물리 :: 패러데이,Faraday :: capacitor,전기 용량 :: Q = C V
+축전기 에너지 :: 물리 :: :: capacitor energy :: U = 1/2 C V^2
+평행판 축전기 :: 물리 :: :: parallel plate capacitor :: C = (epsilon A)/d
+줄의 법칙 :: 물리 :: 줄,Joule :: Joule heating,줄열 :: Q = I^2 R t
+키르히호프 전류 법칙 :: 물리 :: 키르히호프,Kirchhoff :: Kirchhoff's current law,KCL :: sum_k I_k = 0
+키르히호프 전압 법칙 :: 물리 :: 키르히호프,Kirchhoff :: Kirchhoff's voltage law,KVL :: sum_k V_k = 0
+로런츠 힘 :: 물리 :: 로런츠,Lorentz :: Lorentz force,로렌츠 힘 :: bb(F) = q(bb(E) + bb(v) times bb(B))
+비오-사바르 법칙 :: 물리 :: 비오,사바르,Biot,Savart :: Biot-Savart law :: d bb(B) = mu_0/(4pi) (I d bb(l) times hat(bb(r)))/r^2
+앙페르 법칙 :: 물리 :: 앙페르,Ampere :: Ampère's law :: oint bb(B) cdot d bb(l) = mu_0 I
+패러데이 법칙 :: 물리 :: 패러데이,렌츠,Faraday,Lenz :: Faraday's law,전자기 유도 :: epsilon = -(d Phi_B)/(dt)
+직선 도선의 자기장 :: 물리 :: 앙페르,Ampere :: magnetic field of wire :: B = (mu_0 I)/(2pi r)
+솔레노이드의 자기장 :: 물리 :: 앙페르,Ampere :: solenoid :: B = mu_0 n I
+변압기 :: 물리 :: 패러데이,Faraday :: transformer :: V_1/V_2 = N_1/N_2
+맥스웰 방정식 (가우스 법칙) :: 물리 :: 맥스웰,가우스,Maxwell,Gauss :: Maxwell's equations,Gauss's law :: nabla cdot bb(E) = rho/epsilon_0
+맥스웰 방정식 (자기 가우스 법칙) :: 물리 :: 맥스웰,Maxwell :: Maxwell's equations,Gauss's law for magnetism :: nabla cdot bb(B) = 0
+맥스웰 방정식 (패러데이 법칙) :: 물리 :: 맥스웰,패러데이,Maxwell,Faraday :: Maxwell's equations,Faraday's law :: nabla times bb(E) = -(partial bb(B))/(partial t)
+맥스웰 방정식 (앙페르-맥스웰 법칙) :: 물리 :: 맥스웰,앙페르,Maxwell,Ampere :: Maxwell's equations,Ampère-Maxwell law :: nabla times bb(B) = mu_0 bb(J) + mu_0 epsilon_0 (partial bb(E))/(partial t)
+빛의 속력 :: 물리 :: 맥스웰,Maxwell :: speed of light :: c = 1/(sqrt(mu_0 epsilon_0))
+포인팅 벡터 :: 물리 :: 포인팅,Poynting :: Poynting vector :: bb(S) = 1/mu_0 bb(E) times bb(B)
+RC 회로 시간 상수 :: 물리 :: :: RC time constant :: tau = R C
+LC 공진 주파수 :: 물리 :: 톰슨,Thomson :: LC resonance :: f = 1/(2pi sqrt(L C))
+임피던스 :: 물리 :: 헤비사이드,Heaviside :: impedance,교류 회로 :: Z = sqrt(R^2 + (X_L - X_C)^2)
+질량-에너지 등가 원리 :: 물리 :: 아인슈타인,Einstein :: mass-energy equivalence,E=mc2 :: E = m c^2
+상대론적 에너지 :: 물리 :: 아인슈타인,Einstein :: energy-momentum relation :: E^2 = (p c)^2 + (m c^2)^2
+로런츠 인자 :: 물리 :: 로런츠,아인슈타인,Lorentz,Einstein :: Lorentz factor,특수 상대성 이론 :: gamma = 1/(sqrt(1 - v^2/c^2))
+시간 팽창 :: 물리 :: 아인슈타인,Einstein :: time dilation,시간 지연 :: Delta t' = gamma Delta t
+길이 수축 :: 물리 :: 로런츠,피츠제럴드,Lorentz,FitzGerald :: length contraction :: L = L_0/gamma
+아인슈타인 장 방정식 :: 물리 :: 아인슈타인,Einstein :: Einstein field equations,일반 상대성 이론 :: G_(mu nu) + Lambda g_(mu nu) = (8pi G)/c^4 T_(mu nu)
+광양자 에너지 :: 물리 :: 플랑크,아인슈타인,Planck,Einstein :: Planck-Einstein relation,광자 :: E = h nu = (h c)/lambda
+광전 효과 :: 물리 :: 아인슈타인,Einstein :: photoelectric effect :: E_k = h nu - W
+드브로이 파장 :: 물리 :: 드브로이,de Broglie :: de Broglie wavelength,물질파 :: lambda = h/p = h/(m v)
+불확정성 원리 :: 물리 :: 하이젠베르크,Heisenberg :: uncertainty principle :: Delta x Delta p >= hbar/2
+슈뢰딩거 방정식 :: 물리 :: 슈뢰딩거,Schrodinger :: Schrödinger equation,양자역학 :: i hbar (partial)/(partial t) Psi = hat(H) Psi
+시간에 무관한 슈뢰딩거 방정식 :: 물리 :: 슈뢰딩거,Schrodinger :: time-independent Schrödinger equation :: -(hbar^2)/(2m) nabla^2 psi + V psi = E psi
+디랙 방정식 :: 물리 :: 디랙,Dirac :: Dirac equation :: (i hbar gamma^mu partial_mu - m c) psi = 0
+보어의 수소 원자 에너지 준위 :: 물리 :: 보어,Bohr :: Bohr model,에너지 준위 :: E_n = -13.6/n^2 "eV"
+리드베리 공식 :: 물리 :: 리드베리,Rydberg :: Rydberg formula,수소 스펙트럼 :: 1/lambda = R(1/n_1^2 - 1/n_2^2)
+콤프턴 산란 :: 물리 :: 콤프턴,Compton :: Compton scattering :: Delta lambda = h/(m_e c) (1 - cos theta)
+방사성 붕괴 :: 물리 :: 러더퍼드,Rutherford :: radioactive decay :: N = N_0 e^(-lambda t)
+반감기 :: 물리 :: 러더퍼드,Rutherford :: half-life :: N = N_0 (1/2)^(t/T)
+핵 결합 에너지 :: 물리 :: 아인슈타인,Einstein :: mass defect,질량 결손 :: Delta E = Delta m c^2
+물의 생성 :: 화학 :: 라부아지에,캐번디시,Lavoisier,Cavendish :: water formation,수소 연소 :: ce(2H2 + O2 -> 2H2O)
+광합성 :: 화학 :: 잉엔하우스,Ingenhousz :: photosynthesis :: ce(6CO2 + 6H2O -> C6H12O6 + 6O2)
+세포 호흡 :: 화학 :: :: cellular respiration,포도당 :: ce(C6H12O6 + 6O2 -> 6CO2 + 6H2O)
+메테인 연소 :: 화학 :: :: methane combustion,메탄 :: ce(CH4 + 2O2 -> CO2 + 2H2O)
+중화 반응 :: 화학 :: 아레니우스,Arrhenius :: neutralization,산 염기 :: ce(HCl + NaOH -> NaCl + H2O)
+하버-보슈 법 :: 화학 :: 하버,보슈,Haber,Bosch :: Haber process,암모니아 합성 :: ce(N2 + 3H2 <=> 2NH3)
+물의 자동 이온화 :: 화학 :: :: autoionization of water :: ce(H2O <=> H+ + OH-)
+물의 이온곱 :: 화학 :: :: ionic product of water :: K_w = ce([H+][OH-]) = 1.0 times 10^(-14)
+pH :: 화학 :: 쇠렌센,Sorensen :: pH,수소 이온 농도 지수 :: text(pH) = -log ce([H+])
+헨더슨-하셀바흐 식 :: 화학 :: 헨더슨,하셀바흐,Henderson,Hasselbalch :: Henderson-Hasselbalch equation,완충 용액 :: text(pH) = text(p)K_a + log (ce([A-]))/(ce([HA]))
+평형 상수 :: 화학 :: 굴드베르그,보게,Guldberg,Waage :: equilibrium constant,질량 작용의 법칙 :: K = ([C]^c [D]^d)/([A]^a [B]^b)
+반응 속도 법칙 :: 화학 :: :: rate law :: v = k [A]^m [B]^n
+1차 반응 :: 화학 :: :: first-order reaction :: ln [A] = ln [A]_0 - k t
+아레니우스 식 :: 화학 :: 아레니우스,Arrhenius :: Arrhenius equation,활성화 에너지 :: k = A e^(-E_a/(R T))
+깁스 자유 에너지 :: 화학 :: 깁스,Gibbs :: Gibbs free energy :: Delta G = Delta H - T Delta S
+깁스 에너지와 평형 상수 :: 화학 :: 깁스,Gibbs :: standard free energy :: Delta G^0 = -R T ln K
+엔탈피 :: 화학 :: 기브스,오너스,Gibbs,Onnes :: enthalpy :: H = U + P V
+헤스의 법칙 :: 화학 :: 헤스,Hess :: Hess's law,총열량 불변 :: Delta H = Delta H_1 + Delta H_2
+네른스트 식 :: 화학 :: 네른스트,Nernst :: Nernst equation,전기화학 :: E = E^0 - (R T)/(n F) ln Q
+반데르발스 상태방정식 :: 화학 :: 반데르발스,van der Waals :: van der Waals equation,실제 기체 :: (P + (a n^2)/V^2)(V - n b) = n R T
+돌턴의 분압 법칙 :: 화학 :: 돌턴,Dalton :: Dalton's law,부분 압력 :: P = P_1 + P_2 + ...
+라울의 법칙 :: 화학 :: 라울,Raoult :: Raoult's law,증기압 내림 :: P_A = x_A P_A^0
+헨리의 법칙 :: 화학 :: 헨리,Henry :: Henry's law,기체 용해도 :: C = k P
+그레이엄의 법칙 :: 화학 :: 그레이엄,Graham :: Graham's law,기체 확산 :: v_1/v_2 = sqrt(M_2/M_1)
+아보가드로 법칙 :: 화학 :: 아보가드로,Avogadro :: Avogadro's law :: N = n N_A
+몰 농도 :: 화학 :: :: molarity :: M = n/V
+몰수 :: 화학 :: :: number of moles :: n = m/M
+끓는점 오름 :: 화학 :: 라울,Raoult :: boiling point elevation :: Delta T_b = K_b m
+삼투압 :: 화학 :: 반트호프,van 't Hoff :: osmotic pressure :: Pi = M R T
+비어-람베르트 법칙 :: 화학 :: 비어,람베르트,Beer,Lambert :: Beer-Lambert law,흡광도 :: A = epsilon l c
+하디-바인베르크 법칙 :: 생물 :: 하디,바인베르크,Hardy,Weinberg :: Hardy-Weinberg equilibrium,유전자 빈도 :: p^2 + 2p q + q^2 = 1
+미카엘리스-멘텐 식 :: 생물 :: 미카엘리스,멘텐,Michaelis,Menten :: Michaelis-Menten kinetics,효소 :: v = (V_max [S])/(K_m + [S])
+로지스틱 성장 :: 생물 :: 베르휠스트,Verhulst :: logistic growth,개체군 :: (dN)/(dt) = r N(1 - N/K)
+지수 성장 :: 생물 :: 맬서스,Malthus :: exponential growth,개체군 :: N = N_0 e^(r t)
+로트카-볼테라 방정식 :: 생물 :: 로트카,볼테라,Lotka,Volterra :: predator-prey,포식자 피식자 :: (dx)/(dt) = alpha x - beta x y, (dy)/(dt) = delta x y - gamma y
+체질량지수 :: 생물 :: 케틀레,Quetelet :: BMI :: text(BMI) = m/h^2
+허블 법칙 :: 천문 :: 허블,르메트르,Hubble,Lemaitre :: Hubble's law,우주 팽창 :: v = H_0 d
+슈바르츠실트 반지름 :: 천문 :: 슈바르츠실트,Schwarzschild :: Schwarzschild radius,블랙홀 :: r_s = (2G M)/c^2
+연주 시차와 거리 :: 천문 :: 베셀,Bessel :: parallax,파섹 :: d = 1/p
+거리 지수 :: 천문 :: 포그슨,Pogson :: distance modulus,겉보기 등급 :: m - M = 5 log_10 d - 5
+별의 광도 :: 천문 :: 슈테판,볼츠만,Stefan,Boltzmann :: luminosity :: L = 4pi R^2 sigma T^4
+드레이크 방정식 :: 천문 :: 드레이크,Drake :: Drake equation,외계 문명 :: N = R f_p n_e f_l f_i f_c L
+응력 :: 공학 :: 코시,Cauchy :: stress :: sigma = F/A
+변형률 :: 공학 :: :: strain :: epsilon = (Delta L)/L_0
+영률 :: 공학 :: 영,Young :: Young's modulus,탄성 계수 :: E = sigma/epsilon
+레이놀즈 수 :: 공학 :: 레이놀즈,Reynolds :: Reynolds number :: text(Re) = (rho v L)/mu
+섀넌-하틀리 정리 :: 공학 :: 섀넌,하틀리,Shannon,Hartley :: Shannon-Hartley theorem,채널 용량 :: C = B log_2(1 + S/N)
+나이퀴스트 표본화 정리 :: 공학 :: 나이퀴스트,섀넌,Nyquist,Shannon :: sampling theorem :: f_s >= 2 f_max
+복리 :: 경제 :: 베르누이,Bernoulli :: compound interest :: A = P(1 + r/n)^(n t)
+연속 복리 :: 경제 :: 베르누이,Bernoulli :: continuous compounding :: A = P e^(r t)
+현재 가치 :: 경제 :: 피셔,Fisher :: present value :: text(PV) = (text(FV))/(1 + r)^n
+72의 법칙 :: 경제 :: 파치올리,Pacioli :: rule of 72 :: t approx 72/r
+피셔 방정식 :: 경제 :: 피셔,Fisher :: Fisher equation,실질 금리 :: i approx r + pi
+화폐 수량 방정식 :: 경제 :: 피셔,Fisher :: quantity theory of money :: M V = P Y
+국내총생산 :: 경제 :: 케인스,Keynes :: GDP,지출 국민소득 :: Y = C + I + G + (X - M)
+콥-더글러스 생산함수 :: 경제 :: 콥,더글러스,Cobb,Douglas :: Cobb-Douglas :: Y = A L^beta K^alpha
+가격 탄력성 :: 경제 :: 마셜,Marshall :: price elasticity :: E = ((Delta Q)/Q)/((Delta P)/P)
+블랙-숄즈 방정식 :: 경제 :: 블랙,숄즈,머튼,Black,Scholes,Merton :: Black-Scholes equation,옵션 가격 :: (partial V)/(partial t) + 1/2 sigma^2 S^2 (partial^2 V)/(partial S^2) + r S (partial V)/(partial S) - r V = 0
+시그모이드 함수 :: AI :: :: sigmoid,로지스틱 함수 :: sigma(x) = 1/(1 + e^(-x))
+소프트맥스 함수 :: AI :: :: softmax :: softmax(bb(z))_i = e^(z_i)/(sum_j e^(z_j))
+ReLU :: AI :: 후쿠시마,Fukushima :: rectified linear unit,활성화 함수 :: text(ReLU)(x) = max(0, x)
+교차 엔트로피 손실 :: AI :: 섀넌,Shannon :: cross-entropy loss :: cc(L)_CE = -sum_i y_i log hat(y)_i
+평균제곱오차 :: AI :: 가우스,Gauss :: MSE,mean squared error :: text(MSE) = 1/n sum_(i=1)^n (y_i - hat(y)_i)^2
+경사하강법 :: AI :: 코시,Cauchy :: gradient descent :: theta := theta - eta nabla_theta J(theta)
+선형 회귀 :: AI :: 골턴,Galton :: linear regression :: y = beta_0 + beta_1 x + epsilon
+로지스틱 회귀 :: AI :: 콕스,Cox :: logistic regression :: p = 1/(1 + e^(-(beta_0 + beta_1 x)))
+어텐션 :: AI :: 바스와니,Vaswani :: attention,트랜스포머,Transformer :: text(Attention)(Q, K, V) = softmax((Q K^T)/(sqrt(d_k))) V
+KL 발산 :: AI :: 쿨백,라이블러,Kullback,Leibler :: Kullback-Leibler divergence,상대 엔트로피 :: D_KL(P || Q) = sum_x P(x) log (P(x))/(Q(x))
+F1 점수 :: AI :: 반 리즈베르겐,van Rijsbergen :: F1 score,정밀도 재현율 :: F_1 = 2 (P R)/(P + R)
+지식 증류 손실 :: AI :: 힌턴,투브롱,Hinton,Touvron :: knowledge distillation,DeiT :: cc(L)_global = (1 - lambda) cc(L)_CE(psi(Z_s), y) + lambda tau^2 KL(psi(Z_s/tau), psi(Z_t/tau))
+`.trim().split('\n').map(line=>{const [name,field,people,alias,f]=line.split(/\s*::\s*/);return{name,field,people,alias,f};})
+ .sort((a,b)=>a.name.localeCompare(b.name,'ko'));
+// 자동 완성 추천(2026-12-03) — 커서 앞 글(before)·뒤 글(after)로 고를 거리를 낸다. {kind:'more'(낱말 잇기)|'add'(더하기)|'fix'(고쳐 쓰기), text, from(바꿀 곳 시작)}
+// 화면 쪽 suggestCompute 가 부르고 check.js 가 회귀를 본다. 출시 QA af51211:
+//  · TEXT-009 — "괄호 열"에 공식 이름 "열량"이 먼저 나와 Tab 이 "괄호 열량"을 넣었다 → 앞 낱말까지 맞는 긴 묶음을 먼저(단 '의' 뒤는 빼고),
+//    공식집 이름은 한 줄 전체가 이름일 때만 읽히므로 줄 맨 앞에서만 추천한다("x의 제" → "제곱의 합" 안 됨)
+//  · TEXT-010 — "2분의"에 "→ 분의"(같은 말 고쳐 쓰기)가 먼저 나왔다 → 아는 말·같은 말은 고쳐 쓰기에서 빼고, '괄호 열고'가 먼저
+const SUGGEST_FIRST=['제곱','루트','분의','더하기','빼기','곱하기','나누기','괄호 열고','괄호 닫고','세제곱','제곱근','플러스 마이너스','사인','코사인','탄젠트','로그','자연로그','파이','세타','알파','베타','감마','델타','람다','시그마','적분','리미트','무한대','이상','이하','보다 크다','보다 작다','같다','팩토리얼','절댓값','퍼센트','부터','까지','으로 갈 때','대문자','굵은','필기체'];
+let SUGGEST_WORDS=null;
+function suggestWords(){
+ if(SUGGEST_WORDS)return SUGGEST_WORDS;
+ const map=new Map(),add=(w,r,book)=>{if(w.length>=2&&!map.has(w))map.set(w,{r,book});};
+ SUGGEST_FIRST.forEach((w,i)=>add(w,i,false));
+ for(const [k,e] of SPEAK)if(!'zesP'.includes(e.k))add(k.replace(/_/g,' '),e.k==='n'?100:e.k==='l'?300:200,e.k==='n');   // 이름 붙은 공식(n)도 줄 맨 앞에서만(원의 넓이는 …)
+ for(const e of FORMULA_BOOK)if(/[가-힣]/.test(e.name))add(e.name.replace(/\s*\([^)]*\)/g,''),150,true);
+ return SUGGEST_WORDS=[...map].map(([w,{r,book}])=>({w,r,book}));
+}
+const jamo=s=>s.normalize('NFD');
+function editDistance(a,b){let p=Array.from({length:b.length+1},(_,j)=>j);for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=q;}return p[b.length];}
+// 글자 이름·한글 숫자 고르기(2026-12-04 happy_various "에프를 입력했다면 … 대문자 F 와 소문자 f 를 고를 수 있게 … 이 를 썼다면 숫자 이와 영어 … 중에 고를 수 있게").
+// 끝 낱말이 글자 이름(에프)이나 한글 숫자(팔십일)면 그 자리에 넣을 것을 고르게 한다. 뒤에 붙은 토씨(는·의·보다 …)는 그대로 둔다. 바로 앞에 숫자·영문이 붙어 있으면(3이다) 하지 않는다
+const PICK_TAIL=['분의','보다','까지','부터','에서','제곱','의','은','는','와','과','승'];
+const KO_DIGIT={영:0,일:1,이:2,삼:3,사:4,오:5,육:6,칠:7,팔:8,구:9},KO_UNIT={십:10,백:100,천:1000};
+function koNumber(w){
+ if(!/^[영일이삼사오육칠팔구십백천만]+$/.test(w)||(w.length>1&&w.includes('영')))return null;
+ let total=0,sec=0,num=null,last=Infinity,man=false;
+ for(const ch of w){
+  if(ch in KO_DIGIT){if(num!==null)return null;num=KO_DIGIT[ch];}   // 이삼 처럼 숫자가 이어지면 수가 아니다
+  else if(ch==='만'){if(man)return null;man=true;total+=((sec+(num??0))||1)*10000;sec=0;num=null;last=Infinity;}
+  else{if(KO_UNIT[ch]>=last)return null;last=KO_UNIT[ch];sec+=(num??1)*KO_UNIT[ch];num=null;}   // 십십 · 십백 · 만만 은 수가 아니다(QA 4043e38 관찰)
+ }
+ return total+sec+(num??0);
+}
+let PICK_LETTERS=null;
+function suggestPicks(one){
+ PICK_LETTERS=PICK_LETTERS||new Map([...SPEAK].filter(([,e])=>e.k==='l').map(([w,e])=>[w,e.v]));
+ for(const tail of ['',...PICK_TAIL]){
+  if(!one.endsWith(tail))continue;
+  const head=one.slice(0,one.length-tail.length);if(!head)continue;
+  const out=[],n=koNumber(head),l=PICK_LETTERS.get(head);
+  if(n!==null)out.push({text:n+tail,note:'숫자'});
+  if(l)out.push({text:l.toUpperCase()+tail,note:'대문자'},{text:l+tail,note:'소문자'});
+  if(out.length)return out;
+ }
+ return[];
+}
+function suggestList(before,after){
+ if(/^[가-힣]/.test(after||''))return[];   // 낱말 가운데서는 추천하지 않는다
+ const c=before.length,out=[],push=s=>{if(out.length<4&&!out.some(o=>o.text===s.text))out.push(s);};
+ const line=before.split('\n').pop(),one=(/[가-힣]+$/.exec(line)||[''])[0];
+ let two=(/[가-힣]+ [가-힣]+$/.exec(line)||[''])[0];
+ if(/^의 /.test(two))two='';   // x의 제 — '의'는 토씨라 두 낱말 묶음으로 보지 않는다
+ if(one){
+  // 공식 이름은 줄 전체(head)가 이름의 앞부분일 때만 — "원의 넓"·"근의 공" 은 되고 "x는 피타" 는 안 된다(QA 5a662e2 TEXT-011)
+  const words=suggestWords(),head=line.trimStart();
+  const match=tail=>words.filter(x=>(!x.book||tail===head)&&x.w.length>tail.length&&x.w.startsWith(tail)).sort((a,b)=>a.r-b.r||a.w.length-b.w.length);
+  if(two)for(const x of match(two))push({kind:'more',text:x.w,from:c-two.length});   // 괄호 열 → 괄호 열고 가 먼저
+  if(head!==one&&head!==two)for(const x of match(head))push({kind:'more',text:x.w,from:c-head.length});   // 세 낱말 이상 이름
+  if(!/[0-9A-Za-z]$/.test(line.slice(0,line.length-one.length)))for(const x of suggestPicks(one))push({kind:'pick',text:x.text,note:x.note,from:c-one.length});   // 에프 → F · f, 이 → 2 · E · e
+  for(const x of match(one))push({kind:'more',text:x.w,from:c-one.length});
+  if(!out.length&&one.length>=2&&!words.some(x=>x.w===one)&&/[가-힣]/.test(speakRule(one))){   // 못 읽는 낱말 → 가까운 아는 말(같은 말은 빼고)
+   const j=jamo(one),near=words.filter(x=>!x.book).map(x=>({w:x.w,r:x.r,d:editDistance(j,jamo(x.w))})).filter(x=>x.d>0&&x.d<=Math.max(1,Math.floor(j.length/4))).sort((a,b)=>a.d-b.d||a.r-b.r);
+   for(const x of near.slice(0,3))push({kind:'fix',text:x.w,from:c-one.length});
+  }
+ }
+ const add=s=>{if(!out.some(o=>o.text===s.text))out.push(s);};   // 넷까지만 보이므로 쓰는 낱말 잇기가 넷이면 괄호 닫고 는 빠진다
+ if(/(분의|루트)\s*$/.test(line))out.unshift({kind:'add',text:'괄호 열고',from:c});   // 2분의 → 괄호 열고 가 맨 먼저(긴 분수, QA TEXT-006·010)
+ const opens=(line.match(/괄호\s*열[고기]|여는\s*괄호/g)||[]).length,closes=(line.match(/괄호\s*닫[고기]|닫는\s*괄호/g)||[]).length;
+ if(opens>closes&&!/괄호\s*열[고기]\s*$/.test(line))add({kind:'add',text:'괄호 닫고',from:c});
+ return out.slice(0,4);
+}
+// 추천 하나를 넣은 글 — 화면 쪽 suggestApply 와 같은 규칙(check.js 도 쓴다)
+function suggestInsert(v,c,s){const from=s.kind==='add'?c:s.from,rest=v.slice(c);const ins=(s.kind==='add'&&from>0&&!/\s$/.test(v.slice(0,from))?' ':'')+s.text+(/^\s/.test(rest)?'':' ');return{text:v.slice(0,from)+ins+rest,caret:from+ins.length};}
+// 위 단추 — 누르면 입력 칸 커서 자리에 넣는다(| 는 넣은 뒤 커서 자리)
+const MATH_KEYS=[['x²','^2','제곱'],['xⁿ','^','위첨자'],['xₙ','_','아래첨자'],['a⁄b','/','분수'],['√','√(|)','루트'],['π','π','파이'],['θ','θ','세타'],['∞','∞','무한대'],
+ ['≤','≤','작거나 같다'],['≥','≥','크거나 같다'],['≠','≠','같지 않다'],['±','±','플러스 마이너스'],['×','×','곱하기'],['÷','÷','나누기'],['°','°','도'],['≈','≈','약'],
+ ['→','→','화살표'],['∑','∑','합'],['∫','∫','적분'],['Δ','Δ','델타'],['α','α','알파'],['β','β','베타'],['∈','∈','원소'],['∴','∴','그러므로']];
 function convert(text,style){
  if(style.fn)return style.fn(text,style);
  if(style.sets)return toAlien(text,style);
@@ -532,38 +1519,216 @@ const aiStatus=document.getElementById('ai-status');
 const aiCards=Array.from({length:3},()=>{
  const button=document.createElement('button');button.type='button';button.className='result-card ai-card';
  button.innerHTML='<span class="card-meta"><span class="style-name"></span><span class="copy-icon">'+copySVG+'</span></span><span class="result-text"></span>';
- button.addEventListener('click',()=>copyResult(button));document.getElementById('ai-row').append(button);return button;
+ button.addEventListener('click',()=>pickCard(button));document.getElementById('ai-row').append(button);return button;
 });
+// 미리보기 (2026-12-03) — 탭마다 고른 글씨체를 기억한다. 칸을 누르면 복사하고 미리보기도 그 글씨체로 바뀐다. 고르기 전에는 목록 첫 칸. 미리보기를 누르면 다시 복사
+const previewBox=document.getElementById('preview'),previewCard=document.getElementById('preview-card');
+const previewName=document.getElementById('preview-name'),previewText=document.getElementById('preview-text'),previewShare=document.getElementById('preview-share');
+// 그림 보내기(2026-12-03 happy_various "카톡에 붙여넣으려고 했는데 … 어디에 어떻게 붙일수 있는거야?") — 폰의 공유 창으로 카카오톡 등에 그림을 바로 보낸다.
+// 그림은 보내기로만(2026-12-04 "찍으면 텍스트복사만 되게 하고 이미지는 보내기로") — 클립보드 그림은 브라우저마다 달랐다(크롬 그림, 네이버 글자, 삼성 인터넷 아무것도 안 붙음).
+// 공유 창이 그림을 받지 못하는 브라우저에서는 그림 창을 띄워 길게 눌러(컴퓨터는 오른쪽 단추) 복사·저장하게 한다
+const canShareFiles=(()=>{try{return !!(navigator.canShare&&navigator.canShare({files:[new File([''],'수식.png',{type:'image/png'})]}));}catch(_){return false;}})();
+const typesetBlob=r=>r.png||(r.png=typesetPNG(r).then(b=>(r.blob=b)));
+previewShare.addEventListener('click',async()=>{
+ const r=previewCard.typesetData;if(!r)return;
+ let blob;try{blob=r.blob||await typesetBlob(r);}catch(_){showToast('그림을 만들지 못했어요');return;}
+ if(!canShareFiles){openManual('',blob);return;}
+ try{await navigator.share({files:[new File([blob],'수식.png',{type:'image/png'})]});}
+ catch(e){if(!e||e.name!=='AbortError')openManual('',blob);}
+});
+const picked={};let shown=[];
+function renderPreview(){
+ const text=typed(),empty=!text.trim(),style=shown.find(s=>s.id===picked[lang])||shown[0];
+ previewCard.classList.remove('copied');clearTimeout(previewCard.copyTimer);
+ previewCard.styleId=style?style.id:'';previewCard.copyText=style&&!empty?convert(text,style):'';previewCard.disabled=!previewCard.copyText;
+ previewName.textContent=!style?'미리보기':'미리보기 · '+style.name+(picked[lang]===style.id?' · 누르면 다시 복사':' · 칸을 누르면 바뀌어요');
+ previewText.textContent=empty?'글씨 칸을 누르면 여기에 끝까지 보여요':previewCard.copyText;previewText.scrollTop=0;
+ previewBox.classList.toggle('tex',!!(style&&style.tex));previewCard.querySelector('.copy-icon').innerHTML=copySVG;
+ previewBox.classList.toggle('img',!!(style&&style.img));previewCard.typesetKey='';previewShare.hidden=true;if(style&&style.img&&!empty)paintTypeset(previewText,previewCard,style,previewCard.copyText,1.5);
+ previewCard.setAttribute('aria-label',style&&!empty?'미리보기 '+style.name+' 복사':'미리보기');
+ for(const card of [...cards,...aiCards])card.classList.toggle('picked',!!card.styleId&&card.styleId===picked[lang]);
+}
+// 교과서 칸·미리보기에 그림을 넣는다. 다 그리기 전에 글이 바뀌면 버린다. 받기에 실패하면 교과서 칸을 빼고 다시 그린다
+function paintTypeset(el,owner,style,tex,scale){
+ const key=style.font+'\n'+tex;owner.typesetKey=key;owner.typesetData=undefined;
+ const put=r=>{
+  if(owner.typesetKey!==key)return;owner.typesetData=r;
+  if(!r){el.textContent='이 수식은 그리지 못했어요';return;}
+  if(owner===previewCard)previewShare.hidden=false;   // 보내기 단추
+  if(owner===previewCard)typesetBlob(r).catch(()=>{});   // 보내기를 누르면 바로 공유 창이 열리게 PNG 를 미리 만든다(기다리면 폰이 공유를 막는다)
+  // 여러 줄·행렬처럼 키가 큰 수식은 칸에 다 넣으면 점이 된다 — 칸에는 윗부분을 읽을 만한 크기로(아래는 잘림), 미리보기는 너무 커지지 않게
+  const im=new Image(),tall=r.h>48;im.alt=tex;im.decoding='async';
+  if(scale===1&&tall){im.style.width=Math.round(r.w*.6)+'px';im.style.maxHeight='none';}
+  else if(scale!==1)im.style.width=Math.round(r.w*(r.h>140?1:scale))+'px';
+  el.classList.toggle('tall',scale===1&&tall);im.src=r.url;el.replaceChildren(im);
+ };
+ const hit=typesetCached(style.font,tex);if(hit!==undefined){put(hit);return;}
+ el.textContent='수식 그리는 중…';
+ typeset(style.font,tex).then(put,()=>{if(owner.typesetKey===key)el.textContent='수식 그림을 받지 못했어요';clearTimeout(TYPESET.retry);TYPESET.retry=setTimeout(render,50);});
+}
+function pickCard(card){if(card.styleId&&card.copyText){picked[lang]=card.styleId;renderPreview();}copyResult(card);}
+previewCard.addEventListener('click',()=>copyResult(previewCard));
 // 아래 칸은 글씨체 수만큼 만든다(영문 24, 한글 20 안팎) — 모자라면 더 만들고 남으면 숨긴다
 const cards=[];
 function cardAt(i){
  while(cards.length<=i){
   const button=document.createElement('button');button.type='button';button.className='result-card';
   button.innerHTML='<span class="card-meta"><span class="style-name"></span><span class="copy-icon">'+copySVG+'</span></span><span class="result-text"></span>';
-  button.addEventListener('click',()=>copyResult(button));grid.append(button);cards.push(button);
+  button.addEventListener('click',()=>pickCard(button));grid.append(button);cards.push(button);
  }
  return cards[i];
 }
 function showToast(message){clearTimeout(toastTimer);toast.textContent=message;toast.classList.add('show');toastTimer=setTimeout(()=>toast.classList.remove('show'),1800);}
 function render(){
- const text=typed();const empty=!text.trim();const ko=lang==='ko';
+ const text=typed();const empty=!text.trim();const ko=lang==='ko',math=lang==='math';
  // Korean: phrases the page knows (생일 축하해 → 🎂 · 생日 축하海 · BIRTHDAY 축하해) show only when they change the text.
  const said=ko&&!empty?SAY_STYLES.filter(s=>convert(text,s)!==text):[];
- const chosen=[...(EV?(ko?[PPAE_STYLE,EVENT_STYLE]:[EVENT_STYLE]):[]),...LISTS[lang].filter(s=>!SAY_STYLES.includes(s)||said.includes(s))];
+ const chosen=math?mathShown(text):[...(EV?(ko?[PPAE_STYLE,EVENT_STYLE]:[EVENT_STYLE]):[]),...LISTS[lang].filter(s=>!SAY_STYLES.includes(s)||said.includes(s))];
  count.textContent=chosen.length;
- legend.textContent=said.length?'많이 쓰는 순서 · 보라 칸은 한자·이모지·영어 장난':'많이 쓰는 순 · ↕\uFE0E 더 보기 · ↔\uFE0E '+(ko?'영문':'한글');
- if(EV)legend.textContent=(ko?'1·2번은 빼빼로데이 한정':'1번은 빼빼로데이 막대 글씨')+' · '+legend.textContent;
+ legend.textContent=math?'모양이 다른 것만 · 옆으로 밀면 한글':said.length?'많이 쓰는 순서 · 보라 칸은 한자·이모지·영어 장난':'많이 쓰는 순 · ↕\uFE0E 더 보기 · ↔\uFE0E '+(ko?'영문·수식':'한글·수식');
+ if(EV&&!math)legend.textContent=(ko?'1·2번은 빼빼로데이 한정':'1번은 빼빼로데이 막대 글씨')+' · '+legend.textContent;
  counter.textContent=source.value.length+' / 500';   // 입력 칸 maxlength 와 같은 단위로 센다(이모지는 2) — 표시가 남았는데 입력이 막히지 않게(QA TEXT-001)
  document.getElementById('clear').disabled=!text;
- const unchanged=!empty&&!(ko?HANGUL:/[A-Za-z0-9]/).test(text);note.classList.toggle('unsupported',unchanged);
- noteText.textContent=ko?(unchanged?'한글을 입력해 주세요':'외계어 · 닮은 외국 글자로 써요'):unchanged?'영문을 입력해 주세요':'숫자는 일부 스타일만 지원';
+ const unchanged=!empty&&(math?convert(text,MATH_STYLES[0])===text&&convert(text,MATH_STYLES[MATH_STYLES.length-1])===text:!(ko?HANGUL:/[A-Za-z0-9]/).test(text));note.classList.toggle('unsupported',unchanged);
+ noteText.textContent=math?(unchanged?'3 곱하기 4 · 루트 2 · 2분의 1 처럼 읽는 대로 써 보세요':'읽는 대로 써요 · 곱하기 · 루트 · 제곱'):ko?(unchanged?'한글을 입력해 주세요':'외계어 · 닮은 외국 글자로 써요'):unchanged?'영문을 입력해 주세요':'숫자는 일부 스타일만 지원';
  for(let i=chosen.length;i<cards.length;i++)cards[i].hidden=true;
- chosen.forEach((style,i)=>{const card=cardAt(i);card.hidden=false;card.classList.remove('copied');card.classList.toggle('said',said.includes(chosen[i]));card.classList.toggle('ev',!!chosen[i].ev);card.classList.toggle('bear',!!chosen[i].bear);clearTimeout(card.copyTimer);card.styleId=chosen[i].id;card.copyText=empty?'':convert(text,chosen[i]);card.disabled=empty;card.querySelector('.style-name').textContent=String(i+1).padStart(2,'0')+' '+chosen[i].name;card.querySelector('.result-text').textContent=empty?(ko?'한글 입력':'영문 입력'):card.copyText;card.querySelector('.copy-icon').innerHTML=copySVG;card.setAttribute('aria-label',chosen[i].name+' 스타일 복사');});
+ chosen.forEach((style,i)=>{const card=cardAt(i);card.hidden=false;card.classList.remove('copied');card.classList.toggle('said',said.includes(chosen[i]));card.classList.toggle('ev',!!chosen[i].ev);card.classList.toggle('bear',!!chosen[i].bear);card.classList.toggle('tex',!!chosen[i].tex);clearTimeout(card.copyTimer);card.styleId=chosen[i].id;card.copyText=empty?'':convert(text,chosen[i]);card.disabled=empty;card.querySelector('.style-name').textContent=String(i+1).padStart(2,'0')+' '+chosen[i].name;card.querySelector('.result-text').textContent=empty?LANG[lang].label:card.copyText;card.querySelector('.copy-icon').innerHTML=copySVG;card.setAttribute('aria-label',chosen[i].name+' 스타일 복사');
+  card.classList.toggle('img',!!style.img);card.typesetKey='';if(style.img&&!empty)paintTypeset(card.querySelector('.result-text'),card,style,card.copyText,1);});
  renderAI();
+ shown=chosen;renderPreview();
+ if(math)speakQueue();
+ noteSpeak();
+ suggestUpdate();
 }
+// 읽는 말 AI (2026-12-03 happy_various "3차 모델로 붙이고") — 규칙이 먼저 읽는다. 한글이 있는 줄은 작은 모델(LLM Kit local-seq2seq-v1, 약 280만 개 숫자)에도 묻는다.
+// 모델(3.9MB)은 수식 탭에서 한글을 쓸 때 처음 한 번 받는다. 페이지 안(Web Worker)에서만 돈다 — 입력한 글은 밖으로 나가지 않는다. 못 받으면 규칙만 쓰고 안내한다.
+// 모델 답을 쓰는 때(QA TEXT-005 — 점수 하나로 규칙의 맞는 답을 덮어 lim 의 분모, e^(iπ) 의 지수가 바뀌었다):
+//  · 규칙이 다 못 읽은 줄(한글이 남음) + 모델 확신(점수 -0.05 이상) → 저절로 모델 답
+//  · 규칙이 다 읽은 줄인데 모델이 확신하며 다르게 읽음 → 규칙 답을 두고, 안내 칸 '바꿔 보기'로 사용자가 고른다(되돌리기 됨)
+const SPEAK_URL='assets/speak-model.json?v=1b1d26ec',SPEAK_MIN=-0.05;
+const speak={state:'idle',worker:null,timer:0,asked:new Set(),seq:0,waiting:new Map(),alt:new Map(),picked:new Set()};
+const speakTex=s=>{try{return texText(mathParse(s)).replace(/\s+/g,'');}catch(_){return '\u0001'+s;}};
+const speakLines=text=>text.split('\n').map(speakKey).filter(l=>/[가-힣]/.test(l)&&!bookSay(l));
+function speakQueue(){
+ clearTimeout(speak.timer);
+ if(lang!=='math'||speak.state==='failed')return;
+ const lines=speakLines(typed()).filter(l=>!SPEAK_AI.has(l)&&!speak.asked.has(l));
+ if(lines.length)speak.timer=setTimeout(()=>lines.forEach(speakAsk),350);   // 치는 동안은 묻지 않는다
+}
+function speakAsk(line){
+ if(speak.asked.has(line)||speak.state==='failed')return;
+ speak.asked.add(line);
+ if(!speak.worker){
+  try{speak.worker=new Worker(URL.createObjectURL(new Blob([document.getElementById('speak-worker').textContent],{type:'text/javascript'})));}
+  catch(_){speak.state='failed';return;}
+  speak.state='loading';
+  speak.worker.onmessage=e=>speakDone(e.data);
+  speak.worker.onerror=()=>{speak.state='failed';speak.waiting.clear();render();};
+ }
+ const id=++speak.seq;speak.waiting.set(id,line);
+ speak.worker.postMessage({url:new URL(SPEAK_URL,location.href).href,id,text:line});
+ noteSpeak();
+}
+function speakDone(r){
+ const line=speak.waiting.get(r.id);speak.waiting.delete(r.id);
+ if(r.error){speak.state='failed';speak.waiting.clear();render();return;}
+ speak.state='on';
+ if(line!==undefined&&r.text&&r.score>=SPEAK_MIN&&!/[가-힣]/.test(r.text)){
+  const rule=speakRule(line);
+  if(speakTex(rule)!==speakTex(r.text)){
+   if(/[가-힣]/.test(rule)){SPEAK_AI.set(line,r.text);speakForget();}   // 규칙이 다 못 읽은 줄만 AI 가 대신
+   else speak.alt.set(line,r.text);   // 규칙이 다 읽은 줄 — 바꾸지 않고 '바꿔 보기'로 보여 준다
+  }
+ }
+ if(lang==='math')render();
+}
+const speakForget=()=>{mathMemo=['',[]];typesetMemo=['',''];};
+// 안내 칸의 '바꿔 보기'·'되돌리기' — 지금 글의 줄 가운데 AI 가 다르게 읽은 줄을 모두 바꾸거나 되돌린다
+function speakToggle(){
+ const lines=typed().split('\n').map(speakKey),picked=lines.filter(l=>speak.picked.has(l));
+ if(picked.length)for(const l of picked){speak.picked.delete(l);SPEAK_AI.delete(l);}
+ else for(const l of lines)if(speak.alt.has(l)){speak.picked.add(l);SPEAK_AI.set(l,speak.alt.get(l));}
+ speakForget();render();
+}
+noteText.addEventListener('click',()=>{if(noteText.dataset.act)speakToggle();});
+noteText.addEventListener('keydown',e=>{if(noteText.dataset.act&&(e.key==='Enter'||e.key===' ')){e.preventDefault();speakToggle();}});
+// 안내 칸: 받는 중 > 긴 분수 요령(QA TEXT-006, 규칙도 AI 도 잘 틀리는 자리라 먼저) > 되돌리기 > 바꿔 보기 > AI 가 대신 읽음 > 못 받음.
+// 긴 분수 요령을 보일 때도 AI 의 다른 읽기가 있으면 끝에 붙여 누를 수 있게 둔다
+function noteSpeak(){
+ if(lang!=='math'){noteText.dataset.act='';noteText.removeAttribute('role');noteText.removeAttribute('tabindex');return;}
+ const t=typed(),lines=t.split('\n').map(speakKey);
+ const picked=lines.some(l=>speak.picked.has(l)),alt=lines.some(l=>speak.alt.has(l));
+ let msg='',act='';
+ if(speak.waiting.size)msg=speak.state==='loading'?'✨ AI 읽기 모델 받는 중…':'✨ AI가 읽는 중…';
+ else if(/분의|나누기/.test(t)){msg='긴 분수는 괄호 열고…닫고로 · 근의 공식처럼 이름도 돼요';if(picked){msg+=' · AI 읽기 되돌리기';act='undo';}else if(alt){msg+=' · AI 읽기 보기';act='alt';}}
+ else if(picked){msg='✨ AI 읽기로 바꿨어요 · 되돌리기';act='undo';}
+ else if(alt){msg='✨ AI는 다르게 읽었어요 · 바꿔 보기';act='alt';}
+ else if(lines.some(l=>SPEAK_AI.has(l)))msg='✨ AI가 읽었어요 · 틀리면 괄호 열고 … 괄호 닫고로 묶어요';
+ else if(speak.state==='failed'&&/[가-힣]/.test(t))msg='AI 읽기를 받지 못해 규칙으로만 읽어요';
+ if(msg)noteText.textContent=msg;
+ noteText.dataset.act=act;
+ if(act){noteText.setAttribute('role','button');noteText.tabIndex=0;}else{noteText.removeAttribute('role');noteText.removeAttribute('tabindex');}
+}
+// 자동 완성(2026-12-03 happy_various "사용자가 너무나 자유로운 것을 조금 막을 수 있게 자동 완성 … 강제로 자동으로 변환시키지는 말고 … 탭이나 뭐 이런 걸로 쉽고 빠르게 고를 수 있도록" → '둘 다').
+// 규칙이 확실히 읽는 말만 추천한다(읽는 말 표 SPEAK · 공식집 이름). 고를 때만 넣는다: 입력 칸 위 추천 줄(누르기) · 회색 미리 글씨와 Enter · Alt+숫자. Tab · Shift+Tab 은 고를 칩을 옮긴다(2026-12-04 happy_various "탭으로 자동으로 쓰게 하지 말고 엔터로 쓰게 해줘. 탭은 자동완성을 이동하게"). Esc 는 다음 입력까지 숨김.
+//  1) 쓰는 중인 낱말 잇기("제" → 제곱 · 제곱근)  2) 분의·루트 뒤 '괄호 열고', 덜 닫은 괄호에 '괄호 닫고'(긴 분수 — QA TEXT-006 의 한계를 미리 막는다)
+//  3) 규칙이 못 읽는 낱말은 가까운 아는 말로 고쳐 쓰기("재곱" → 제곱). 무엇을 추천할지는 수식 쪽 suggestList(check.js 가 회귀를 본다)
+const suggest={list:[],sel:0,key:'',hidden:false,bar:document.getElementById('suggest'),ghost:document.getElementById('ghost')};
+function suggestCompute(){
+ const v=source.value,c=source.selectionStart??v.length;
+ if(lang!=='math'||c!==source.selectionEnd||suggest.hidden)return[];
+ return suggestList(v.slice(0,c),v.slice(c));
+}
+const keysRow=document.getElementById('suggest-keys');
+function suggestUpdate(){
+ const list=suggestCompute(),key=list.map(s=>s.kind+s.text).join('|');suggest.list=list;
+ if(key!==suggest.key){suggest.key=key;suggest.sel=0;}   // 추천이 바뀌면 다시 첫 칩부터
+ const bar=suggest.bar,fine=matchMedia('(pointer:fine)').matches,sel=suggest.sel;
+ bar.replaceChildren(...list.map((s,i)=>{
+  const b=document.createElement('button');b.type='button';b.className=s.kind+(i===sel?' on':'');b.textContent=(s.kind==='fix'?'→ ':s.kind==='add'?'+ ':'')+s.text;
+  if(s.note){const m=document.createElement('small');m.textContent=s.note;b.append(m);}   // F 대문자 · 2 숫자
+  if(fine){const k=document.createElement('kbd');k.textContent=i===sel?'Enter':'Alt+'+(i+1);b.append(k);}
+  b.setAttribute('aria-label',(s.kind==='fix'?'고쳐 쓰기 ':s.kind==='pick'?'바꿔 넣기 ':'넣기 ')+s.text+(s.note?' '+s.note:''));
+  b.addEventListener('mousedown',e=>e.preventDefault());   // 입력 칸에서 키보드가 내려가지 않게
+  b.addEventListener('click',()=>suggestApply(s));
+  return b;
+ }));
+ // 줄 바꿈·닫기·나가기도 보이게(QA 4043e38 TEXT-014) — 추천 줄 바로 아래 늘 같은 한 줄. 추천 줄 끝에 두면 좁은 화면에서 가려지고(a3583f6),
+ // 넘칠 때만 옮기면 칩 수가 바뀔 때 기호판이 오르내려 누르려던 단추 대신 다른 것이 눌린다(21576b3 TEXT-016)
+ const help=fine&&list.length>0;keysRow.hidden=!help;
+ if(help&&!keysRow.firstChild){const h=document.createElement('span');h.className='keys-help';h.textContent='Shift+Enter 줄 바꿈 · Esc 닫기 · 닫은 뒤 Tab 다음 칸';keysRow.append(h);}
+ // 회색 미리 글씨 — 고른 칩이 끝에서 낱말을 잇는 추천일 때만
+ const s=list[sel],v=source.value,c=source.selectionEnd??v.length;
+ suggest.ghost.replaceChildren();
+ if(s&&s.kind==='more'&&c===v.length){
+  const g=document.createElement('span');g.className='g';g.textContent=s.text.slice(c-s.from);
+  suggest.ghost.append(document.createTextNode(v),g);suggest.ghost.scrollTop=source.scrollTop;
+ }
+}
+function suggestApply(s){
+ if(!s)return;
+ const v=source.value,{text:nv,caret}=suggestInsert(v,source.selectionEnd??v.length,s);
+ if(nv.length>500){showToast('입력 칸이 가득 찼어요');return;}
+ if(composing){source.blur();composing=false;}   // 한글 조합 중이면 먼저 끝낸다
+ source.value=nv;
+ source.focus({preventScroll:true});source.setSelectionRange(caret,caret);
+ clearTimeout(inputTimer);render();
+}
+source.addEventListener('keydown',e=>{
+ if(lang!=='math'||!suggest.list.length||e.isComposing)return;
+ const keys=matchMedia('(pointer:fine)').matches;   // 폰 화면 키보드의 Enter 는 늘 줄 바꿈 — 폰은 칩을 누른다(QA TEXT-014)
+ const plain=keys&&!e.altKey&&!e.ctrlKey&&!e.metaKey,n=suggest.list.length;
+ if(e.key==='Tab'&&plain){e.preventDefault();suggest.sel=(suggest.sel+(e.shiftKey?n-1:1))%n;suggestUpdate();}   // Tab 다음 · Shift+Tab 앞 칩, 끝에서 처음으로 돈다
+ else if(e.key==='Enter'&&plain&&!e.shiftKey){e.preventDefault();suggestApply(suggest.list[suggest.sel]);}   // 줄 바꿈은 Shift+Enter 나 Esc 뒤 Enter
+ else if(e.altKey&&/^[1-4]$/.test(e.key)&&suggest.list[+e.key-1]){e.preventDefault();suggestApply(suggest.list[+e.key-1]);}
+ else if(e.key==='Escape'){suggest.hidden=true;suggestUpdate();}
+});
+source.addEventListener('input',()=>{suggest.hidden=false;suggestUpdate();});   // 한글 조합 중에도 바로
+for(const ev of ['click','keyup','select'])source.addEventListener(ev,e=>{if(ev!=='keyup'||/^Arrow|Home|End/.test(e.key))suggestUpdate();});
+source.addEventListener('scroll',()=>{suggest.ghost.scrollTop=source.scrollTop;});
 // AI box: three cards of its own. While the AI is reading the text they show a working state, never stale picks.
 function renderAI(){
- if(ai.state==='failed')return;
+ if(ai.state==='failed'||lang==='math')return;   // 수식 탭은 AI 칸 대신 기호 단추
  const text=typed(),key=aiKey(),ko=lang==='ko',readable=(ko?HANGUL:/[A-Za-z가-힣]/).test(text);
  const mood=ai.state==='on'&&aiCache.has(key)?aiCache.get(key):undefined;
  const working=ai.state==='loading'||(!!text.trim()&&readable&&mood===undefined);
@@ -580,6 +1745,7 @@ function renderAI(){
   card.querySelector('.style-name').textContent=style?'AI '+String(i+1).padStart(2,'0')+' '+style.name:'AI '+String(i+1).padStart(2,'0');
   card.querySelector('.result-text').textContent=style?card.copyText:wait;card.querySelector('.copy-icon').innerHTML=copySVG;
   card.setAttribute('aria-label',style?'AI 추천 '+style.name+' 스타일 복사':'AI 추천 칸 '+(i+1)+', '+wait);
+  card.classList.toggle('picked',!!style&&style.id===picked[lang]);
  });
 }
 function fallbackCopy(text){
@@ -589,15 +1755,33 @@ function fallbackCopy(text){
 }
 // 복사 수(2026-11-04 marketing-kit '어떤 스타일이 실제로 쓰이는지') — 스타일 id·글자 종류·AI 칸인지만 보낸다, 쓴 글은 안 보낸다.
 // second-syntax.com 에서 온 것만 센다(Worker 가 Origin 확인) — 이 저장소 counter/ (SECOND SYNTAX 계정, D076)
+// 수식 탭 복사는 보내지 않는다(2026-12-02) — Worker 가 글자 종류 en·ko 만 받는다. 세려면 Worker 와 페이지 안내를 같이 고친다.
 const COPY_API='https://second-syntax-copies.second-syntax.workers.dev/v1/copy';
-function countCopy(card){if(!card.styleId)return;const body=JSON.stringify({s:card.styleId,l:lang,a:aiCards.includes(card)});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(COPY_API,body)))fetch(COPY_API,{method:'POST',body,keepalive:true,mode:'no-cors'}).catch(()=>{});}catch(_){}}
+function countCopy(card){if(!card.styleId||lang==='math')return;const body=JSON.stringify({s:card.styleId,l:lang,a:aiCards.includes(card)});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(COPY_API,body)))fetch(COPY_API,{method:'POST',body,keepalive:true,mode:'no-cors'}).catch(()=>{});}catch(_){}}
+// 복사 표시는 한 칸에만 — 빠르게 여러 칸을 눌러도 앞 칸의 초록이 남지 않게(2026-12-04 happy_various "이전 잔상이 안 남게")
+let copiedCard=null;
+function unmarkCopied(card){clearTimeout(card.copyTimer);card.classList.remove('copied');card.querySelector('.copy-icon').innerHTML=copySVG;if(copiedCard===card)copiedCard=null;}
+function markCopied(card){if(copiedCard&&copiedCard!==card)unmarkCopied(copiedCard);copiedCard=card;card.classList.add('copied');card.querySelector('.copy-icon').innerHTML=checkSVG;clearTimeout(card.copyTimer);card.copyTimer=setTimeout(()=>unmarkCopied(card),1600);}
+// 누르면 늘 글자로 복사한다. 교과서 칸은 그림 대신 같은 수식을 글자(기본 수식 칸)로 — 그림은 미리보기의 보내기로(2026-12-04)
 async function copyResult(card){
- const text=card.copyText;if(!text)return;
+ const img=!!card.typesetKey,before=card.copyText,text=img?MATH_STYLES[0].fn(typed()):before;if(!text)return;
  let ok=false;
  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);ok=true;}else{ok=fallbackCopy(text);}}catch(_){ok=fallbackCopy(text);}
- if(ok){countCopy(card);showToast('복사했어요! 원하는 곳에 붙여넣기');if(card.copyText===text){card.classList.add('copied');card.querySelector('.copy-icon').innerHTML=checkSVG;clearTimeout(card.copyTimer);card.copyTimer=setTimeout(()=>{card.classList.remove('copied');card.querySelector('.copy-icon').innerHTML=copySVG;},1600);}}
- else{manualText.value=text;manualDialog.showModal();manualText.focus();manualText.select();}
+ if(ok){countCopy(card);showToast(img?'글자 수식으로 복사했어요 · 그림은 위 보내기':'복사했어요! 원하는 곳에 붙여넣기');if(card.copyText===before)markCopied(card);}
+ else openManual(text);
 }
+const manualTitle=document.getElementById('manual-title'),manualNote=document.getElementById('manual-note'),manualImg=document.getElementById('manual-img'),shareImg=document.getElementById('share-img');let manualFile=null;
+function openManual(text,blob){
+ const img=!!blob;manualText.hidden=img;manualImg.hidden=!img;
+ manualTitle.textContent=img?'수식 그림':'글씨를 길게 눌러 복사해주세요';
+ manualNote.textContent=img?'아래 그림을 길게 눌러(컴퓨터는 오른쪽 단추) 복사하거나 저장해요.':'이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.';
+ if(manualImg.src.startsWith('blob:'))URL.revokeObjectURL(manualImg.src);
+ manualFile=img?new File([blob],'수식.png',{type:'image/png'}):null;
+ try{shareImg.hidden=!(manualFile&&navigator.canShare&&navigator.canShare({files:[manualFile]}));}catch(_){shareImg.hidden=true;}
+ if(img)manualImg.src=URL.createObjectURL(blob);else manualText.value=text;
+ manualDialog.showModal();if(!img){manualText.focus();manualText.select();}
+}
+shareImg.addEventListener('click',()=>{if(manualFile)navigator.share({files:[manualFile]}).catch(()=>{});});
 function queueInput(){clearTimeout(inputTimer);if(composing)return;autoLang();inputTimer=setTimeout(render,120);queueAI();}
 source.addEventListener('input',queueInput);
 source.addEventListener('compositionstart',()=>{composing=true;clearTimeout(inputTimer);});
@@ -614,35 +1798,40 @@ if(EV){
  document.querySelectorAll('[data-ev]').forEach(b=>b.addEventListener('click',()=>{clearTimeout(inputTimer);source.value=EV_MSG[lang][+b.dataset.ev];render();queueAI();showToast('문구를 넣었어요 · 위 1번 칸을 눌러 복사');}));
 }
 document.querySelectorAll('[data-sample]').forEach(button=>button.addEventListener('click',()=>{clearTimeout(inputTimer);source.value=button.dataset.sample;render();queueAI();}));
-document.getElementById('done').addEventListener('click',()=>{clearTimeout(inputTimer);render();source.blur();});
 document.getElementById('close-dialog').addEventListener('click',()=>manualDialog.close());
 // 한글판 (2026-11-03): the 영문·한글 tabs swap the style list. Typing only Korean (or only English) moves to the matching tab;
 // mixed text keeps the current one. #ko in the address opens the Korean tab, so the shared link lands there too.
 const LANG={
  en:{label:'영문 입력',panel:'영문 텍스트 입력',start:'INJEONG',sample:'Daebak!!',script:/[A-Za-z]/},
- ko:{label:'한글 입력',panel:'한글 텍스트 입력',start:'사랑해',sample:'오늘도 화이팅',script:HANGUL}
+ ko:{label:'한글 입력',panel:'한글 텍스트 입력',start:'사랑해',sample:'오늘도 화이팅',script:HANGUL},
+ math:{label:'수식 입력',panel:'수식 입력',start:'루트 2 곱하기 루트 2는 2',sample:'근의 공식'}   // 읽는 말로 시작한다(2026-12-03)
 };
+const TABS=['en','ko','math'];
 const langBtns=document.querySelectorAll('[data-lang]');
 const sampleBtn=document.querySelector('[data-sample]');
 function setLang(next){
  lang=next;const L=LANG[next],ko=next==='ko';
  langBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===next)));
- document.documentElement.classList.toggle('ko',ko);
+ document.documentElement.classList.toggle('ko',ko);document.documentElement.classList.toggle('math',next==='math');
  document.getElementById('input-label').textContent=L.label;document.getElementById('input-panel').setAttribute('aria-label',L.panel);
  source.placeholder=L.label+' → 위에서 골라 복사';
  sampleBtn.dataset.sample=L.sample;sampleBtn.setAttribute('aria-label',L.sample+' 예시 입력');
  results.scrollTop=0;
  try{localStorage.setItem('ts-lang',next);}catch(_){}
- try{history.replaceState(null,'',ko?'#ko':location.pathname+location.search);}catch(_){}
+ try{history.replaceState(null,'',next==='en'?location.pathname+location.search:'#'+next);}catch(_){}
 }
+// 영문·한글만 서로 따라 바뀐다. 수식 탭에서는 x^2 같은 영문 글자가 들어가도 그대로 둔다.
 function autoLang(){
+ if(lang==='math')return;
  const t=typed(),ko=HANGUL.test(t),en=/[A-Za-z]/.test(t);
  if(ko!==en&&lang!==(ko?'ko':'en'))setLang(ko?'ko':'en');
 }
-const SAMPLES=Object.values(LANG).flatMap(L=>[L.start,L.sample]);
+const SAMPLES=Object.values(LANG).flatMap(L=>[L.start,L.sample]),kept={};
 function switchLang(next){
  if(next===lang)return false;
- clearTimeout(inputTimer);setLang(next);
+ clearTimeout(inputTimer);const from=lang;kept[from]=source.value;setLang(next);
+ // 수식과 글은 서로 쓸모가 없다 — 수식 탭을 드나들 때는 그 탭에서 쓰던 것을 되살린다(없으면 예시). 영문·한글 사이는 쓰던 글을 그대로 둔다.
+ if((from==='math')!==(next==='math'))source.value=(kept[next]||'').trim()?kept[next]:LANG[next].start;
  const t=source.value.trim();if(!t||SAMPLES.includes(t))source.value=LANG[lang].start;
  render();queueAI();return true;
 }
@@ -655,9 +1844,10 @@ function swipeEnd(e){
  if(!swipe)return;
  const t=e.changedTouches[0],dx=t.clientX-swipe.x,dy=t.clientY-swipe.y,quick=Date.now()-swipe.at<700;swipe=null;
  if(!quick||Math.abs(dx)<60||Math.abs(dx)<2*Math.abs(dy))return;
- if(switchLang(dx<0?'ko':'en'))slide(dx<0?1:-1);
+ const next=TABS[TABS.indexOf(lang)+(dx<0?1:-1)];   // 영문 → 한글 → 수식 (2026-12-02 수식 탭)
+ if(next&&switchLang(next))slide(dx<0?1:-1);
 }
-for(const el of [note,aiBox,document.querySelector('.results-head'),results]){
+for(const el of [note,aiBox,previewBox,document.querySelector('.results-head'),results]){
  el.addEventListener('touchstart',e=>{const t=e.touches;swipe=t.length===1?{x:t[0].clientX,y:t[0].clientY,at:Date.now()}:null;},{passive:true});
  el.addEventListener('touchend',swipeEnd,{passive:true});
  el.addEventListener('touchcancel',()=>{swipe=null;},{passive:true});
@@ -667,13 +1857,13 @@ document.getElementById('download').href=window.location.href.split('#')[0];
 // SECOND SYNTAX: share the page link (system share sheet, or copy) and the intro sheet on phones.
 const PAGE_URL='https://second-syntax.com/text-style/';
 async function shareLink(){
- const ko=lang==='ko',url=PAGE_URL+(ko?'#ko':'');
- const data={title:'글씨 뚝딱 — SECOND SYNTAX',text:ko?'키보드에 없는 글씨, 한글은 외계어로 바꿔 메신저에 써요':'키보드에 없는 글씨, 영문 글씨체 22가지로 메신저에 써요',url};
+ const url=PAGE_URL+(lang==='en'?'':'#'+lang);
+ const data={title:'글씨 뚝딱 — SECOND SYNTAX',text:{ko:'키보드에 없는 글씨, 한글은 외계어로 바꿔 메신저에 써요',math:'읽는 대로 쓰면 수식이 돼요 — 루트 2 → √2, 키보드에 없는 수식 기호를 메신저에 써요'}[lang]||'키보드에 없는 글씨, 영문 글씨체 22가지로 메신저에 써요',url};
  if(navigator.share){try{await navigator.share(data);return;}catch(e){if(e&&e.name==='AbortError')return;}}
  let ok=false;
  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);ok=true;}else{ok=fallbackCopy(url);}}catch(_){ok=fallbackCopy(url);}
  if(ok)showToast('링크를 복사했어요! 붙여넣어 공유하세요');
- else{manualText.value=url;manualDialog.showModal();manualText.focus();manualText.select();}
+ else openManual(url);
 }
 document.querySelectorAll('[data-share]').forEach(button=>button.addEventListener('click',shareLink));
 const intro=document.getElementById('intro');
@@ -805,7 +1995,7 @@ function koEnglish(text){
  return out.join(' ');
 }
 function koMood(text){const en=koEnglish(text);return en?modelMood(en,ai.koModel):keywordMood(text);}
-function queueAI(){clearTimeout(aiTimer);if(ai.state==='on')aiTimer=setTimeout(askAI,300);}
+function queueAI(){clearTimeout(aiTimer);if(ai.state==='on'&&lang!=='math')aiTimer=setTimeout(askAI,300);}
 const aiKey=()=>lang+':'+typed().trim();
 // English goes to the model; on the English tab, text without Latin letters falls back to the keywords. The Korean tab reads Korean.
 function askAI(){
@@ -827,7 +2017,93 @@ window.addEventListener('resize',fitViewport);
 if(window.visualViewport)window.visualViewport.addEventListener('resize',fitViewport);
 fitViewport();
 let savedLang=null;try{savedLang=localStorage.getItem('ts-lang');}catch(_){}
-if(location.hash==='#ko'||(savedLang==='ko'&&location.hash!=='#en')){setLang('ko');source.value=LANG.ko.start;}
+// #ko·#math 주소로 들어오면 그 탭, 아니면 지난번 탭(#en 이면 영문)
+const hashLang=location.hash.slice(1),startLang=LANG[hashLang]?hashLang:LANG[savedLang]?savedLang:'en';
+if(startLang!=='en'){setLang(startLang);source.value=LANG[startLang].start;}
+// 수식 기호 단추 — 커서 자리에 넣는다. 입력 칸을 쓰던 중이면 키보드를 닫지 않는다.
+const mathKeys=document.getElementById('keys-grid');let keyFocus=false;
+mathKeys.style.setProperty('--cols',Math.ceil(MATH_KEYS.length/2));   // 두 줄
+for(const [label,insert,name] of MATH_KEYS){
+ const b=document.createElement('button');b.type='button';b.textContent=label;b.title=name;b.setAttribute('aria-label',name+' 넣기');
+ b.addEventListener('pointerdown',()=>{keyFocus=document.activeElement===source;});
+ b.addEventListener('mousedown',e=>e.preventDefault());
+ b.addEventListener('click',()=>{
+  const at=insert.indexOf('|'),t=insert.replace('|',''),s=source.selectionStart??source.value.length,e=source.selectionEnd??s;
+  if(source.value.length-(e-s)+t.length>500)return;
+  source.value=source.value.slice(0,s)+t+source.value.slice(e);
+  const caret=s+(at<0?t.length:at);
+  if(keyFocus||document.activeElement===source)source.focus({preventScroll:true});
+  source.setSelectionRange(caret,caret);clearTimeout(inputTimer);render();
+ });
+ mathKeys.append(b);
+}
+// 공식집 패널 — 오른쪽에서 열린다. 검색은 이름·사람·영어 이름·분야·수식, 한글 초성(ㅍㅌㄱㄹㅅ)으로. 누르면 입력 칸에 넣고 닫는다
+const book=document.getElementById('book'),bookScrim=document.getElementById('book-scrim'),bookOpenBtn=document.getElementById('book-open');
+const bookSearch=document.getElementById('book-search'),bookList=document.getElementById('book-list'),bookFields=document.getElementById('book-fields'),bookCount=document.getElementById('book-count');
+// 분야 줄은 손가락으로 밀고, 컴퓨터에서는 휠이나 마우스로 끌어 옆으로 민다(2026-12-04 happy_various "필터항목의 좌우 슬라이드가 안되고 있어"). 끈 뒤에는 단추가 눌리지 않는다
+bookFields.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&bookFields.scrollWidth>bookFields.clientWidth){bookFields.scrollLeft+=e.deltaY;e.preventDefault();}},{passive:false});
+let bookDrag=null;
+bookFields.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)bookDrag={x:e.clientX,left:bookFields.scrollLeft,moved:false};});
+addEventListener('pointermove',e=>{if(!bookDrag)return;const dx=e.clientX-bookDrag.x;if(Math.abs(dx)>4)bookDrag.moved=true;if(bookDrag.moved){bookFields.scrollLeft=bookDrag.left-dx;bookFields.classList.add('dragging');}});
+addEventListener('pointerup',()=>{if(bookDrag&&bookDrag.moved){bookFields.dragged=true;setTimeout(()=>{bookFields.dragged=false;},0);}bookDrag=null;bookFields.classList.remove('dragging');});
+bookFields.addEventListener('click',e=>{if(bookFields.dragged){e.stopPropagation();e.preventDefault();}},true);
+// 다 들어오지 못하면 좌우 화살표(2026-12-04 happy_various "너비에 다 들어오지 못하면 좌우에 화살표를 제공해") — 그쪽에 더 있을 때만 보인다
+const bookPrev=document.getElementById('book-prev'),bookNext=document.getElementById('book-next');
+function bookArrows(){const max=bookFields.scrollWidth-bookFields.clientWidth;bookPrev.hidden=bookFields.scrollLeft<=2;bookNext.hidden=bookFields.scrollLeft>=max-2;}
+const bookSlide=d=>bookFields.scrollBy({left:d*Math.round(bookFields.clientWidth*.7),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+bookPrev.addEventListener('click',()=>bookSlide(-1));bookNext.addEventListener('click',()=>bookSlide(1));
+bookFields.addEventListener('scroll',bookArrows,{passive:true});if(window.ResizeObserver)new ResizeObserver(bookArrows).observe(bookFields);else addEventListener('resize',bookArrows);
+const BOOK_CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const chosung=s=>Array.from(s,c=>{const n=c.charCodeAt(0)-0xAC00;return n>=0&&n<11172?BOOK_CHO[Math.floor(n/588)]:c;}).join('');
+const squash=s=>s.normalize('NFC').toLowerCase().replace(/[\s·\-–—'’.,()]/g,'');
+let bookField='전체',bookReady=false;
+function bookPrepare(){
+ if(bookReady)return;bookReady=true;
+ for(const e of FORMULA_BOOK){e.hay=squash([e.name,e.people,e.alias,e.field,e.f].join(' '));e.cho=chosung(squash(e.name))+' '+chosung(squash(e.people));}
+ bookFields.replaceChildren(...['전체',...BOOK_FIELDS].map(f=>{const b=document.createElement('button');b.type='button';b.textContent=f;b.setAttribute('aria-pressed',String(f===bookField));
+  b.addEventListener('click',()=>{bookField=f;bookFields.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderBook();bookList.scrollTop=0;b.scrollIntoView({block:'nearest',inline:'nearest'});});return b;}));
+ bookArrows();
+}
+function renderBook(){
+ const q=squash(bookSearch.value),cho=/^[ㄱ-ㅎ]+$/.test(q);
+ const list=FORMULA_BOOK.filter(e=>(bookField==='전체'||e.field===bookField)&&(!q||e.hay.includes(q)||(cho&&e.cho.includes(q))));
+ bookCount.textContent=list.length+'개 · 가나다 순';
+ if(!list.length){const li=document.createElement('li');li.className='book-empty';li.textContent='찾는 공식이 없어요. 다른 이름이나 사람 이름으로 찾아 보세요.';bookList.replaceChildren(li);return;}
+ bookList.replaceChildren(...list.map(e=>{
+  if(e.shown===undefined)e.shown=mathText(mathParse(e.f),MATH_MODES.basic);
+  const li=document.createElement('li'),b=document.createElement('button');b.type='button';
+  const name=document.createElement('span'),meta=document.createElement('span'),f=document.createElement('span');
+  name.className='book-name';name.textContent=e.name;meta.className='book-meta';meta.textContent=[e.field,e.people.split(',').filter(p=>/[가-힣]/.test(p)).join('·')].filter(Boolean).join(' · ');
+  f.className='book-f';f.textContent=e.shown;b.append(name,meta,f);b.setAttribute('aria-label',e.name+' 넣기');
+  b.addEventListener('click',()=>bookInsert(e));li.append(b);li.entry=e;bookSeen.observe(li);return li;
+ }));
+}
+// 목록에 보이는 공식만 교과서 글꼴 그림으로 바꾼다(스크롤하면 이어서). 그림을 못 받으면 글자 그대로
+const bookSeen=new IntersectionObserver(items=>{for(const it of items){if(!it.isIntersecting)continue;bookSeen.unobserve(it.target);bookPaint(it.target);}},{root:document.getElementById('book-list'),rootMargin:'200px 0px'});
+function bookPaint(li){
+ const e=li.entry,f=li.querySelector('.book-f');if(!e||!f||TYPESET.state==='failed')return;
+ const put=r=>{if(!r||!li.isConnected)return;const im=new Image();im.alt=e.shown;im.decoding='async';im.src=r.url;f.classList.add('img');f.replaceChildren(im);};
+ typeset(TYPESET_STYLES[0].font,typesetTex(e.f)).then(put,()=>{});
+}
+function setBook(open){
+ book.classList.toggle('open',open);bookScrim.classList.toggle('open',open);bookOpenBtn.setAttribute('aria-expanded',String(open));
+ if(open){bookPrepare();renderBook();if(matchMedia('(pointer:fine)').matches)setTimeout(()=>bookSearch.focus(),60);}
+ else if(book.contains(document.activeElement))bookOpenBtn.focus({preventScroll:true});
+}
+// 넣기: 입력 칸이 비었거나 예시 그대로면 바꾸고, 쓰던 글이 있으면 커서 자리에(줄 중간이면 새 줄로) 더한다
+function bookInsert(e){
+ const v=source.value,s=source.selectionStart??v.length,end=source.selectionEnd??s;
+ let nv,caret;
+ if(!v.trim()||SAMPLES.includes(v.trim())){nv=e.f;caret=nv.length;}
+ else{const before=v.slice(0,s),pre=before&&!before.endsWith('\n')?'\n':'';nv=before+pre+e.f+v.slice(end);caret=(before+pre+e.f).length;}
+ if(nv.length>500){showToast('입력 칸이 가득 찼어요');return;}
+ source.value=nv;source.setSelectionRange(caret,caret);setBook(false);clearTimeout(inputTimer);render();showToast(e.name+' — 넣었어요');
+}
+bookOpenBtn.addEventListener('click',()=>setBook(true));
+document.getElementById('book-close').addEventListener('click',()=>setBook(false));
+bookScrim.addEventListener('click',()=>setBook(false));
+bookSearch.addEventListener('input',()=>{renderBook();bookList.scrollTop=0;});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&book.classList.contains('open'))setBook(false);});
 render();
 </script>
 <script>
