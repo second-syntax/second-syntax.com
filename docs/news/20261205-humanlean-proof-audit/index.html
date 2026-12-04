@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>AI 수학 증명 번역 어긋남 지적, 채점기 통과한 답 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261205-humanlean-proof-audit/"><meta name="googlebot" content="noindex"><meta name="description" content="스위스 ETH 취리히 연구진이 오픈AI·액시엄 등이 AI로 만든 수학 증명의 '채점기용 번역'을 살펴보니, 원래 논문과 다른 곳이 많았다고 발표했어요. 무엇이 어긋났는지, 연구진이 만든 휴먼린(HumanLean)은 무엇인지, 어디까지 믿어야 하는지 그림 한 장과 대화로 쉽게 정리했어요."><meta property="og:title" content="AI 수학 증명 번역 어긋남 지적, 채점기 통과한 답 믿어도 될까"><meta property="og:description" content="스위스 ETH 취리히 연구진이 오픈AI·액시엄 등이 AI로 만든 수학 증명의 '채점기용 번역'을 살펴보니, 원래 논문과 다른 곳이 많았다고 발표했어요. 무엇이 어긋났는지, 연구진이 만든 휴먼린(HumanLean)은 무엇인지, 어디까지 믿어야 하는지 그림 한 장과 대화로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261205-humanlean-proof-audit/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.ClRSj7U0_236QWp.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>276</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>78</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>198</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261205-humanlean-proof-audit/" data-title="AI 수학 증명 번역 어긋남 지적, 채점기 통과한 답 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-무엇이-어긋났어요" data-toc="1-무엇이-어긋났어요" data-astro-cid-f3qesd3f>1. 무엇이 어긋났어요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-왜-문제가-돼요" data-toc="2-왜-문제가-돼요" data-astro-cid-f3qesd3f>2. 왜 문제가 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-휴먼린은-뭘-해요" data-toc="3-휴먼린은-뭘-해요" data-astro-cid-f3qesd3f>3. 휴먼린은 뭘 해요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-다들-동의해요" data-toc="4-다들-동의해요" data-astro-cid-f3qesd3f>4. 다들 동의해요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-기억하면-돼요" data-toc="5-나는-뭘-기억하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 기억하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-sabi-eeg-brain-llm/" data-astro-cid-f3qesd3f>사비 뇌파 읽는 AI 공개, 머리에 쓴 모자로 본 것 알아낼까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-microrobot-minute-training/" data-astro-cid-f3qesd3f>홍콩이공대 미세로봇 AI 10분 훈련, 혈관 속 로봇 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-amazon-ai-toy-rules/" data-astro-cid-f3qesd3f>아마존 AI 장난감 먼저 허락받아야 판매, 말하는 인형 믿고 사 줘도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261204-zoho-schools-coding-stop/" data-astro-cid-f3qesd3f>인도 조호 코딩 학교 새 학생 중단, AI 시대에 코딩 배워도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 5일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-무엇이-어긋났어요" data-astro-cid-l6a6buid>1. 무엇이 어긋났어요?</a></li><li data-astro-cid-l6a6buid><a href="#2-왜-문제가-돼요" data-astro-cid-l6a6buid>2. 왜 문제가 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#3-휴먼린은-뭘-해요" data-astro-cid-l6a6buid>3. 휴먼린은 뭘 해요?</a></li><li data-astro-cid-l6a6buid><a href="#4-다들-동의해요" data-astro-cid-l6a6buid>4. 다들 동의해요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-기억하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 기억하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>ETH 취리히 SRI 랩의 휴먼린 공식 누리집과 와이어드 보도를 대조해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드 캐릭터는 AI 이미지 생성이에요.</blockquote> <h1 id="ai-수학-증명-번역-어긋남-지적-채점기-통과한-답-믿어도-될까">AI 수학 증명 번역 어긋남 지적, 채점기 통과한 답 믿어도 될까</h1>
+<p><img alt="AI 수학 증명 번역 어긋남 — 채점기 통과, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.ClRSj7U0_x4d4V.webp" ></p>
+<p class="cap">AI 수학 증명 번역 어긋남 — 채점기 통과, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>선생님이 낸 수학 문제를 영어로 옮겨서, 영어만 읽는 채점 로봇에게 낸다고 해 볼게요. 로봇이 “정답!” 도장을 찍어 줘도, 옮기는 동안 문제가 살짝 바뀌었다면 그 도장은 <strong>다른 문제의 정답</strong>이에요.</p>
+<p><strong>스위스 ETH 취리히 대학 SRI 랩 연구진이 AI로 만든 수학 증명들의 ‘채점기용 번역’을 살펴보니, 원래 논문과 다른 곳이 여럿 나왔다고 발표했어요.</strong> 그러면서 이런 어긋남을 줄이는 도구 휴먼린(HumanLean)을 공개했어요. 와이어드가 12월 4일 자세히 다뤘어요.</p>
+<p><img alt="AI가 사람 말 논문을 채점기 말(린)로 옮길 때 생긴 어긋남 — 오픈AI 두 증명과 액시엄 스택스에서 찾은 곳 수, 휴먼린이 하는 일 (ETH 취리히 SRI 랩 발표 숫자로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-humanlean-audit.Csn7ZUnK_Z1C1YyH.webp" ></p>
+<p class="cap">AI가 사람 말 논문을 채점기 말(린)로 옮길 때 생긴 어긋남 — 오픈AI 두 증명과 액시엄 스택스에서 찾은 곳 수, 휴먼린이 하는 일 (ETH 취리히 SRI 랩 발표 숫자로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① AI 수학 증명은 컴퓨터 채점기(린)로 확인하려고 '번역'을 함께 내요<br>② 연구진이 살펴보니 번역이 원래 논문과 다른 곳이 많았어요<br>③ 연구진은 원문에 충실한 번역을 돕는 휴먼린을 만들었고, 논문은 심사 중이에요<br>2026년 12월 5일 기준 · 휴먼린 공식 누리집 확인</div>
+<hr>
+<h2 id="1-무엇이-어긋났어요">1. 무엇이 어긋났어요?</h2>
+<div class="talk kid"><b>궁금이</b>채점기가 통과시켰으면 맞은 거 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>채점기는 '옮겨 적은 문제'를 채점해요. 옮겨 적기가 틀리면 통과해도 원래 문제를 푼 게 아닐 수 있어요.</div>
+<p>요즘 AI 회사들은 수학 증명을 내면서, 린(Lean)이라는 컴퓨터 채점기가 읽는 말로 옮긴 파일도 함께 내요. 연구진은 이 번역이 원래 논문을 충실히 따르는지 봤어요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>살펴본 것</th><th>다른 곳</th></tr></thead><tbody><tr><td>오픈AI 나비에-스토크스 증명</td><td>24곳 (문제·대상 3, 푸는 길 21)</td></tr><tr><td>오픈AI 준-리만 가설 증명</td><td>9곳</td></tr><tr><td>액시엄 스택스 기초 5개 장</td><td>94곳 (정의·문제 7, 풀이 바꿈 88)</td></tr></tbody></table></div>
+<p>이 밖에 ‘페이퍼스 위드 린’에 올라온 AI 도움 번역 29편에서도 문제나 풀이가 원문과 다른 곳을 찾았다고 밝혔어요. 지난 글 <a href="/docs/news/20261119-axiom-math-proof-check/">액시엄 AI 가장 긴 수학 증명 검사</a>에서 다룬 바로 그 ‘채점기 번역’의 뒷이야기예요.</p>
+<h2 id="2-왜-문제가-돼요">2. 왜 문제가 돼요?</h2>
+<div class="talk kid"><b>궁금이</b>푸는 길만 다르면 괜찮은 거 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>답이 맞으면 덜 걱정해도 된다는 의견도 있어요. 하지만 문제 자체가 바뀌면 이야기가 달라져요.</div>
+<p>어긋남은 두 가지예요. 대부분은 <strong>푸는 길이 다른 것</strong>이에요. 논문은 A 방법으로 풀었다고 쓰는데, 번역은 B 방법으로 풀었어요. 더 큰 문제는 <strong>문제나 정의 자체가 다른 것</strong>이에요. 연구진은 이런 번역은 컴퓨터가 통과시켜도 원래 증명이 맞다는 보증이 되지 못한다고 설명해요.</p>
+<p>연구진의 마틴 베체프 교수는 와이어드에 “확인할 사람 전문가가 모자라고, 사람이 쓴 게 아니라서 읽기도 매우 어렵다”고 말했어요.</p>
+<h2 id="3-휴먼린은-뭘-해요">3. 휴먼린은 뭘 해요?</h2>
+<div class="talk kid"><b>궁금이</b>AI 실수를 또 AI가 잡는 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>맞아요. 대신 사람이 볼 곳을 골라 주는 게 목적이에요.</div>
+<p>와이어드 보도에 따르면 휴먼린은 먼저 AI(오픈AI 아스트라)가 증명의 목표·가정·논증을 정리하고, 다른 AI가 어긋난 곳을 찾아 사람에게 넘겨요. 그다음 원문 순서대로 다시 옮기고 마지막으로 확인해요.</p>
+<p>연구진 누리집은 논문 12편과 증명 1편을 시험했을 때, 사람 도움 없이 문제와 풀이 모두 원문과 맞았다고 밝혔어요. 번역에 쓰는 새 정의도 그냥 AI보다 약 90% 적어 읽기 쉬웠다고 해요.</p>
+<h2 id="4-다들-동의해요">4. 다들 동의해요?</h2>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 위 숫자는 모두 연구진이 직접 발표했고, 원고는 아직 심사 중이에요. 다른 연구자의 검증을 거치지 않았어요.<br>② 와이어드 보도에 따르면 액시엄은 푸는 길이 다른 건 '효율적인 증명을 만들라고 시킨 결과'라 의도한 것이고, 문제가 어긋난 곳은 이미 고쳤다고 답했어요.<br>③ 린 개발 비영리 단체(린 FRO) 공동 설립자 레오나르도 드 모라는 문제를 잘못 적는 건 심각하다면서도, AI 도구를 하나 더 넣는 게 답인지는 의문이라고 했어요. 오픈AI는 와이어드 질문에 답하지 않았어요.<br>④ 휴먼린은 아직 공개 전이고, 나중에 공개할 예정이래요.</div>
+<h2 id="5-나는-뭘-기억하면-돼요">5. 나는 뭘 기억하면 돼요?</h2>
+<ol class="steps">
+<li><b>'채점기 통과'는 '원래 문제를 풀었다'와 같은 말이 아니에요</b><span class="then">AI가 난제를 풀었다는 소식엔 번역이 원문과 맞는지 누가 확인했는지 같이 봐요.</span></li>
+<li><b>회사 발표와 바깥 검증을 나눠 읽어요</b><span class="then">이번 숫자도 한 연구진의 조사예요. 다른 수학자들의 반응을 기다려요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· AI 수학 증명은 채점기(린)용 번역을 함께 내요<br>· ETH 취리히 연구진이 오픈AI·액시엄 번역에서 원문과 다른 곳을 많이 찾았어요<br>· 휴먼린은 AI 두 겹 검사로 원문에 충실한 번역을 돕는 도구예요<br>· 숫자는 연구진 발표, 원고는 심사 중이고 액시엄은 일부 반박했어요</div>
+<p>오늘의 큰 흐름: AI가 수학 답을 쏟아내는 만큼, 그 답을 ‘어떻게 믿을지’를 다루는 도구와 논쟁도 커지고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 5일에 아래 원문을 직접 열어 확인했어요. 날짜는 미국 현지 기준이에요.</p>
+<ul>
+<li><a href="https://humanlean.ai/">ETH 취리히 SRI 랩 — HumanLean 공식 누리집</a> — 조사 숫자(24·9·94곳, 29편), 12편 시험 결과, 정의 약 90% 감소, 원고 심사 중·공개 예정</li>
+<li><a href="https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/">와이어드 — AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</a> (12월 4일) — 작동 순서, 베체프 교수·액시엄·드 모라 반응</li>
+</ul>
+<p>연구진이나 회사들과 제휴하지 않았어요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-sabi-eeg-brain-llm/" data-astro-cid-f3qesd3f>사비 뇌파 읽는 AI 공개, 머리에 쓴 모자로 본 것 알아낼까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-microrobot-minute-training/" data-astro-cid-f3qesd3f>홍콩이공대 미세로봇 AI 10분 훈련, 혈관 속 로봇 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-amazon-ai-toy-rules/" data-astro-cid-f3qesd3f>아마존 AI 장난감 먼저 허락받아야 판매, 말하는 인형 믿고 사 줘도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261204-zoho-schools-coding-stop/" data-astro-cid-f3qesd3f>인도 조호 코딩 학교 새 학생 중단, AI 시대에 코딩 배워도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
