@@ -81,7 +81,7 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 <h2>글씨 뚝딱</h2>
 <p class="intro-lead">키보드로는 못 치는 글씨를 메신저에 써요. 영문은 22가지 유니코드 글씨체로, 한글은 외계어로, 수식은 읽는 대로 쓰면 x²·√·½ 같은 기호로 바꿔 주고, 마음에 드는 칸을 누르면 복사돼요.</p>
 <ol class="steps"><li><b>쓰기</b>아래 칸에 영문이나 한글, 수식을 입력해요. 옆으로 밀면 영문·한글·수식이 바뀌어요</li><li><b>고르기</b>맨 위 3칸은 AI 추천, 아래는 많이 쓰는 순서예요. 위아래로 밀어 골라요</li><li><b>복사</b>누르면 끝 — 위 미리보기 칸에 긴 글도 끝까지 보여요. 소개글·닉네임·댓글에 붙여넣어요</li></ol>
-<ul class="facts"><li>설치·로그인 없음, 입력한 글자는 서버로 보내지 않아요 · 복사한 횟수를 글씨체별로, 방문 수를 쿠키 없이 세요</li><li>✨ AI 추천은 글 분위기에 맞는 글씨체 3개를 골라요 — 페이지 안의 작은 분위기 모델(약 0.9MB)이 고르고, 글은 밖으로 나가지 않아요. 한글 글은 아는 낱말을 영어 낱말로 바꿔 같은 모델이 읽어요</li><li>AI 모델: potion-retrieval-32M(MIT)을 바탕으로 직접 학습</li><li>한글판은 외계어 — 자음·모음을 생김새가 닮은 외국 글자(라틴·가나·한자·기호)로 바꿔 써요. 진짜 글자라 어디에 붙여도 모양이 그대로예요</li><li>한자·영어 장난 — 한두 글자만 소리 같은 한자·영어로 바꿔요(있어要 · 오늘道 · 火이팅 · GO마워). 아는 말은 이모지로도(🎂), 영어 소리(saranghae)로도 적어 줘요</li><li>수식 탭 — 읽는 대로 써요. 3 곱하기 4 · 루트 2 · 2분의 1 · x 제곱 · 근의 공식처럼 쓰면 3 × 4 · √2 · ½ · x² · 근의 공식이 나와요. 숫자는 숫자로 써요. 먼저 페이지 안의 낱말 표(규칙)로 바꿔요</li><li>자동 완성 — 수식 탭에서 한글을 쓰면 입력 칸 위에 이어 쓸 말이 떠요(제 → 제곱·제곱근, 분의 뒤 → 괄호 열고, 덜 닫은 괄호 → 괄호 닫고, 잘못 쓴 말 → 고쳐 쓰기). 에프 → F·f, 이 → 2·E·e처럼 대문자·소문자·숫자도 골라요. 누르거나, 컴퓨터에서는 Tab으로 옮기고 Enter로 넣어요. 추천이 떠 있을 때 줄 바꿈은 Shift+Enter, 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요. 그냥 계속 쓰면 아무것도 바뀌지 않아요</li><li>긴 분수 요령 —분자·분모가 길면 말만으로는 어디까지인지 알 수 없어요. 괄호 열고 … 괄호 닫고로 묶거나(2a분의 괄호 열고 마이너스 b 플러스 마이너스 루트 괄호 열고 b 제곱 마이너스 4ac 괄호 닫고 괄호 닫고), 근의 공식처럼 공식 이름을 써요</li><li>기호로 쳐도 돼요 — x^2 · a_n · 1/2 · sqrt(2) · pi · &lt;= · +- 가 x² · aₙ · ½ · √2 · π · ≤ · ±로 바뀌어요. 위 단추로 기호를 바로 넣어도 돼요</li><li>교과서 수식 — 강의 자료처럼 분수는 위아래로, 루트는 지붕을 씌워 그림으로 그려요. 글꼴 여섯 가지(New Computer Modern · STIX Two · Pagella · Schola · Fira · DejaVu)이고, 누르면 같은 수식이 글자로 복사돼요. 그림은 미리보기의 '보내기'로 카카오톡을 골라 사진처럼 보내요. 글자 칸은 어디든 글자로, LaTeX 칸은 노션·구글 문서 수식에 붙여요. MathJax(Apache-2.0)로 페이지 안에서 그리고, 처음 한 번 jsdelivr에서 받아요. 입력한 글은 보내지 않아요</li><li>공식집 — 기호 단추 옆 '공식집'을 누르면 수학·확률·물리·화학·생물·천문·공학·경제·AI 공식 300여 개가 가나다 순으로 나와요. 공식 이름, 만든 사람 이름, 영어 이름, 초성(ㅍㅌㄱㄹㅅ)으로 찾고, 누르면 입력 칸에 들어가요. 화학식은 ce(2H2 + O2 -> 2H2O)처럼 써요</li><li>읽는 말 AI — 규칙이 다 못 읽은 한국어 문장은 페이지 안의 작은 AI(숫자 약 280만 개, 3.9MB)가 대신 읽어요. 규칙이 다 읽었는데 AI가 다르게 읽으면 규칙 답을 두고, 위 안내의 '바꿔 보기'로 AI 읽기를 골라 볼 수 있어요(되돌리기 됨). 수식 탭에서 한글을 쓸 때 처음 한 번 받고, 입력한 글은 밖으로 나가지 않아요</li><li>논문·행렬 — 행렬은 [a b; c d] 또는 [[a,b],[c,d]], 굵은 글자는 bb(a), 필기체 글자는 cc(L), 글은 "따옴표" 안에 써요. L_global처럼 첨자 낱말도 돼요. 줄을 바꾸면 교과서 칸에 여러 줄로 쌓여요</li><li>유니코드에 없는 첨자(위첨자 q 같은)는 ^·_로 남아요. 문서에 붙일 LaTeX 코드도 함께 나와요. 수식 탭 복사는 세지 않아요</li><li>숫자는 일부 스타일만 바뀌어요</li><li>긴 문구도 전체가 복사돼요</li></ul>
+<ul class="facts"><li>설치·로그인 없음, 입력한 글자는 서버로 보내지 않아요 · 복사한 횟수를 글씨체별로, 방문 수를 쿠키 없이 세요</li><li>✨ AI 추천은 글 분위기에 맞는 글씨체 3개를 골라요 — 페이지 안의 작은 분위기 모델(약 0.9MB)이 고르고, 글은 밖으로 나가지 않아요. 한글 글은 아는 낱말을 영어 낱말로 바꿔 같은 모델이 읽어요</li><li>AI 모델: potion-retrieval-32M(MIT)을 바탕으로 직접 학습</li><li>한글판은 외계어 — 자음·모음을 생김새가 닮은 외국 글자(라틴·가나·한자·기호)로 바꿔 써요. 진짜 글자라 어디에 붙여도 모양이 그대로예요</li><li>한자·영어 장난 — 한두 글자만 소리 같은 한자·영어로 바꿔요(있어要 · 오늘道 · 火이팅 · GO마워). 아는 말은 이모지로도(🎂), 영어 소리(saranghae)로도 적어 줘요</li><li>수식 탭 — 읽는 대로 써요. 3 곱하기 4 · 루트 2 · 2분의 1 · x 제곱 · 근의 공식처럼 쓰면 3 × 4 · √2 · ½ · x² · 근의 공식이 나와요. 숫자는 숫자로 써요. 먼저 페이지 안의 낱말 표(규칙)로 바꿔요</li><li>자동 완성 — 수식 탭에서 한글을 쓰면 입력 칸 위에 이어 쓸 말이 떠요(제 → 제곱·제곱근, 분의 뒤 → 괄호 열고, 덜 닫은 괄호 → 괄호 닫고, 잘못 쓴 말 → 고쳐 쓰기). 에프 → F·f, 이 → 2·E·e처럼 대문자·소문자·숫자도 골라요. 누르거나, 컴퓨터에서는 Tab으로 옮기고 Enter로 넣어요. 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요. 그냥 계속 쓰면 아무것도 바뀌지 않아요</li><li>긴 분수 요령 —분자·분모가 길면 말만으로는 어디까지인지 알 수 없어요. 괄호 열고 … 괄호 닫고로 묶거나(2a분의 괄호 열고 마이너스 b 플러스 마이너스 루트 괄호 열고 b 제곱 마이너스 4ac 괄호 닫고 괄호 닫고), 근의 공식처럼 공식 이름을 써요</li><li>기호로 쳐도 돼요 — x^2 · a_n · 1/2 · sqrt(2) · pi · &lt;= · +- 가 x² · aₙ · ½ · √2 · π · ≤ · ±로 바뀌어요. 위 단추로 기호를 바로 넣어도 돼요</li><li>교과서 수식 — 강의 자료처럼 분수는 위아래로, 루트는 지붕을 씌워 그림으로 그려요. 글꼴 여섯 가지(New Computer Modern · STIX Two · Pagella · Schola · Fira · DejaVu)이고, 누르면 같은 수식이 글자로 복사돼요. 그림은 미리보기의 '보내기'로 카카오톡을 골라 사진처럼 보내요. 글자 칸은 어디든 글자로, LaTeX 칸은 노션·구글 문서 수식에 붙여요. MathJax(Apache-2.0)로 페이지 안에서 그리고, 처음 한 번 jsdelivr에서 받아요. 입력한 글은 보내지 않아요</li><li>공식집 — 기호 단추 옆 '공식집'을 누르면 수학·확률·물리·화학·생물·천문·공학·경제·AI 공식 300여 개가 가나다 순으로 나와요. 공식 이름, 만든 사람 이름, 영어 이름, 초성(ㅍㅌㄱㄹㅅ)으로 찾고, 누르면 입력 칸에 들어가요. 화학식은 ce(2H2 + O2 -> 2H2O)처럼 써요</li><li>읽는 말 AI — 규칙이 다 못 읽은 한국어 문장은 페이지 안의 작은 AI(숫자 약 280만 개, 3.9MB)가 대신 읽어요. 규칙이 다 읽었는데 AI가 다르게 읽으면 규칙 답을 두고, 위 안내의 '바꿔 보기'로 AI 읽기를 골라 볼 수 있어요(되돌리기 됨). 수식 탭에서 한글을 쓸 때 처음 한 번 받고, 입력한 글은 밖으로 나가지 않아요</li><li>논문·행렬 — 행렬은 [a b; c d] 또는 [[a,b],[c,d]], 굵은 글자는 bb(a), 필기체 글자는 cc(L), 글은 "따옴표" 안에 써요. L_global처럼 첨자 낱말도 돼요. 수식 탭은 늘 한 줄이에요. Enter나 붙여넣은 줄 바꿈은 띄어쓰기가 돼요</li><li>유니코드에 없는 첨자(위첨자 q 같은)는 ^·_로 남아요. 문서에 붙일 LaTeX 코드도 함께 나와요. 수식 탭 복사는 세지 않아요</li><li>숫자는 일부 스타일만 바뀌어요</li><li>긴 문구도 전체가 복사돼요</li></ul>
 <div class="intro-actions"><button class="btn primary" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg>친구에게 공유</button><a class="btn" href="/">SECOND SYNTAX 홈</a></div>
 </aside>
 <main class="shell">
@@ -93,7 +93,7 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 <div class="results-head"><h2 class="results-title">모든 글씨 <span id="count"></span></h2><span class="order-note" id="legend">많이 쓰는 순 · ↕&#xFE0E; 더 보기 · ↔&#xFE0E; 한글</span></div>
 <section class="results" id="results" aria-label="변환된 모든 스타일"><div class="grid" id="grid"></div></section>
 <section class="math-keys" id="math-keys" aria-label="수식 기호 넣기"><div class="keys-grid" id="keys-grid"></div><button class="book-open" id="book-open" type="button" aria-label="공식집 열기" aria-controls="book" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>공식집</button></section>
-<span class="sr-only" id="suggest-help">수식 탭에서 한글을 쓰면 입력 칸 위에 추천이 떠요. 컴퓨터에서는 Tab과 Shift+Tab으로 추천을 옮기고 Enter로 넣어요. 추천이 떠 있을 때 줄 바꿈은 Shift+Enter, 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요.</span><section class="suggest" id="suggest" aria-label="자동 완성 추천 — 누르거나 Tab 으로 옮기고 Enter 로 넣기"></section>
+<span class="sr-only" id="suggest-help">수식 탭에서 한글을 쓰면 입력 칸 위에 추천이 떠요. 컴퓨터에서는 Tab과 Shift+Tab으로 추천을 옮기고 Enter로 넣어요. 추천 닫기는 Esc이고, 닫은 뒤 Tab으로 다음 칸에 가요. 수식 탭은 늘 한 줄이에요.</span><section class="suggest" id="suggest" aria-label="자동 완성 추천 — 누르거나 Tab 으로 옮기고 Enter 로 넣기"></section>
 <div class="suggest-keys" id="suggest-keys" hidden></div>
 <section class="input-panel" id="input-panel" aria-label="영문 텍스트 입력">
 <div class="input-top"><div class="input-name"><label for="source" id="input-label">영문 입력</label><span class="input-hint">한글로 쓰면 위에 추천이 떠요<span class="hint-more hint-touch"> · 눌러서 넣어요</span><span class="hint-more hint-keys"> · Tab 으로 옮기고 Enter 로 넣어요</span></span></div><div class="input-tools"><span class="counter" id="counter">7 / 500</span><button class="clear" id="clear" type="button" aria-label="입력 지우기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div></div>
@@ -890,7 +890,7 @@ function mathSpeak(text){
 }
 // 공식집 이름을 한국어로 그대로 쓰면 그 공식(2026-12-03 happy_various "공식집을 그대로 한국어로 읽어서 썼을때도 이 공식이 나왔으면").
 // 한 줄 전체가 이름일 때만 — 띄어쓰기·'의'·괄호 속은 보지 않는다(피타고라스의 정리 = 피타고라스 정리). 끝의 공식·정리·법칙·방정식은 빼고도 찾는다(피타고라스 → 피타고라스 정리).
-// 같은 이름이 여럿이면 넷까지 줄을 바꿔 모두(맥스웰 방정식 → 네 줄). 한국어 다른 이름(가속도의 법칙)도 찾는다
+// 같은 이름이 여럿이면 넷까지 쉼표로 이어 한 줄로 모두(맥스웰 방정식 → 넷, 2026-12-05 수식 탭은 늘 한 줄). 한국어 다른 이름(가속도의 법칙)도 찾는다
 let BOOK_SAY=null;
 const bookKey=s=>s.normalize('NFC').replace(/\([^)]*\)/g,'').replace(/[\s·\-의]/g,'').toLowerCase();
 const bookKeyShort=k=>k.replace(/(공식|정리|법칙|방정식|원리)$/,'');
@@ -905,7 +905,7 @@ function bookSay(line){
  }
  const k=bookKey(line),raw=line.normalize('NFC').replace(/[\s·\-의]/g,'').toLowerCase();
  const hit=BOOK_SAY.full.get(raw)||BOOK_SAY.full.get(k)||BOOK_SAY.short.get(bookKeyShort(k));
- return hit&&hit.length<=4?hit.map(e=>e.f).join('\n'):null;
+ return hit&&hit.length<=4?hit.map(e=>e.f).join(', '):null;
 }
 let mathMemo=['',[]];
 const mathNodes=text=>mathMemo[0]===text?mathMemo[1]:(mathMemo=[text,mathParse(mathSpeak(text))])[1];
@@ -1645,6 +1645,7 @@ function speakDone(r){
 const speakForget=()=>{mathMemo=['',[]];typesetMemo=['',''];};
 // 안내 칸의 '바꿔 보기'·'되돌리기' — 지금 글의 줄 가운데 AI 가 다르게 읽은 줄을 모두 바꾸거나 되돌린다
 function speakToggle(){
+ mathHist.kind='';   // AI 를 고르거나 되돌리면 이어 치기 묶음이 끝난다(TEXT-026)
  const lines=typed().split('\n').map(speakKey),picked=lines.filter(l=>speak.picked.has(l));
  if(picked.length)for(const l of picked){speak.picked.delete(l);SPEAK_AI.delete(l);}
  else for(const l of lines)if(speak.alt.has(l)){speak.picked.add(l);SPEAK_AI.set(l,speak.alt.get(l));}
@@ -1673,22 +1674,23 @@ function noteSpeak(){
 // 규칙이 확실히 읽는 말만 추천한다(읽는 말 표 SPEAK · 공식집 이름). 고를 때만 넣는다: 입력 칸 위 추천 줄(누르기) · 회색 미리 글씨와 Enter · Alt+숫자. Tab · Shift+Tab 은 고를 칩을 옮긴다(2026-12-04 happy_various "탭으로 자동으로 쓰게 하지 말고 엔터로 쓰게 해줘. 탭은 자동완성을 이동하게"). Esc 는 다음 입력까지 숨김.
 //  1) 쓰는 중인 낱말 잇기("제" → 제곱 · 제곱근)  2) 분의·루트 뒤 '괄호 열고', 덜 닫은 괄호에 '괄호 닫고'(긴 분수 — QA TEXT-006 의 한계를 미리 막는다)
 //  3) 규칙이 못 읽는 낱말은 가까운 아는 말로 고쳐 쓰기("재곱" → 제곱). 무엇을 추천할지는 수식 쪽 suggestList(check.js 가 회귀를 본다)
-const suggest={list:[],sel:0,key:'',hidden:false,bar:document.getElementById('suggest'),ghost:document.getElementById('ghost')};
+const suggest={list:[],sel:0,key:'',undo:null,hidden:false,bar:document.getElementById('suggest'),ghost:document.getElementById('ghost')};
 function suggestCompute(){
  const v=source.value,c=source.selectionStart??v.length;
  if(lang!=='math'||c!==source.selectionEnd||suggest.hidden)return[];
+ if(suggest.undo){if(v===suggest.undo.now)return[{kind:'undo',text:'되돌리기',note:'바꾸기 전 식'}];suggest.undo=null;}   // 공식집으로 바꾼 직후 — 다른 것을 쓰면 사라진다
  return suggestList(v.slice(0,c),v.slice(c));
 }
 const keysRow=document.getElementById('suggest-keys');
 function suggestUpdate(){
  const list=suggestCompute(),key=list.map(s=>s.kind+s.text).join('|');suggest.list=list;
- if(key!==suggest.key){suggest.key=key;suggest.sel=0;}   // 추천이 바뀌면 다시 첫 칩부터
+ if(key!==suggest.key){suggest.key=key;suggest.sel=list[0]&&list[0].kind==='undo'?-1:0;}   // 추천이 바뀌면 다시 첫 칩부터
  const bar=suggest.bar,fine=matchMedia('(pointer:fine)').matches,sel=suggest.sel;
  bar.replaceChildren(...list.map((s,i)=>{
-  const b=document.createElement('button');b.type='button';b.className=s.kind+(i===sel?' on':'');b.textContent=(s.kind==='fix'?'→ ':s.kind==='add'?'+ ':'')+s.text;
+  const b=document.createElement('button');b.type='button';b.className=s.kind+(i===sel?' on':'');b.textContent=(s.kind==='fix'?'→ ':s.kind==='add'?'+ ':s.kind==='undo'?'↶ ':'')+s.text;
   if(s.note){const m=document.createElement('small');m.textContent=s.note;b.append(m);}   // F 대문자 · 2 숫자
   if(fine){const k=document.createElement('kbd');k.textContent=i===sel?'Enter':'Alt+'+(i+1);b.append(k);}
-  b.setAttribute('aria-label',(s.kind==='fix'?'고쳐 쓰기 ':s.kind==='pick'?'바꿔 넣기 ':'넣기 ')+s.text+(s.note?' '+s.note:''));
+  b.setAttribute('aria-label',(s.kind==='fix'?'고쳐 쓰기 ':s.kind==='pick'?'바꿔 넣기 ':s.kind==='undo'?'공식 넣기 ':'넣기 ')+s.text+(s.note?' '+s.note:''));
   b.addEventListener('mousedown',e=>e.preventDefault());   // 입력 칸에서 키보드가 내려가지 않게
   b.addEventListener('click',()=>suggestApply(s));
   return b;
@@ -1696,7 +1698,7 @@ function suggestUpdate(){
  // 줄 바꿈·닫기·나가기도 보이게(QA 4043e38 TEXT-014) — 추천 줄 바로 아래 늘 같은 한 줄. 추천 줄 끝에 두면 좁은 화면에서 가려지고(a3583f6),
  // 넘칠 때만 옮기면 칩 수가 바뀔 때 기호판이 오르내려 누르려던 단추 대신 다른 것이 눌린다(21576b3 TEXT-016)
  const help=fine&&list.length>0;keysRow.hidden=!help;
- if(help&&!keysRow.firstChild){const h=document.createElement('span');h.className='keys-help';h.textContent='Shift+Enter 줄 바꿈 · Esc 닫기 · 닫은 뒤 Tab 다음 칸';keysRow.append(h);}
+ if(help&&!keysRow.firstChild){const h=document.createElement('span');h.className='keys-help';h.textContent='Enter 넣기 · Esc 닫기 · 닫은 뒤 Tab 다음 칸';keysRow.append(h);}
  // 회색 미리 글씨 — 고른 칩이 끝에서 낱말을 잇는 추천일 때만
  const s=list[sel],v=source.value,c=source.selectionEnd??v.length;
  suggest.ghost.replaceChildren();
@@ -1707,23 +1709,83 @@ function suggestUpdate(){
 }
 function suggestApply(s){
  if(!s)return;
+ if(s.kind==='undo'){const u=suggest.undo;suggest.undo=null;if(!u||source.value!==u.now)return;histMark();source.value=u.prev;source.setSelectionRange(u.a,u.b);histPush('edit');clearTimeout(inputTimer);render();showToast('되돌렸어요');return;}
  const v=source.value,{text:nv,caret}=suggestInsert(v,source.selectionEnd??v.length,s);
  if(nv.length>500){showToast('입력 칸이 가득 찼어요');return;}
  if(composing){source.blur();composing=false;}   // 한글 조합 중이면 먼저 끝낸다
- source.value=nv;
- source.focus({preventScroll:true});source.setSelectionRange(caret,caret);
+ histMark();source.value=nv;
+ source.focus({preventScroll:true});source.setSelectionRange(caret,caret);histPush('edit');
  clearTimeout(inputTimer);render();
 }
 source.addEventListener('keydown',e=>{
  if(lang!=='math'||!suggest.list.length||e.isComposing)return;
  const keys=matchMedia('(pointer:fine)').matches;   // 폰 화면 키보드의 Enter 는 늘 줄 바꿈 — 폰은 칩을 누른다(QA TEXT-014)
  const plain=keys&&!e.altKey&&!e.ctrlKey&&!e.metaKey,n=suggest.list.length;
- if(e.key==='Tab'&&plain){e.preventDefault();suggest.sel=(suggest.sel+(e.shiftKey?n-1:1))%n;suggestUpdate();}   // Tab 다음 · Shift+Tab 앞 칩, 끝에서 처음으로 돈다
- else if(e.key==='Enter'&&plain&&!e.shiftKey){e.preventDefault();suggestApply(suggest.list[suggest.sel]);}   // 줄 바꿈은 Shift+Enter 나 Esc 뒤 Enter
+ if(e.key==='Tab'&&plain){e.preventDefault();suggest.sel=((suggest.sel<0?(e.shiftKey?0:-1):suggest.sel)+(e.shiftKey?n-1:1))%n;suggestUpdate();}   // Tab 다음 · Shift+Tab 앞 칩, 끝에서 처음으로 돈다
+ else if(e.key==='Enter'&&plain&&!e.shiftKey){e.preventDefault();suggestApply(suggest.list[suggest.sel]);}   // 수식 탭은 줄 바꿈이 없다(아래 한 줄 지키기)
  else if(e.altKey&&/^[1-4]$/.test(e.key)&&suggest.list[+e.key-1]){e.preventDefault();suggestApply(suggest.list[+e.key-1]);}
  else if(e.key==='Escape'){suggest.hidden=true;suggestUpdate();}
 });
-source.addEventListener('input',()=>{suggest.hidden=false;suggestUpdate();});   // 한글 조합 중에도 바로
+// 수식 탭은 늘 한 줄(2026-12-05 happy_various "엔터를 쳐서 두 줄을 쳤을 때 … 한 줄을 없애기가 쉽지가 않았어 … 무조건 개행 없이 한 줄로만").
+// Enter · Shift+Enter 는 줄을 바꾸지 않고(폰은 키보드를 내린다), 붙여넣기 · 화면 키보드가 넣은 줄 바꿈은 띄어쓰기로 바꾼다
+// 줄을 잇는 말: 앞 줄이 연산 기호로 끝나거나 뒷 줄이 연산 기호로 시작하면 띄어쓰기(a + b ↵ = c → a + b = c), 아니면 쉼표 — 두 식이 붙어 뜻이 바뀌지 않게(x + y = 3 ↵ x - y = 1 → 3x 가 되지 않게, QA a7fd8e9)
+const MATH_OPS_END=/[=+\-×÷*/^<>≤≥≠±,(]$/,MATH_OPS_START=/^[=+\-×÷*/^<>≤≥≠±,)]/;
+// 수식 탭 되돌리기는 페이지가 직접 기억한다 — 한 줄 맞추기 · 공식집 · 추천 · 기호 단추가 값을 바꿔도 Ctrl+Z · Ctrl+Y 가 어긋나지 않게(QA a7fd8e9 · e5a2e01 TEXT-018).
+// 빠르게 이어 친 글자는 한 걸음으로 묶는다. 영문 · 한글 탭은 브라우저 기록 그대로
+const mathHist={list:[],at:-1,t:0,kind:'',pre:null};
+function histReset(){mathHist.list=[{v:source.value,a:source.selectionStart,b:source.selectionEnd}];mathHist.at=0;mathHist.kind='';mathHist.pre=null;}
+// 편집 바로 전의 선택 — 되돌리면 그 선택으로 돌아간다(QA ae9b71c TEXT-023). 한글 조합은 조합이 시작될 때 한 번(조합 중의 beforeinput 은 보지 않는다)
+function histMark(){if(lang==='math')mathHist.pre={a:source.selectionStart,b:source.selectionEnd};}
+// 같은 자리에서 이어지는 글자 치기 · 지우기만 한 걸음으로 묶는다: 같은 종류, 0.8초 안, 편집 전 선택이 비어 있고 커서가 앞 걸음이 끝난 자리.
+// 골라서 덮어쓰기 · 커서 옮기기 · 치기와 지우기가 바뀔 때 · 한글 조합 · 붙여넣기 같은 편집은 늘 새 걸음이고, 그 전 글이 기록에 남는다(TEXT-022)
+function histPush(kind){
+ if(lang!=='math')return;
+ const pre=mathHist.pre;mathHist.pre=null;
+ if(!mathHist.list.length){histReset();return;}
+ const st={v:source.value,a:source.selectionStart,b:source.selectionEnd},cur=mathHist.list[mathHist.at],now=Date.now();
+ if(cur.v===st.v){cur.a=st.a;cur.b=st.b;return;}
+ const go=(kind==='insert'||kind==='delete')&&mathHist.kind===kind&&now-mathHist.t<800&&mathHist.at>0&&pre&&pre.a===pre.b&&pre.a===cur.b;
+ if(go)mathHist.list[mathHist.at]=st;
+ else{if(pre){cur.a=pre.a;cur.b=pre.b;}mathHist.list.length=mathHist.at+1;mathHist.list.push(st);mathHist.at++;if(mathHist.list.length>200){mathHist.list.shift();mathHist.at--;}}
+ mathHist.kind=kind;mathHist.t=now;
+}
+function histGo(d){
+ const j=mathHist.at+d;if(j<0||j>=mathHist.list.length)return;
+ mathHist.at=j;mathHist.kind='';mathHist.pre=null;const st=mathHist.list[j];source.value=st.v;source.setSelectionRange(st.a,st.b);clearTimeout(inputTimer);render();
+}
+source.addEventListener('beforeinput',e=>{if(lang==='math'&&!composing&&!e.isComposing&&!/^(history|insertLineBreak|insertParagraph)/.test(e.inputType||''))histMark();});
+// 입력 칸 밖을 누르거나(AI '바꿔 보기' · 복사 · 탭 …) 다른 단추를 키보드로 쓰거나 입력 칸을 떠나면 이어 치기 묶음이 끝난다 — 그 뒤 친 글자가 앞 글과 한 걸음이 되지 않게(QA 15fb0b2 TEXT-026)
+const histBreak=e=>{if(e.target!==source)mathHist.kind='';};
+document.addEventListener('pointerdown',histBreak,true);document.addEventListener('keydown',histBreak,true);source.addEventListener('blur',()=>{mathHist.kind='';});
+source.addEventListener('keydown',e=>{
+ if(lang!=='math'||e.isComposing||!(e.ctrlKey||e.metaKey)||e.altKey)return;
+ const k=e.key.toLowerCase();
+ if(k==='z'&&!e.shiftKey){e.preventDefault();histGo(-1);}
+ else if(k==='y'||(k==='z'&&e.shiftKey)){e.preventDefault();histGo(1);}
+});
+source.addEventListener('beforeinput',e=>{if(lang==='math'&&(e.inputType==='historyUndo'||e.inputType==='historyRedo')){e.preventDefault();histGo(e.inputType==='historyUndo'?-1:1);}});
+// 줄 바꿈은 들어온 자리에서 잇는다(붙여넣기 · 끌어 놓기 · 화면 키보드 · 받아쓰기 모두). 끌어 놓기는 놓은 자리에 들어간다(TEXT-021). 커서는 넣은 글 바로 뒤(TEXT-019)
+function mathOneLine(){
+ if(lang!=='math')return;
+ const v=source.value,re=/[ \t]*(?:(?:\r\n|\r|\n)[ \t]*)+/g,max=source.maxLength>0?source.maxLength:500;
+ if(!/[\r\n]/.test(v)&&v.length<=max)return;
+ const segs=[];let out='',last=0,m;
+ while((m=re.exec(v))){
+  const before=v.slice(0,m.index),after=v.slice(m.index+m[0].length);
+  const sep=!before.trim()||!after.trim()?'':MATH_OPS_END.test(before.trimEnd())||MATH_OPS_START.test(after.trimStart())?' ':', ';
+  out+=v.slice(last,m.index);segs.push({s:m.index,e:m.index+m[0].length,o:out.length,n:sep.length});out+=sep;last=m.index+m[0].length;
+ }
+ out+=v.slice(last);
+ const map=c=>{let d=0;for(const g of segs){if(c<=g.s)break;if(c<g.e)return g.o+g.n;d+=g.n-(g.e-g.s);}return Math.min(c+d,max);};
+ const a=map(source.selectionStart??v.length),b=map(source.selectionEnd??v.length);
+ source.value=out.slice(0,max);source.setSelectionRange(a,b);   // 줄 바꿈이 아무리 많아도 한 번에, 500자를 넘지 않게(QA ae9b71c TEXT-025)
+}
+source.addEventListener('beforeinput',e=>{if(lang==='math'&&(e.inputType==='insertLineBreak'||e.inputType==='insertParagraph'))e.preventDefault();});
+source.addEventListener('keydown',e=>{
+ if(lang!=='math'||e.key!=='Enter'||e.isComposing||e.defaultPrevented)return;
+ e.preventDefault();if(!matchMedia('(pointer:fine)').matches)source.blur();
+});
+source.addEventListener('input',e=>{mathOneLine();const t=e.inputType||'';if(!e.isComposing&&t!=='insertCompositionText')histPush(/^insertText/.test(t)?'insert':/^delete(Content|Word|SoftLine|HardLine)/.test(t)?'delete':'edit');suggest.hidden=false;suggestUpdate();});   // 한글 조합 중에도 바로
 for(const ev of ['click','keyup','select'])source.addEventListener(ev,e=>{if(ev!=='keyup'||/^Arrow|Home|End/.test(e.key))suggestUpdate();});
 source.addEventListener('scroll',()=>{suggest.ghost.scrollTop=source.scrollTop;});
 // AI box: three cards of its own. While the AI is reading the text they show a working state, never stale picks.
@@ -1784,9 +1846,9 @@ function openManual(text,blob){
 shareImg.addEventListener('click',()=>{if(manualFile)navigator.share({files:[manualFile]}).catch(()=>{});});
 function queueInput(){clearTimeout(inputTimer);if(composing)return;autoLang();inputTimer=setTimeout(render,120);queueAI();}
 source.addEventListener('input',queueInput);
-source.addEventListener('compositionstart',()=>{composing=true;clearTimeout(inputTimer);});
-source.addEventListener('compositionend',()=>{composing=false;queueInput();});
-document.getElementById('clear').addEventListener('click',()=>{clearTimeout(inputTimer);source.value='';render();source.focus();});
+source.addEventListener('compositionstart',()=>{composing=true;histMark();clearTimeout(inputTimer);});
+source.addEventListener('compositionend',()=>{composing=false;histPush('compose');queueInput();});
+document.getElementById('clear').addEventListener('click',()=>{clearTimeout(inputTimer);histMark();source.value='';histPush('edit');render();source.focus();});
 if(EV){
  document.documentElement.classList.add('ev');
  const art=document.querySelector('.intro-art');
@@ -1797,7 +1859,7 @@ if(EV){
  const face=document.querySelector('.guide');if(face)face.src='data:image/webp;base64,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';
  document.querySelectorAll('[data-ev]').forEach(b=>b.addEventListener('click',()=>{clearTimeout(inputTimer);source.value=EV_MSG[lang][+b.dataset.ev];render();queueAI();showToast('문구를 넣었어요 · 위 1번 칸을 눌러 복사');}));
 }
-document.querySelectorAll('[data-sample]').forEach(button=>button.addEventListener('click',()=>{clearTimeout(inputTimer);source.value=button.dataset.sample;render();queueAI();}));
+document.querySelectorAll('[data-sample]').forEach(button=>button.addEventListener('click',()=>{clearTimeout(inputTimer);histMark();source.value=button.dataset.sample;histPush('edit');render();queueAI();}));
 document.getElementById('close-dialog').addEventListener('click',()=>manualDialog.close());
 // 한글판 (2026-11-03): the 영문·한글 tabs swap the style list. Typing only Korean (or only English) moves to the matching tab;
 // mixed text keeps the current one. #ko in the address opens the Korean tab, so the shared link lands there too.
@@ -1833,7 +1895,7 @@ function switchLang(next){
  // 수식과 글은 서로 쓸모가 없다 — 수식 탭을 드나들 때는 그 탭에서 쓰던 것을 되살린다(없으면 예시). 영문·한글 사이는 쓰던 글을 그대로 둔다.
  if((from==='math')!==(next==='math'))source.value=(kept[next]||'').trim()?kept[next]:LANG[next].start;
  const t=source.value.trim();if(!t||SAMPLES.includes(t))source.value=LANG[lang].start;
- render();queueAI();return true;
+ mathOneLine();if(next==='math')histReset();render();queueAI();return true;
 }
 langBtns.forEach(b=>b.addEventListener('click',()=>switchLang(b.dataset.lang)));
 // 좌우로 밀어 영문·한글 바꾸기 (2026-11-29 happy_various "좌우 슬라이드로 한영 전환") — 탭 순서대로 왼쪽으로 밀면 한글, 오른쪽으로 밀면 영문.
@@ -2019,7 +2081,7 @@ fitViewport();
 let savedLang=null;try{savedLang=localStorage.getItem('ts-lang');}catch(_){}
 // #ko·#math 주소로 들어오면 그 탭, 아니면 지난번 탭(#en 이면 영문)
 const hashLang=location.hash.slice(1),startLang=LANG[hashLang]?hashLang:LANG[savedLang]?savedLang:'en';
-if(startLang!=='en'){setLang(startLang);source.value=LANG[startLang].start;}
+if(startLang!=='en'){setLang(startLang);source.value=LANG[startLang].start;if(startLang==='math')histReset();}
 // 수식 기호 단추 — 커서 자리에 넣는다. 입력 칸을 쓰던 중이면 키보드를 닫지 않는다.
 const mathKeys=document.getElementById('keys-grid');let keyFocus=false;
 mathKeys.style.setProperty('--cols',Math.ceil(MATH_KEYS.length/2));   // 두 줄
@@ -2030,10 +2092,10 @@ for(const [label,insert,name] of MATH_KEYS){
  b.addEventListener('click',()=>{
   const at=insert.indexOf('|'),t=insert.replace('|',''),s=source.selectionStart??source.value.length,e=source.selectionEnd??s;
   if(source.value.length-(e-s)+t.length>500)return;
-  source.value=source.value.slice(0,s)+t+source.value.slice(e);
+  histMark();source.value=source.value.slice(0,s)+t+source.value.slice(e);
   const caret=s+(at<0?t.length:at);
   if(keyFocus||document.activeElement===source)source.focus({preventScroll:true});
-  source.setSelectionRange(caret,caret);clearTimeout(inputTimer);render();
+  source.setSelectionRange(caret,caret);histPush('edit');clearTimeout(inputTimer);render();
  });
  mathKeys.append(b);
 }
@@ -2090,14 +2152,15 @@ function setBook(open){
  if(open){bookPrepare();renderBook();if(matchMedia('(pointer:fine)').matches)setTimeout(()=>bookSearch.focus(),60);}
  else if(book.contains(document.activeElement))bookOpenBtn.focus({preventScroll:true});
 }
-// 넣기: 입력 칸이 비었거나 예시 그대로면 바꾸고, 쓰던 글이 있으면 커서 자리에(줄 중간이면 새 줄로) 더한다
+// 넣기: 수식 탭은 늘 한 줄이라 쓰던 식을 이 공식으로 바꾼다(2026-12-05 happy_various "기존에 있던 것들이 사라지고 위에서 무조건 한 줄의 수식으로만")
+// 바꾸기 전 식은 입력 칸 위 추천 줄의 '↶ 되돌리기'로 되살린다(다른 것을 쓰면 사라진다). Ctrl+Z 도 된다 — 수식 탭 기록(mathHist). QA TEXT-018 · 020
 function bookInsert(e){
- const v=source.value,s=source.selectionStart??v.length,end=source.selectionEnd??s;
- let nv,caret;
- if(!v.trim()||SAMPLES.includes(v.trim())){nv=e.f;caret=nv.length;}
- else{const before=v.slice(0,s),pre=before&&!before.endsWith('\n')?'\n':'';nv=before+pre+e.f+v.slice(end);caret=(before+pre+e.f).length;}
- if(nv.length>500){showToast('입력 칸이 가득 찼어요');return;}
- source.value=nv;source.setSelectionRange(caret,caret);setBook(false);clearTimeout(inputTimer);render();showToast(e.name+' — 넣었어요');
+ const prev=source.value,ps=source.selectionStart,pe=source.selectionEnd,nv=e.f;
+ setBook(false);
+ if(!mathHist.list.length)histReset();
+ histMark();source.value=nv;source.setSelectionRange(nv.length,nv.length);histPush('edit');
+ suggest.undo=prev.trim()&&prev!==nv&&!SAMPLES.includes(prev.trim())?{prev,a:ps,b:pe,now:nv}:null;suggest.hidden=false;
+ clearTimeout(inputTimer);render();showToast(e.name+' — 넣었어요');
 }
 bookOpenBtn.addEventListener('click',()=>setBook(true));
 document.getElementById('book-close').addEventListener('click',()=>setBook(false));
