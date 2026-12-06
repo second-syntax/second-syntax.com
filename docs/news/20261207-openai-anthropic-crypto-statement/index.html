@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>오픈AI·앤트로픽 암호 약점 공동 성명, 지금 쓰는 자물쇠 괜찮을까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261207-openai-anthropic-crypto-statement/"><meta name="googlebot" content="noindex"><meta name="description" content="오픈AI와 앤트로픽이 출시 전 AI를 시험하다 인터넷 암호 일부의 수학적 약점을 따로 찾았고, 미국 정부의 12월 2일 경고가 이 발견을 가리킨다고 공동 성명으로 밝혔어요. 어느 자물쇠가 문제이고 어느 자물쇠는 괜찮은지, 두 회사가 무엇을 하기로 했는지 그림으로 쉽게 정리했어요."><meta property="og:title" content="오픈AI·앤트로픽 암호 약점 공동 성명, 지금 쓰는 자물쇠 괜찮을까"><meta property="og:description" content="오픈AI와 앤트로픽이 출시 전 AI를 시험하다 인터넷 암호 일부의 수학적 약점을 따로 찾았고, 미국 정부의 12월 2일 경고가 이 발견을 가리킨다고 공동 성명으로 밝혔어요. 어느 자물쇠가 문제이고 어느 자물쇠는 괜찮은지, 두 회사가 무엇을 하기로 했는지 그림으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261207-openai-anthropic-crypto-statement/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.Ac9WTvh1_yM0bw.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>280</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>79</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>201</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261207-openai-anthropic-crypto-statement/" data-title="오픈AI·앤트로픽 암호 약점 공동 성명, 지금 쓰는 자물쇠 괜찮을까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-무엇을-찾았어요" data-toc="1-무엇을-찾았어요" data-astro-cid-f3qesd3f>1. 무엇을 찾았어요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-지난주-정부-경고랑-같은-이야기예요" data-toc="2-지난주-정부-경고랑-같은-이야기예요" data-astro-cid-f3qesd3f>2. 지난주 정부 경고랑 같은 이야기예요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-새-자물쇠는-괜찮아요" data-toc="3-새-자물쇠는-괜찮아요" data-astro-cid-f3qesd3f>3. 새 자물쇠는 괜찮아요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-찾은-방법은-왜-안-알려-줘요" data-toc="4-찾은-방법은-왜-안-알려-줘요" data-astro-cid-f3qesd3f>4. 찾은 방법은 왜 안 알려 줘요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261207-pangram-ai-detector-limits/" data-astro-cid-f3qesd3f>팬그램 CEO AI 감별기 틀릴 수 있다, 감별 점수 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261207-kidney-cancer-ct-ai/" data-astro-cid-f3qesd3f>케임브리지대 신장암 찾는 AI, 검진 CT 속 작은 혹 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-sabi-eeg-brain-llm/" data-astro-cid-f3qesd3f>사비 뇌파 읽는 AI 공개, 머리에 쓴 모자로 본 것 알아낼까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-microrobot-minute-training/" data-astro-cid-f3qesd3f>홍콩이공대 미세로봇 AI 10분 훈련, 혈관 속 로봇 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 7일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-무엇을-찾았어요" data-astro-cid-l6a6buid>1. 무엇을 찾았어요?</a></li><li data-astro-cid-l6a6buid><a href="#2-지난주-정부-경고랑-같은-이야기예요" data-astro-cid-l6a6buid>2. 지난주 정부 경고랑 같은 이야기예요?</a></li><li data-astro-cid-l6a6buid><a href="#3-새-자물쇠는-괜찮아요" data-astro-cid-l6a6buid>3. 새 자물쇠는 괜찮아요?</a></li><li data-astro-cid-l6a6buid><a href="#4-찾은-방법은-왜-안-알려-줘요" data-astro-cid-l6a6buid>4. 찾은 방법은 왜 안 알려 줘요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>오픈AI가 게시한 오픈AI·앤트로픽 공동 성명 원문과 테크크런치 보도를 대조해 정리한 글이에요. 제휴 링크는 없어요. 제목 카드 캐릭터는 AI 이미지 생성이고, 도식은 직접 만들었어요.</blockquote> <h1 id="오픈ai앤트로픽-암호-약점-공동-성명-지금-쓰는-자물쇠-괜찮을까">오픈AI·앤트로픽 암호 약점 공동 성명, 지금 쓰는 자물쇠 괜찮을까</h1>
+<p><img alt="AI가 찾은 암호 약점 — 오픈AI·앤트로픽, 당장 위험은 아니래요 (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.Ac9WTvh1_ZVfDFW.webp" ></p>
+<p class="cap">AI가 찾은 암호 약점 — 오픈AI·앤트로픽, 당장 위험은 아니래요 (캐릭터는 AI 이미지 생성)</p>
+<p>자물쇠 가게 두 곳이 새 공구를 시험하다가, 오래된 자물쇠 설계에 처음부터 있던 작은 틈을 찾았다고 해 볼게요. 가게들은 경찰에 먼저 알렸어요. 그리고 “새로 나온 자물쇠는 설계가 달라서 이 틈이 없어요”라고 말했어요.</p>
+<p><strong>오픈AI와 앤트로픽이 출시 전 AI를 시험하다 인터넷을 지키는 일부 암호의 수학적 약점을 따로 찾았고, 당장 사람들에게 위험한 것은 아니라는 공동 성명을 냈어요.</strong> 미국 정부가 12월 2일 낸 경고가 바로 이 발견을 가리킨다고 했어요.</p>
+<p><img alt="약점은 어느 자물쇠에 있었을까 — 누가 찾았는지, 옛 암호와 새 표준 암호, 두 회사가 하는 일 (공동 성명 내용으로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-crypto-two-locks.D5ZFRHK4_XQSAN.webp" ></p>
+<p class="cap">약점은 어느 자물쇠에 있었을까 — 누가 찾았는지, 옛 암호와 새 표준 암호, 두 회사가 하는 일 (공동 성명 내용으로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 오픈AI·앤트로픽이 지금 쓰는 일부 암호의 수학적 약점을 찾았어요<br>② 새 표준 암호(양자 내성 암호)는 영향이 없고, 당장 위험도 아니래요<br>③ 두 회사는 자기 회사 암호 교체를 2027년 상반기로 당겼어요<br>2026년 12월 7일 기준 · 공동 성명 원문 확인</div>
+<hr>
+<h2 id="1-무엇을-찾았어요">1. 무엇을 찾았어요?</h2>
+<div class="talk kid"><b>궁금이</b>AI가 인터넷 자물쇠를 부순 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>부순 게 아니라, 자물쇠 설계에 원래 있던 틈을 찾아낸 거예요.</div>
+<p>암호는 인터넷에서 오가는 글과 돈을 지키는 자물쇠예요. 자물쇠는 아주 어려운 수학 문제 위에 지어져 있어요.</p>
+<p>두 회사는 성명에서, 최근 몇 달 동안 아직 내놓지 않은 AI 모델을 시험하던 연구진이 <strong>인터넷을 지키는 일부 암호에서 약점을 따로따로 찾았다</strong>고 밝혔어요. 약점은 바탕 수학에 있었고, 처음부터 있던 것이래요. 어떤 암호인지는 밝히지 않았어요.</p>
+<h2 id="2-지난주-정부-경고랑-같은-이야기예요">2. 지난주 정부 경고랑 같은 이야기예요?</h2>
+<div class="talk kid"><b>궁금이</b>정부가 말한 'AI 회사들'이 이 두 곳이에요?</div>
+<div class="talk bot"><b>AI 로봇</b>네, 두 회사가 그렇다고 직접 밝혔어요.</div>
+<p>지난 글 <a href="/docs/news/20261204-us-crypto-ai-warning/">미국 정부 AI 암호 위험 공동 경고</a>에서는 어느 회사의 발견인지 알 수 없었어요. 이번 성명에서 두 회사는 약점을 바로 미국 정부에 알렸고, 무엇을 언제 알릴지 정부와 함께 정해 왔다고 했어요.</p>
+<p>또 이 약점은 <a href="/docs/news/20261203-anthropic-lattice-crypto/">앤트로픽 격자 암호 논문</a>과는 <strong>관계가 없다</strong>고 못 박았어요. 두 이야기가 한꺼번에 나와 헷갈렸던 부분이 풀린 셈이에요.</p>
+<h2 id="3-새-자물쇠는-괜찮아요">3. 새 자물쇠는 괜찮아요?</h2>
+<p>미국 표준기관(NIST)이 정한 새 암호, 곧 <strong>양자 내성 암호</strong>는 이번 발견의 영향을 받지 않는대요. 다른 수학 원리 위에 지어져 같은 약점이 없다고 했어요.</p>
+<p>그래서 두 회사는 새 암호로 빨리 옮기라는 정부 권고를 강하게 지지했어요. 자기 회사 시스템도 원래 몇 년 뒤로 잡았던 교체를 <strong>2027년 상반기</strong>로 당기고, 중요한 시스템은 더 일찍 끝내겠다고 했어요.</p>
+<h2 id="4-찾은-방법은-왜-안-알려-줘요">4. 찾은 방법은 왜 안 알려 줘요?</h2>
+<div class="talk kid"><b>궁금이</b>방법을 다 알려 주면 다 같이 고치기 쉽잖아요?</div>
+<div class="talk bot"><b>AI 로봇</b>나쁜 사람도 같은 방법을 쓸 수 있어서, 고칠 시간을 먼저 버는 거예요.</div>
+<p>두 회사는 발견 내용을 볼 수 있는 사람을 줄이고, 가장 강한 모델의 보안을 높였다고 했어요. 방법과 정확한 발견 시점은 공개하지 않는대요. 자기 AI가 널리 쓰이는 암호를 공격하는 일을 돕지 못하게 막는 장치도 늘린다고 했어요.</p>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 어떤 암호인지, 얼마나 약한지는 회사 성명 말고는 밖에서 확인할 수 없어요.<br>② 테크크런치 보도에 따르면 클라우드플레어 대표가 SNS에 'RSA·타원곡선 암호를 쓰는 것은 영향받을 수 있다고 봐야 한다'고 적어 추측이 커졌지만, 두 회사는 암호 이름을 밝히지 않았어요.<br>③ 같은 보도는 이번 소동이 지나친 걱정이라는 비판도 함께 전했어요.</div>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>휴대폰·컴퓨터·브라우저 업데이트를 미루지 않기</b><span class="then">새 자물쇠는 대부분 업데이트로 조용히 들어와요.</span></li>
+<li><b>'AI가 암호를 다 뚫었다'는 글은 한 번 더 보기</b><span class="then">찾은 회사들도 당장 위험은 아니라고 했어요. 겁주며 돈이나 앱 설치를 권하면 조심해요.</span></li>
+<li><b>회사 전산 담당이라면 새 암호 전환 일정 점검</b><span class="then">찾은 회사들도 자기 일정을 앞당겼어요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 오픈AI·앤트로픽이 출시 전 AI 시험 중 일부 암호의 수학적 약점을 찾았어요<br>· 정부 12월 2일 경고가 이 발견을 가리키고, 앤트로픽 격자 논문과는 무관해요<br>· 새 표준 양자 내성 암호는 영향이 없고, 당장 위험도 아니래요<br>· 두 회사는 자기 암호 교체를 2027년 상반기로 당기고, 방법은 공개하지 않아요</div>
+<p>오늘의 큰 흐름: AI가 자물쇠의 틈을 먼저 찾아내는 시대, 자물쇠를 바꾸는 시계가 점점 빨라지고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 7일에 아래 원문을 직접 열어 확인했어요. 날짜는 미국 현지 기준이에요.</p>
+<ul>
+<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">오픈AI — Joint statement from OpenAI and Anthropic on recent advances in cryptography</a> (12월 5일) — 두 회사 공동 성명 원문, 발견·판단·전환 계획</li>
+<li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">테크크런치 — OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a> (12월 5일) — 성명이 나온 배경, 클라우드플레어 대표 글과 비판 반응</li>
+</ul>
+<p>어느 회사와도 제휴하지 않았고, 이 글은 특정 보안 제품이나 투자를 권하는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261207-pangram-ai-detector-limits/" data-astro-cid-f3qesd3f>팬그램 CEO AI 감별기 틀릴 수 있다, 감별 점수 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261207-kidney-cancer-ct-ai/" data-astro-cid-f3qesd3f>케임브리지대 신장암 찾는 AI, 검진 CT 속 작은 혹 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-sabi-eeg-brain-llm/" data-astro-cid-f3qesd3f>사비 뇌파 읽는 AI 공개, 머리에 쓴 모자로 본 것 알아낼까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261205-microrobot-minute-training/" data-astro-cid-f3qesd3f>홍콩이공대 미세로봇 AI 10분 훈련, 혈관 속 로봇 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
