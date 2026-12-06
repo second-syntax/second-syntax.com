@@ -65,7 +65,7 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 .src-wrap{position:relative;flex:1;min-width:0;display:block}.ghost{position:absolute;inset:0;pointer-events:none;overflow:hidden;white-space:pre-wrap;overflow-wrap:break-word;font-family:var(--font);font-size:16px;line-height:1.45;padding:6px 0;color:transparent}.ghost .g{color:#a49bc0}.compact .ghost{padding:3px 0}
 .note-text[data-act=alt],.note-text[data-act=undo]{color:#5b3fa0;font-weight:750;text-decoration:underline;text-underline-offset:2px;cursor:pointer}.preview{position:relative;flex:none;touch-action:pan-y}.preview-share{position:absolute;top:4px;right:30px;display:flex;align-items:center;gap:3px;height:22px;padding:0 9px;border:0;border-radius:999px;background:var(--navy);color:var(--lime);font-size:10px;font-weight:800}.preview-share svg{width:12px;height:12px}.preview.img .preview-card .style-name{padding-right:64px}.preview-share[hidden]{display:none}.preview-card{display:flex;flex-direction:column;width:100%;min-width:0;padding:6px 10px;border:1px solid #c9d8a8;border-radius:11px;background:#fbfdf6;text-align:left}.preview-card:active:not(:disabled){background:#e4efcc}.preview-card.copied{background:#e0f5ac;border-color:#8caf4a}.preview-card .style-name{color:#5b6a3f}.preview-text{display:block;height:2.7em;overflow-y:auto;overscroll-behavior:contain;font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2",var(--font);font-size:clamp(14px,4.4vw,22px);line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere;scrollbar-width:thin}.preview-card:disabled .preview-text{font:12px/1.35 var(--font);color:#a1a697}.ko .preview-text{font-family:var(--font),"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2"}.preview.tex .preview-text{font-size:clamp(12px,3.6vw,17px)}
 /* 교과서 수식(2026-12-03) — 칸에는 그림 앞부분만(넘치면 잘린다), 미리보기에는 위아래로 길게 전체를 */
-.result-card.img .result-text{display:flex;align-items:center;height:2.2em;max-height:none;overflow:hidden}.result-card.img .result-text img{display:block;flex:none;max-height:100%;width:auto;height:auto}.result-card.img .result-text.tall{align-items:flex-start}.preview.img .preview-text{height:auto;min-height:2.7em;max-height:min(32vh,240px);overflow:auto;white-space:normal}.preview.img .preview-text img{display:block;max-width:100%;height:auto;margin:2px 0}.compact .preview.img .preview-text{max-height:20vh}dialog img{display:block;max-width:100%;margin:6px auto;border:1px solid var(--line);border-radius:8px;background:#fff}#share-img{margin-right:8px;background:var(--navy);color:#fff}
+.result-card.img .result-text{display:flex;align-items:center;height:2.2em;max-height:none;overflow:hidden}.result-card.img .result-text img{display:block;flex:none;max-height:100%;width:auto;height:auto}.result-card.img .result-text.tall{align-items:flex-start}.preview.img .preview-text{height:auto;min-height:2.7em;max-height:min(32vh,240px);overflow:auto;white-space:normal}.preview.img .preview-text img{display:block;max-width:100%;height:auto;margin:2px 0}.compact .preview.img .preview-text{max-height:20vh}dialog .manual-tip{margin:8px 0 0;padding:7px 10px;border-radius:8px;background:#eff6df;color:var(--ink);font-weight:700;font-size:12px;word-break:keep-all}dialog img{display:block;max-width:100%;margin:6px auto;border:1px solid var(--line);border-radius:8px;background:#fff}#share-img{margin-right:8px;background:var(--navy);color:#fff}#open-external{margin-right:8px;background:var(--navy);color:#fff}#copy-formula{margin-right:8px;background:var(--purple);color:var(--ink)}
 .compact .preview-card{padding:3px 8px}.compact .preview-card .card-meta{margin-bottom:1px}.compact .preview-text{font-size:15px}.tiny .preview-text{height:1.35em}@media(min-width:700px){.preview-card{padding:8px 13px}.preview-text{font-size:24px}}
 .ko .result-text{font-family:var(--font),"Cambria Math","STIX Two Math","Noto Sans Math","Noto Sans Symbols 2"}.result-card.bear .result-text{font-family:"Helvetica Neue",Helvetica,Arial,var(--font)}.result-card.said:not(.copied){background:#f6f3fc!important;border-color:#cdbfe8}.said .style-name{color:#5b4a8a}
 /* 빼빼로데이 이벤트 (2026-11-09 happy_various) — 11/10~11/11 KST 에만 html.ev 가 붙어 보인다. 한 줄, 움직임 없음 */
@@ -173,7 +173,7 @@ onmessage=async e=>{
  }catch(err){postMessage({id,error:String(err&&err.message||err)});}
 };
 </script>
-<dialog id="manual-copy" aria-labelledby="manual-title"><h2 id="manual-title">글씨를 길게 눌러 복사해주세요</h2><p id="manual-note">이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.</p><textarea id="manual-text" readonly aria-label="복사할 텍스트"></textarea><img id="manual-img" alt="복사할 수식 그림" hidden><button id="close-dialog" type="button">닫기</button><button id="share-img" type="button" hidden>공유하기</button></dialog>
+<dialog id="manual-copy" aria-labelledby="manual-title"><h2 id="manual-title">글씨를 길게 눌러 복사해주세요</h2><p id="manual-note">이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.</p><textarea id="manual-text" readonly aria-label="복사할 텍스트"></textarea><img id="manual-img" alt="복사할 수식 그림" hidden><p class="manual-tip" id="manual-tip" hidden>글씨 뚝딱은 크롬에 맞춰 만들었어요.<br>크롬에서 열어 쓰기를 권해요.</p><button id="close-dialog" type="button">닫기</button><button id="share-img" type="button" hidden>공유하기</button><button id="open-external" type="button" hidden>다른 브라우저에서 열기</button><button id="copy-formula" type="button" hidden>글자로 복사</button></dialog>
 <script>
 'use strict';
 // STYLE ENGINE: only ASCII letters and digits are replaced. Other text stays intact.
@@ -1529,9 +1529,45 @@ const previewName=document.getElementById('preview-name'),previewText=document.g
 // 공유 창이 그림을 받지 못하는 브라우저에서는 그림 창을 띄워 길게 눌러(컴퓨터는 오른쪽 단추) 복사·저장하게 한다
 const canShareFiles=(()=>{try{return !!(navigator.canShare&&navigator.canShare({files:[new File([''],'수식.png',{type:'image/png'})]}));}catch(_){return false;}})();
 const typesetBlob=r=>r.png||(r.png=typesetPNG(r).then(b=>(r.blob=b)));
+// 앱 안 브라우저(카카오톡 · 네이버 · 인스타 …)는 공유 창도 그림 저장도 막는다(2026-12-06 happy_various 카톡 안에서 "이미지저장도 실패 … 다른브라우저열기 동작도 안돼").
+// 그때는 '수식 그림' 창에 다른 브라우저에서 열기(카카오톡은 kakaotalk://web/openExternal — 쓰던 수식은 주소 # 뒤에 담아 서버로 가지 않는다) · 글자로 복사 · 화면 캡처를 알린다
+const UA=navigator.userAgent,INAPP=/KAKAOTALK/i.test(UA)?'카카오톡':/NAVER\(inapp|NAVER/.test(UA)&&/inapp/i.test(UA)?'네이버':/Instagram/.test(UA)?'인스타그램':/FBAN|FBAV|FB_IAB/.test(UA)?'페이스북':/ Line\//.test(UA)?'라인':/BAND\//.test(UA)?'밴드':/; wv\)/.test(UA)?'앱':'';
+const openExternal=document.getElementById('open-external'),copyFormula=document.getElementById('copy-formula');
+// 500자에서 자를 때 이모지(두 칸짜리)를 반으로 가르지 않는다. 짝 잃은 반쪽은 버린다 — 링크 만들기가 깨지지 않게(QA 7b65b6f TEXT-029)
+function cutText(t,n){
+ t=Array.from(t).filter(c=>{const k=c.codePointAt(0);return k<0xD800||k>0xDFFF;}).join('');   // 짝 잃은 반쪽(이어진 것도)은 버린다
+ if(t.length<=n)return t;
+ // 글자 묶음(국기 · 가족 · 피부색 이모지, 결합 악센트, 옛 한글 조합) 단위로 n 안에 온전히 드는 데까지만(QA 350ac97 TEXT-031)
+ if(window.Intl&&Intl.Segmenter){let out='';for(const g of new Intl.Segmenter('ko',{granularity:'grapheme'}).segment(t)){if(out.length+g.segment.length>n)break;out+=g.segment;}return out;}
+ const c=t.slice(0,n);return c.codePointAt(c.length-1)>=0xD800&&c.codePointAt(c.length-1)<=0xDBFF?c.slice(0,-1):c;
+}
+function mathLink(){let q='';try{q=encodeURIComponent(cutText(source.value,500));}catch(_){}return location.origin+location.pathname+'#math='+q+'&send';}   // &send: 넘어간 브라우저에서 바로 '보낼까요?' 창
+function openKakaoExternal(){location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(mathLink());}
+openExternal.addEventListener('click',openKakaoExternal);
+copyFormula.addEventListener('click',async()=>{const t=MATH_STYLES[0].fn(typed());let ok=false;try{await navigator.clipboard.writeText(t);ok=true;}catch(_){ok=fallbackCopy(t);}manualDialog.close();showToast(ok?'글자 수식을 복사했어요':'복사하지 못했어요');});
+// 카톡 안에서 '다른 브라우저에서 열기'로 넘어오면(#math=…&send) 미리보기 그림이 그려지는 대로 '카톡으로 보낼까요?' 창을 띄운다.
+// 공유 창은 사람이 누른 직후에만 열리므로 저절로 열 수는 없고, 창의 [보내기] 한 번이면 된다(2026-12-06 happy_various "다른브라우저 열기에서 바로 공유로 넘어가게")
+function sendOffer(){
+ if(!canShareFiles||INAPP)return;
+ let n=0;const tick=()=>{
+  const r=previewCard.typesetData;
+  if(r===undefined){if(++n<75)setTimeout(tick,200);return;}
+  if(r)typesetBlob(r).then(b=>{if(!manualDialog.open)openManual('',b,false,true);}).catch(()=>{});
+ };
+ tick();
+}
+// 넘어가지 못했을 때 띄울 안내 창 예약은 하나만 — 글을 고치거나 탭을 바꾸거나 창을 닫거나 다시 보내기를 누르면 취소한다(옛 식 그림이 늦게 뜨지 않게, QA 7b65b6f TEXT-028)
+let sendLater=0;
+source.addEventListener('input',()=>clearTimeout(sendLater));manualDialog.addEventListener('close',()=>clearTimeout(sendLater));
 previewShare.addEventListener('click',async()=>{
  const r=previewCard.typesetData;if(!r)return;
  let blob;try{blob=r.blob||await typesetBlob(r);}catch(_){showToast('그림을 만들지 못했어요');return;}
+ // 카카오톡 안에서는 안내 창 없이 바로 다른 브라우저로 넘겨 거기서 '카톡으로 보낼까요?' 창을 띄운다(2026-12-06 happy_various "작은 보내기 버튼을 누르면 바로 … 다른 브라우저에서 그 보내기 창이 딱 뜰 수 있게").
+ // 넘어가지 못하고 이 화면에 그대로 있으면(1.5초 뒤에도 보이면) 안내 창을 연다. 그새 식 · 탭 · 그림이 바뀌었으면 어떤 길로 바뀌었든 열지 않는다(QA TEXT-028)
+ clearTimeout(sendLater);
+ if(INAPP==='카카오톡'&&!canShareFiles){showToast('다른 브라우저에서 보내기 창을 열어요');openKakaoExternal();const at={v:source.value,lang,key:previewCard.typesetKey};
+  sendLater=setTimeout(()=>{if(document.visibilityState==='visible'&&!manualDialog.open&&source.value===at.v&&lang===at.lang&&previewCard.typesetKey===at.key)openManual('',blob,true);},1500);return;}
+ if(INAPP&&!canShareFiles){openManual('',blob,true);return;}
  if(!canShareFiles){openManual('',blob);return;}
  try{await navigator.share({files:[new File([blob],'수식.png',{type:'image/png'})]});}
  catch(e){if(!e||e.name!=='AbortError')openManual('',blob);}
@@ -1767,8 +1803,8 @@ source.addEventListener('beforeinput',e=>{if(lang==='math'&&(e.inputType==='hist
 // 줄 바꿈은 들어온 자리에서 잇는다(붙여넣기 · 끌어 놓기 · 화면 키보드 · 받아쓰기 모두). 끌어 놓기는 놓은 자리에 들어간다(TEXT-021). 커서는 넣은 글 바로 뒤(TEXT-019)
 function mathOneLine(){
  if(lang!=='math')return;
- const v=source.value,re=/[ \t]*(?:(?:\r\n|\r|\n)[ \t]*)+/g,max=source.maxLength>0?source.maxLength:500;
- if(!/[\r\n]/.test(v)&&v.length<=max)return;
+ const v=source.value,re=/[ \t]*(?:(?:\r\n|\r|\n)[ \t]*)+/g;
+ if(!/[\r\n]/.test(v)){mathLimit();return;}
  const segs=[];let out='',last=0,m;
  while((m=re.exec(v))){
   const before=v.slice(0,m.index),after=v.slice(m.index+m[0].length);
@@ -1776,16 +1812,35 @@ function mathOneLine(){
   out+=v.slice(last,m.index);segs.push({s:m.index,e:m.index+m[0].length,o:out.length,n:sep.length});out+=sep;last=m.index+m[0].length;
  }
  out+=v.slice(last);
- const map=c=>{let d=0;for(const g of segs){if(c<=g.s)break;if(c<g.e)return g.o+g.n;d+=g.n-(g.e-g.s);}return Math.min(c+d,max);};
+ const map=c=>{let d=0;for(const g of segs){if(c<=g.s)break;if(c<g.e)return g.o+g.n;d+=g.n-(g.e-g.s);}return c+d;};
  const a=map(source.selectionStart??v.length),b=map(source.selectionEnd??v.length);
- source.value=out.slice(0,max);source.setSelectionRange(a,b);   // 줄 바꿈이 아무리 많아도 한 번에, 500자를 넘지 않게(QA ae9b71c TEXT-025)
+ source.value=out;source.setSelectionRange(a,b);   // 줄 바꿈이 아무리 많아도 한 번에(QA ae9b71c TEXT-025)
+ mathLimit();
+}
+// 500자 지키기 — 넘치면 방금 들어온 글(앞 걸음과 다른 부분)을 글자 묶음 단위로 덜 넣는다. 원래 있던 글은 지운 적이 없으면 그대로 둔다
+// (꽉 찬 식의 앞 · 가운데에 치면 끝 글자가 사라지던 것, QA 6f44ed7 TEXT-032). 앞 걸음을 모르면 끝에서 자른다
+let mathInputType='';   // 지금 처리하는 입력의 종류(끌어 놓기는 편집 자리를 모른다)
+function mathLimit(){
+ const v=source.value,max=500;if(v.length<=max)return;
+ const top=mathHist.list[mathHist.at],prev=top&&top.v.length<=max?top.v:null,pre=mathHist.pre;
+ if(prev===null){const fit=cutText(v,max),c=Math.min(source.selectionEnd??fit.length,fit.length);source.value=fit;source.setSelectionRange(c,c);return;}
+ // 편집 자리: 편집 직전에 잡은 선택(beforeinput · compositionstart · 스크립트 편집 전의 histMark). 고른 범위는 지운 것으로 본다(QA 31f2cc2 TEXT-033 · 034)
+ let i,j;
+ if(pre&&pre.a<=pre.b&&pre.b<=prev.length&&v.startsWith(prev.slice(0,pre.a))&&v.endsWith(prev.slice(pre.b))&&v.length>=prev.length-(pre.b-pre.a)){i=pre.a;j=prev.length-pre.b;}
+ else{   // 편집 자리가 앞뒤 값과 맞지 않을 때만 앞뒤 글을 견줘 찾는다(끌어 놓기도 beforeinput 때 놓을 자리가 선택으로 잡힌다, QA 13ce856 TEXT-035)
+  const n=Math.min(prev.length,v.length);i=0;while(i<n&&prev[i]===v[i])i++;j=0;while(j<n-i&&prev[prev.length-1-j]===v[v.length-1-j])j++;
+  const hi=c=>c>=0xD800&&c<=0xDBFF;if(i>0&&hi(v.charCodeAt(i-1)))i--;if(j>0&&hi(v.charCodeAt(v.length-j-1)))j--;
+ }
+ const ins=v.slice(i,v.length-j),keep=cutText(ins,Math.max(0,max-(v.length-ins.length)));
+ source.value=v.slice(0,i)+keep+v.slice(v.length-j);source.setSelectionRange(i+keep.length,i+keep.length);
+ if(keep.length<ins.length&&!/^insertText|Composition/.test(mathInputType))showToast(keep?'500자까지만 넣었어요':'500자를 넘어서 넣지 못했어요');   // 붙여넣기 · 끌어 놓기가 덜 들어가면 알린다
 }
 source.addEventListener('beforeinput',e=>{if(lang==='math'&&(e.inputType==='insertLineBreak'||e.inputType==='insertParagraph'))e.preventDefault();});
 source.addEventListener('keydown',e=>{
  if(lang!=='math'||e.key!=='Enter'||e.isComposing||e.defaultPrevented)return;
  e.preventDefault();if(!matchMedia('(pointer:fine)').matches)source.blur();
 });
-source.addEventListener('input',e=>{mathOneLine();const t=e.inputType||'';if(!e.isComposing&&t!=='insertCompositionText')histPush(/^insertText/.test(t)?'insert':/^delete(Content|Word|SoftLine|HardLine)/.test(t)?'delete':'edit');suggest.hidden=false;suggestUpdate();});   // 한글 조합 중에도 바로
+source.addEventListener('input',e=>{mathInputType=e.inputType||'';if(!e.isComposing)mathOneLine();const t=e.inputType||'';if(!e.isComposing&&t!=='insertCompositionText')histPush(/^insertText/.test(t)?'insert':/^delete(Content|Word|SoftLine|HardLine)/.test(t)?'delete':'edit');suggest.hidden=false;suggestUpdate();});   // 한글 조합 중에도 바로
 for(const ev of ['click','keyup','select'])source.addEventListener(ev,e=>{if(ev!=='keyup'||/^Arrow|Home|End/.test(e.key))suggestUpdate();});
 source.addEventListener('scroll',()=>{suggest.ghost.scrollTop=source.scrollTop;});
 // AI box: three cards of its own. While the AI is reading the text they show a working state, never stale picks.
@@ -1833,21 +1888,24 @@ async function copyResult(card){
  else openManual(text);
 }
 const manualTitle=document.getElementById('manual-title'),manualNote=document.getElementById('manual-note'),manualImg=document.getElementById('manual-img'),shareImg=document.getElementById('share-img');let manualFile=null;
-function openManual(text,blob){
+function openManual(text,blob,inapp,send){
  const img=!!blob;manualText.hidden=img;manualImg.hidden=!img;
- manualTitle.textContent=img?'수식 그림':'글씨를 길게 눌러 복사해주세요';
- manualNote.textContent=img?'아래 그림을 길게 눌러(컴퓨터는 오른쪽 단추) 복사하거나 저장해요.':'이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.';
+ openExternal.hidden=!(inapp&&INAPP==='카카오톡');copyFormula.hidden=!inapp;document.getElementById('manual-tip').hidden=!inapp;   // 크롬 권장(2026-12-06 happy_various "크롬에 최적화되어 있다 가이드")
+ manualTitle.textContent=send?'카톡으로 보낼까요?':img?'수식 그림':'글씨를 길게 눌러 복사해주세요';
+ shareImg.textContent=send?'보내기':'공유하기';
+ manualNote.textContent=send?'아래 보내기를 누르면 공유 창이 열려요. 카카오톡을 골라 대화방에 보내요.':inapp?INAPP+' 안의 브라우저에서는 그림을 바로 보내거나 저장할 수 없어요. '+(INAPP==='카카오톡'?'아래 \'다른 브라우저에서 열기\'를 누르면 쓰던 수식 그대로 열려요. 거기서 보내기를 누르면 카톡에 그림으로 보낼 수 있어요.':'오른쪽 위 메뉴에서 다른 브라우저로 열어 보내기를 눌러 주세요.')+' 지금은 이 그림을 화면 캡처하거나 글자로 복사해 보낼 수 있어요.'
+  :img?'아래 그림을 길게 눌러(컴퓨터는 오른쪽 단추) 복사하거나 저장해요.':'이 브라우저에서 자동 복사를 허용하지 않았어요. 아래 글씨를 선택해 복사할 수 있어요.';
  if(manualImg.src.startsWith('blob:'))URL.revokeObjectURL(manualImg.src);
  manualFile=img?new File([blob],'수식.png',{type:'image/png'}):null;
- try{shareImg.hidden=!(manualFile&&navigator.canShare&&navigator.canShare({files:[manualFile]}));}catch(_){shareImg.hidden=true;}
+ try{shareImg.hidden=!!inapp||!(manualFile&&navigator.canShare&&navigator.canShare({files:[manualFile]}));}catch(_){shareImg.hidden=true;}
  if(img)manualImg.src=URL.createObjectURL(blob);else manualText.value=text;
- manualDialog.showModal();if(!img){manualText.focus();manualText.select();}
+ manualDialog.showModal();if(!img){manualText.focus();manualText.select();}else if(send&&!shareImg.hidden)shareImg.focus();
 }
 shareImg.addEventListener('click',()=>{if(manualFile)navigator.share({files:[manualFile]}).catch(()=>{});});
 function queueInput(){clearTimeout(inputTimer);if(composing)return;autoLang();inputTimer=setTimeout(render,120);queueAI();}
 source.addEventListener('input',queueInput);
 source.addEventListener('compositionstart',()=>{composing=true;histMark();clearTimeout(inputTimer);});
-source.addEventListener('compositionend',()=>{composing=false;histPush('compose');queueInput();});
+source.addEventListener('compositionend',()=>{composing=false;mathInputType='insertCompositionText';mathOneLine();histPush('compose');queueInput();});   // 한글 조합 중에는 값을 건드리지 않고 조합이 끝난 뒤 맞춘다(TEXT-032)
 document.getElementById('clear').addEventListener('click',()=>{clearTimeout(inputTimer);histMark();source.value='';histPush('edit');render();source.focus();});
 if(EV){
  document.documentElement.classList.add('ev');
@@ -1872,6 +1930,8 @@ const TABS=['en','ko','math'];
 const langBtns=document.querySelectorAll('[data-lang]');
 const sampleBtn=document.querySelector('[data-sample]');
 function setLang(next){
+ clearTimeout(sendLater);
+ if(next==='math')source.removeAttribute('maxlength');else source.setAttribute('maxlength','500');   // 수식 탭은 페이지가 글자 묶음 단위로 500에서 자른다 — 브라우저가 먼저 반쯤 자르지 않게(TEXT-031)
  lang=next;const L=LANG[next],ko=next==='ko';
  langBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===next)));
  document.documentElement.classList.toggle('ko',ko);document.documentElement.classList.toggle('math',next==='math');
@@ -2080,8 +2140,11 @@ if(window.visualViewport)window.visualViewport.addEventListener('resize',fitView
 fitViewport();
 let savedLang=null;try{savedLang=localStorage.getItem('ts-lang');}catch(_){}
 // #ko·#math 주소로 들어오면 그 탭, 아니면 지난번 탭(#en 이면 영문)
-const hashLang=location.hash.slice(1),startLang=LANG[hashLang]?hashLang:LANG[savedLang]?savedLang:'en';
-if(startLang!=='en'){setLang(startLang);source.value=LANG[startLang].start;if(startLang==='math')histReset();}
+// #math=<수식> 으로 열면 그 수식을 넣는다(앱 안 브라우저에서 다른 브라우저로 넘길 때). 읽은 뒤 주소는 #math 로 줄인다
+const hashMatch=/^#(math)=([^&]*)((?:&[^&]*)*)$/.exec(location.hash);let hashText=null;if(hashMatch){try{hashText=cutText(decodeURIComponent(hashMatch[2]).replace(/[\r\n]+/g,' '),500);}catch(_){}try{history.replaceState(null,'',location.pathname+location.search+'#math');}catch(_){}}
+const hashLang=hashMatch?'math':location.hash.slice(1),startLang=LANG[hashLang]?hashLang:LANG[savedLang]?savedLang:'en';
+if(startLang!=='en'){setLang(startLang);source.value=hashText||LANG[startLang].start;if(startLang==='math')histReset();}
+if(hashMatch&&/(^|&)send(&|$)/.test(hashMatch[3].slice(1))&&hashText)setTimeout(sendOffer,0);
 // 수식 기호 단추 — 커서 자리에 넣는다. 입력 칸을 쓰던 중이면 키보드를 닫지 않는다.
 const mathKeys=document.getElementById('keys-grid');let keyFocus=false;
 mathKeys.style.setProperty('--cols',Math.ceil(MATH_KEYS.length/2));   // 두 줄
