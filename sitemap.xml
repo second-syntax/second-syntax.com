@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://second-syntax.com/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://second-syntax.com/text-style/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://second-syntax.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://second-syntax.com/text-style/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://second-syntax.com/products/prism/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://second-syntax.com/products/prism/privacy/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://second-syntax.com/docs/</loc></url>
@@ -208,6 +208,8 @@
   <url><loc>https://second-syntax.com/docs/news/20261207-kidney-cancer-ct-ai/</loc><lastmod>2026-12-06T15:00:00.000Z</lastmod></url>
   <url><loc>https://second-syntax.com/docs/news/20261207-openai-anthropic-crypto-statement/</loc><lastmod>2026-12-06T15:00:00.000Z</lastmod></url>
   <url><loc>https://second-syntax.com/docs/news/20261207-pangram-ai-detector-limits/</loc><lastmod>2026-12-06T15:00:00.000Z</lastmod></url>
+  <url><loc>https://second-syntax.com/docs/news/20261208-openai-perplexity-limit/</loc><lastmod>2026-12-07T15:00:00.000Z</lastmod></url>
+  <url><loc>https://second-syntax.com/docs/news/20261208-tencent-hy4-math-65/</loc><lastmod>2026-12-07T15:00:00.000Z</lastmod></url>
   <url><loc>https://second-syntax.com/docs/tech/</loc></url>
   <url><loc>https://second-syntax.com/docs/tech/20260904-codex-travel-app/</loc><lastmod>2026-11-24T15:00:00.000Z</lastmod></url>
   <url><loc>https://second-syntax.com/docs/tech/20260905-chatgpt-plus-vs-claude-pro/</loc><lastmod>2026-11-24T15:00:00.000Z</lastmod></url>
