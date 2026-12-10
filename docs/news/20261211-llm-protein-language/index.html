@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>챗GPT·클로드 단백질 말 배웠다, AI가 짠 단백질 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261211-llm-protein-language/"><meta name="googlebot" content="noindex"><meta name="description" content="글을 쓰는 AI인 클로드와 GPT가 따로 배우지 않은 '단백질의 말'을 꽤 알아듣는다는 실험 두 개가 나왔어요. 다음 글자 맞히기 54% 대 9%, 오픈AI가 짠 작은 단백질 322개 중 35개가 붙은 결과가 무슨 뜻인지, 무엇이 아직 아닌지 도식으로 쉽게 정리했어요."><meta property="og:title" content="챗GPT·클로드 단백질 말 배웠다, AI가 짠 단백질 믿어도 될까"><meta property="og:description" content="글을 쓰는 AI인 클로드와 GPT가 따로 배우지 않은 '단백질의 말'을 꽤 알아듣는다는 실험 두 개가 나왔어요. 다음 글자 맞히기 54% 대 9%, 오픈AI가 짠 작은 단백질 322개 중 35개가 붙은 결과가 무슨 뜻인지, 무엇이 아직 아닌지 도식으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261211-llm-protein-language/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.Dpp4BUHD_J9oOh.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>294</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>79</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>215</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261211-llm-protein-language/" data-title="챗GPT·클로드 단백질 말 배웠다, AI가 짠 단백질 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-무슨-실험이었어요" data-toc="1-무슨-실험이었어요" data-astro-cid-f3qesd3f>1. 무슨 실험이었어요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-외운-거-아니에요" data-toc="2-외운-거-아니에요" data-astro-cid-f3qesd3f>2. 외운 거 아니에요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-오픈ai는-뭘-했어요" data-toc="3-오픈ai는-뭘-했어요" data-astro-cid-f3qesd3f>3. 오픈AI는 뭘 했어요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-그럼-ai가-약을-만드는-거예요" data-toc="4-그럼-ai가-약을-만드는-거예요" data-astro-cid-f3qesd3f>4. 그럼 AI가 약을 만드는 거예요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-mit-algopilot-strategy/" data-astro-cid-f3qesd3f>MIT 문제마다 풀이법 고르는 AI, 맞는 도구 쓰면 더 잘 풀까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-meta-muse-korea/" data-astro-cid-f3qesd3f>메타 뮤즈 한국 정식 출시, 심부름하는 AI 믿고 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-claude-tess-dwarf-planet/" data-astro-cid-f3qesd3f>클로드가 찾은 먼 천체 후보, 공개 사진 속 왜소행성 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-chatgpt-water-electricity/" data-astro-cid-f3qesd3f>오픈AI 챗GPT 전기·물 사용량 공개, AI 질문 한 번 괜찮을까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 11일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-무슨-실험이었어요" data-astro-cid-l6a6buid>1. 무슨 실험이었어요?</a></li><li data-astro-cid-l6a6buid><a href="#2-외운-거-아니에요" data-astro-cid-l6a6buid>2. 외운 거 아니에요?</a></li><li data-astro-cid-l6a6buid><a href="#3-오픈ai는-뭘-했어요" data-astro-cid-l6a6buid>3. 오픈AI는 뭘 했어요?</a></li><li data-astro-cid-l6a6buid><a href="#4-그럼-ai가-약을-만드는-거예요" data-astro-cid-l6a6buid>4. 그럼 AI가 약을 만드는 거예요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>연구진 블로그 글과 오픈AI 공식 글을 직접 열어 숫자를 맞추고, 싱귤래리티허브 보도와 대조해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드 캐릭터는 AI 이미지 생성이에요.</blockquote> <h1 id="챗gpt클로드-단백질-말-배웠다-ai가-짠-단백질-믿어도-될까">챗GPT·클로드 단백질 말 배웠다, AI가 짠 단백질 믿어도 될까</h1>
+<p><img alt="AI가 배운 단백질 말 — AI가 짠 단백질 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.Dpp4BUHD_ZKSf3c.webp" ></p>
+<p class="cap">AI가 배운 단백질 말 — AI가 짠 단백질 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>외국 동화책을 아주 많이 읽은 친구를 떠올려 볼게요. 문법을 따로 배운 적은 없는데, 문장 앞부분만 들어도 다음 낱말을 곧잘 맞혀요. 읽다 보니 그 말의 규칙이 몸에 밴 거예요.</p>
+<p><strong>글을 쓰는 AI인 클로드와 GPT가 따로 가르치지 않은 ‘단백질의 말’을 꽤 알아듣는다는 실험 결과가 잇따라 나왔어요.</strong> 단백질은 아미노산이라는 20가지 글자로 쓴 긴 문장 같은 거예요.</p>
+<p><img alt="두 실험의 숫자 — 진짜 단백질은 54%, 섞은 것은 9% 맞혔고, 오픈AI가 짠 작은 단백질은 약 11%가 붙었어요 (연구진·오픈AI 발표 숫자로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-protein-language.CFNKHpBI_1K4wUD.webp" ></p>
+<p class="cap">두 실험의 숫자 — 진짜 단백질은 54%, 섞은 것은 9% 맞혔고, 오픈AI가 짠 작은 단백질은 약 11%가 붙었어요 (연구진·오픈AI 발표 숫자로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 클로드가 단백질 문장의 다음 글자를 54% 맞혔어요(섞은 문장은 9%)<br>② 오픈AI GPT-6.2가 짠 작은 단백질 322개 중 35개가 목표에 붙었어요<br>③ 둘 다 첫걸음이고, 붙는다고 약이 되는 건 아니에요<br>2026년 12월 11일 기준 · 연구진 블로그·오픈AI 공식 글 확인</div>
+<hr>
+<h2 id="1-무슨-실험이었어요">1. 무슨 실험이었어요?</h2>
+<div class="talk kid"><b>궁금이</b>단백질에도 말이 있어요? 글자가 뭔데요?</div>
+<div class="talk bot"><b>AI 로봇</b>아미노산 20가지가 글자예요. 이 글자들이 줄지어 이어진 게 단백질 문장이에요!</div>
+<p>연구자 시밍 투와 레오 톈라이 천은 개인 연구 블로그에 실험을 올렸어요. 연구가 거의 안 된 세균 등 미생물 단백질 668개를 골라, 문장 앞부분만 보여 주고 <strong>다음 글자 하나</strong>를 맞히게 했어요.</p>
+<p>비교를 위해 같은 글자를 <strong>마구 섞은 가짜 문장</strong>도 줬어요. 규칙 없이 외우기만 했다면 둘 다 비슷하게 맞혔겠죠. 결과는 클로드 Fable 5.2가 진짜 문장에서 54%, 섞은 문장에서 9%였어요. 연구진은 이 차이로 따지면 단백질만 공부한 공개 AI 여러 개보다 앞섰다고 밝혔어요.</p>
+<h2 id="2-외운-거-아니에요">2. 외운 거 아니에요?</h2>
+<div class="talk kid"><b>궁금이</b>그냥 책에서 본 걸 외운 거 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>그래서 AI가 공부를 마친 뒤에 공개된 단백질로도 시험했대요.</div>
+<p>연구진은 2026년 8월에 처음 공개된 단백질 56개로 다시 재 봤고, 여기서도 진짜와 가짜의 차이가 남았다고 해요. 다만 연구진 스스로 <strong>56개는 적은 수</strong>이고, AI가 언제까지 공부했는지는 짐작한 날짜라고 적었어요.</p>
+<p>싱귤래리티허브는 연구진이 그 까닭을 클로드가 공부하는 동안 단백질 문장을 아주 많이 봤기 때문으로 짐작한다고 전했어요. 반대로 연구진은 클로드가 DNA 글자는 배우지 못했다고 적었어요. 동화책은 많이 읽었지만 악보는 못 읽는 친구인 셈이에요.</p>
+<h2 id="3-오픈ai는-뭘-했어요">3. 오픈AI는 뭘 했어요?</h2>
+<p>오픈AI는 공식 글에서 GPT-6.2가 <strong>목표 단백질에 달라붙는 작은 단백질</strong>을 설계하게 했다고 밝혔어요. 열쇠 구멍에 맞는 열쇠를 깎는 일과 비슷해요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>실험</th><th>결과(오픈AI 발표)</th></tr></thead><tbody><tr><td>목표 5개, 새로 설계</td><td>322개 중 35개(10.9%) 붙음</td></tr><tr><td>암 관련 단백질 MDM2, 모양 보고 다시 설계</td><td>88개 중 75개(85%) 붙음</td></tr><tr><td>서열만 보고 3차원 모양 맞히기</td><td>전문 도구보다 크게 뒤짐</td></tr></tbody></table></div>
+<p>시험관 실험은 다른 회사가 맡았고, 후보를 고를 때는 단백질 전문 도구로 먼저 걸러 냈어요. 오픈AI는 이 일을 “프로그래밍하듯 분자를 설계하는 쪽으로 가는 이른 단계”라고 불렀어요.</p>
+<p>싱귤래리티허브 보도에 따르면 MDM2 실험에서 다시 짠 단백질은 원래 것과 글자가 꽤 달랐는데도 붙었어요. 같은 모양의 열쇠를 다른 재료로 깎아 낸 셈이에요.</p>
+<h2 id="4-그럼-ai가-약을-만드는-거예요">4. 그럼 AI가 약을 만드는 거예요?</h2>
+<div class="talk kid"><b>궁금이</b>그럼 이제 AI가 약을 뚝딱 만들어요?</div>
+<div class="talk bot"><b>AI 로봇</b>아직이에요. 열쇠가 구멍에 들어갔다고 문이 열리는 건 아니거든요.</div>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 클로드 실험은 연구진 개인 블로그 글이고, 아직 다른 연구자의 검증을 거치지 않았어요.<br>② 오픈AI 숫자는 회사가 직접 낸 숫자이고, 전문 도구로 걸러 낸 뒤의 결과예요.<br>③ 오픈AI도 '붙는다'는 첫 단계일 뿐, 안전성·효과는 따로 확인해야 한다고 적었어요.<br>④ 싱귤래리티허브는 누구나 쓰는 AI가 생물 설계를 돕게 되면 생기는 안전 걱정도 함께 전했어요.</div>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>"AI가 신약을 만들었다" 기사는 단계를 보기</b><span class="then">시험관에서 붙었는지, 동물·사람에게 시험했는지에 따라 뜻이 아주 달라요.</span></li>
+<li><b>건강 정보는 챗봇 답보다 의사에게</b><span class="then">이번 연구는 실험실 이야기예요. 약이나 치료를 고르는 데 쓰면 안 돼요.</span></li>
+<li><b>숫자를 누가 냈는지 보기</b><span class="then">회사 발표인지, 다른 연구자가 확인한 논문인지 한 번 더 살펴봐요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 글 쓰는 AI가 단백질 문장의 다음 글자를 꽤 맞혔어요(54% 대 9%)<br>· 공부를 마친 뒤 나온 단백질에서도 차이가 남았지만, 시험한 수는 적어요<br>· 오픈AI가 짠 작은 단백질은 약 11%가 붙었고, 다시 설계한 것은 85%가 붙었어요<br>· 붙는 것은 첫 단계일 뿐, 약이 되는지는 아직 몰라요</div>
+<p>오늘의 큰 흐름: 말을 배우던 AI가 생명의 글자까지 읽기 시작했고, 그만큼 확인과 안전 규칙이 함께 중요해지고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 11일에 아래 원문을 직접 열어 확인했어요.</p>
+<ul>
+<li>클로드 실험 숫자의 원문이에요: <a href="https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/">시밍 투·레오 톈라이 천 — Claude was trained on protein sequences at scale</a> (2026년 11월 연구 블로그, 12월 9일 마지막 수정) — 668개·54% 대 9%·공개 뒤 단백질 56개·한계</li>
+<li>오픈AI 실험 숫자의 원문이에요: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">오픈AI — GPT-6 models demonstrate intrinsic protein-design capabilities</a> — 322개 중 35개, MDM2 88개 중 75개, 걸러 낸 도구와 한계</li>
+<li>두 실험을 함께 소개한 보도예요: <a href="https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/">싱귤래리티허브 — ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology</a> (12월 10일) — 연구 배경과 안전 걱정</li>
+</ul>
+<p>오픈AI·앤트로픽과 제휴하지 않았고, 이 글은 의료 조언이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-mit-algopilot-strategy/" data-astro-cid-f3qesd3f>MIT 문제마다 풀이법 고르는 AI, 맞는 도구 쓰면 더 잘 풀까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-meta-muse-korea/" data-astro-cid-f3qesd3f>메타 뮤즈 한국 정식 출시, 심부름하는 AI 믿고 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-claude-tess-dwarf-planet/" data-astro-cid-f3qesd3f>클로드가 찾은 먼 천체 후보, 공개 사진 속 왜소행성 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261211-chatgpt-water-electricity/" data-astro-cid-f3qesd3f>오픈AI 챗GPT 전기·물 사용량 공개, AI 질문 한 번 괜찮을까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
