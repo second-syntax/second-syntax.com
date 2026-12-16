@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>서울대 AI 날씨 예보 아스트라, 적은 컴퓨터로 만든 예보 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261216-snu-astra-weather/"><meta name="googlebot" content="noindex"><meta name="description" content="서울대 홍영준 교수 연구팀이 구글 딥마인드 젠캐스트와 비슷한 성적을 내면서 학습 계산은 9.8%만 쓴 AI 날씨 예보 모델 '아스트라 웨더'를 공개했어요. 무엇이 달라졌는지, 숫자는 누가 낸 것인지, 아직 무엇을 조심해야 하는지 도식과 대화로 쉽게 정리했어요."><meta property="og:title" content="서울대 AI 날씨 예보 아스트라, 적은 컴퓨터로 만든 예보 믿어도 될까"><meta property="og:description" content="서울대 홍영준 교수 연구팀이 구글 딥마인드 젠캐스트와 비슷한 성적을 내면서 학습 계산은 9.8%만 쓴 AI 날씨 예보 모델 '아스트라 웨더'를 공개했어요. 무엇이 달라졌는지, 숫자는 누가 낸 것인지, 아직 무엇을 조심해야 하는지 도식과 대화로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261216-snu-astra-weather/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.WJlTMenD_y8atC.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>310</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>79</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>231</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261216-snu-astra-weather/" data-title="서울대 AI 날씨 예보 아스트라, 적은 컴퓨터로 만든 예보 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-아스트라-웨더가-뭐예요" data-toc="1-아스트라-웨더가-뭐예요" data-astro-cid-f3qesd3f>1. 아스트라 웨더가 뭐예요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-어떻게-계산을-줄였어요" data-toc="2-어떻게-계산을-줄였어요" data-astro-cid-f3qesd3f>2. 어떻게 계산을 줄였어요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-예보는-얼마나-잘-맞아요" data-toc="3-예보는-얼마나-잘-맞아요" data-astro-cid-f3qesd3f>3. 예보는 얼마나 잘 맞아요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-그럼-내일-날씨-앱이-바뀌어요" data-toc="4-그럼-내일-날씨-앱이-바뀌어요" data-astro-cid-f3qesd3f>4. 그럼 내일 날씨 앱이 바뀌어요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-wikimedia-hardware-cost/" data-astro-cid-f3qesd3f>위키미디어 서버 장비값 세 배, AI 붐에 무료 백과사전 괜찮을까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-kling-45-second-video/" data-astro-cid-f3qesd3f>클링 4.5 프리뷰 공개, 한 번에 45초 만드는 AI 영상 쓸 만할까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-gemini-mac-computer-use-free/" data-astro-cid-f3qesd3f>맥용 제미나이 컴퓨터 사용 무료로, 한국에서도 AI에 클릭 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-claude-phone-widgets/" data-astro-cid-f3qesd3f>앤트로픽 클로드 폰 위젯 공개, 말로 만든 홈 화면 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 16일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-아스트라-웨더가-뭐예요" data-astro-cid-l6a6buid>1. 아스트라 웨더가 뭐예요?</a></li><li data-astro-cid-l6a6buid><a href="#2-어떻게-계산을-줄였어요" data-astro-cid-l6a6buid>2. 어떻게 계산을 줄였어요?</a></li><li data-astro-cid-l6a6buid><a href="#3-예보는-얼마나-잘-맞아요" data-astro-cid-l6a6buid>3. 예보는 얼마나 잘 맞아요?</a></li><li data-astro-cid-l6a6buid><a href="#4-그럼-내일-날씨-앱이-바뀌어요" data-astro-cid-l6a6buid>4. 그럼 내일 날씨 앱이 바뀌어요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>과학기술정보통신부·한국연구재단 발표를 전한 AI타임스 보도와 연구진의 arXiv 논문 요약을 대조해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드 캐릭터는 AI 이미지 생성이에요.</blockquote> <h1 id="서울대-ai-날씨-예보-아스트라-적은-컴퓨터로-만든-예보-믿어도-될까">서울대 AI 날씨 예보 아스트라, 적은 컴퓨터로 만든 예보 믿어도 될까</h1>
+<p><img alt="서울대 AI 날씨 예보 아스트라 — 적은 컴퓨터 예보, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.WJlTMenD_ZVTtnQ.webp" ></p>
+<p class="cap">서울대 AI 날씨 예보 아스트라 — 적은 컴퓨터 예보, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>교실에서 ‘내일 날씨 맞히기’ 놀이를 한다고 해 볼게요. 반 친구들이 동네를 하나씩 맡아 쪽지로 날씨를 주고받아요. 그런데 모두가 모두에게 쪽지를 쓰면, 쓸데없는 쪽지가 산더미처럼 쌓이죠.</p>
+<p><strong>서울대 홍영준 교수(수리과학부) 연구팀이 쪽지 주고받는 방법을 새로 짜서, 구글 딥마인드의 날씨 AI ‘젠캐스트’와 비슷한 성적을 내면서 공부(학습)에 쓴 컴퓨터 계산은 9.8%로 줄인 AI 날씨 예보 모델 ‘아스트라 웨더’를 공개했어요.</strong> 과학기술정보통신부와 한국연구재단이 12월 16일 알렸어요.</p>
+<p><img alt="같은 기준으로 환산한 학습 계산 — 젠캐스트를 100으로 보면 아스트라는 9.8이에요 (연구진 발표 숫자로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-astra-compute.CEt6vdRI_1E9Icv.webp" ></p>
+<p class="cap">같은 기준으로 환산한 학습 계산 — 젠캐스트를 100으로 보면 아스트라는 9.8이에요 (연구진 발표 숫자로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 서울대 연구팀이 AI 날씨 예보 모델 '아스트라 웨더'를 만들었어요<br>② 연구진에 따르면 구글 젠캐스트와 성적은 비슷하고, 학습 계산은 9.8%만 썼어요<br>③ 아직 다른 연구자의 검증을 거치지 않은 논문이에요<br>2026년 12월 16일 기준 · 연구진 논문 요약과 AI타임스 보도 확인</div>
+<hr>
+<h2 id="1-아스트라-웨더가-뭐예요">1. 아스트라 웨더가 뭐예요?</h2>
+<div class="talk kid"><b>궁금이</b>AI가 날씨를 어떻게 맞혀요? 하늘을 보는 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>지구를 바둑판처럼 잘게 나누고, 칸마다 지금 날씨를 보고 6시간 뒤를 그려요. 그걸 계속 이어 붙여 15일 뒤까지 가요.</div>
+<p>AI타임스 보도에 따르면 아스트라 웨더는 지구 전체를 가로세로 약 28km(적도 기준) 칸으로 나눠, 최장 15일 날씨를 6시간 단위로 예측해요.</p>
+<p>특징은 <strong>한 번에 여러 개의 내일</strong>을 그린다는 거예요. 같은 출발점에서 조금씩 다른 예보 50가지를 만들고, 그중 몇 개에서 비가 오는지 세어 “비 올 확률”을 내요. 이런 방식을 확률 예보라고 해요.</p>
+<h2 id="2-어떻게-계산을-줄였어요">2. 어떻게 계산을 줄였어요?</h2>
+<div class="talk kid"><b>궁금이</b>쪽지를 덜 쓰면 날씨를 덜 맞히는 거 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>필요한 친구에게만 쓰면 돼요. 받는 쪽만 고르던 걸, 보내는 쪽도 고르게 바꿨어요.</div>
+<p>연구진은 수학의 ‘최적 수송 이론’에서 아이디어를 가져와 ‘칸토로비치 어텐션’이라는 방법을 만들었어요. 최적 수송은 “짐을 가장 적게 움직여 옮기는 길”을 찾는 수학이에요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>쪽지 놀이로 보면</th><th>하는 일</th></tr></thead><tbody><tr><td>예전 방식</td><td>받는 친구만 누구 쪽지를 읽을지 골라요</td></tr><tr><td>아스트라 방식</td><td>보내는 친구도 누구에게 보낼지 골라요</td></tr><tr><td>결과</td><td>모두 참여하면서 쓸데없는 쪽지는 줄어요</td></tr></tbody></table></div>
+<p>그 결과 연구진 설명으로는, 젠캐스트가 구글 TPU 32개로 약 5일 공부한 것을 아스트라는 GPU 8개가 든 서버 1대로 56시간 만에 마쳤어요. 장비 성능을 같은 기준으로 맞추면 9.8%예요.</p>
+<div class="callout tip"><b class="ttl">💡 한 줄로</b>큰 회사의 거대한 컴퓨터가 없어도, 수학으로 계산 방법을 다듬으면 비슷한 예보를 만들 수 있다는 걸 보여 주려 한 연구예요.</div>
+<h2 id="3-예보는-얼마나-잘-맞아요">3. 예보는 얼마나 잘 맞아요?</h2>
+<div class="talk kid"><b>궁금이</b>그럼 구글 거랑 똑같이 잘 맞혀요?</div>
+<div class="talk bot"><b>AI 로봇</b>시험지로 비교해 보니 비슷했대요. 다만 채점은 아직 다른 선생님이 다시 보지 않았어요.</div>
+<p>연구진 논문 요약에 따르면 아스트라는 날씨 AI 성적표인 ‘웨더벤치2’에서 젠캐스트와 비슷한 점수를 받았어요. 웨더벤치2는 구글 리서치가 운영하는 공개 평가판이에요.</p>
+<p>논문 요약은 몇 가지를 더 적었어요.</p>
+<ul>
+<li>유럽중기예보센터(ECMWF)의 여러 갈래 예보보다 570가지 비교 중 98%에서 앞섰어요.</li>
+<li>5일 뒤 태풍 길 예측에서 ECMWF보다 평균 146km 덜 빗나갔어요.</li>
+<li>게임용 그래픽카드 1장으로 15일 예보 50가지를 34분에 만들었어요(보도자료는 ‘40분 안’이라고 적었어요).</li>
+</ul>
+<h2 id="4-그럼-내일-날씨-앱이-바뀌어요">4. 그럼 내일 날씨 앱이 바뀌어요?</h2>
+<div class="talk kid"><b>궁금이</b>그럼 이제 우리 동네 비 소식이 더 잘 맞아요?</div>
+<div class="talk bot"><b>AI 로봇</b>아직은 연구실 결과예요. 날씨 앱에 바로 들어간다는 발표는 없었어요.</div>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 논문은 10월 논문 공개 사이트 arXiv에 올라온, 아직 다른 연구자의 검증을 거치지 않은 논문이에요.<br>② 9.8%·34분 같은 숫자는 모두 연구진이 낸 숫자예요.<br>③ 비교 대상은 상층 기상 변수 5종 등 정해진 시험 조건이에요. 우리 동네 소나기를 더 잘 맞힌다는 뜻은 아니에요.<br>④ 기상청 예보에 쓰인다는 발표는 없었어요.</div>
+<p>연구팀은 앞으로 최신 기상 자료와 위성·레이더 관측을 더해 한반도 집중호우 예측을 더 정확하게 만들 계획이라고 밝혔어요.</p>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>"비 올 확률 60%"를 다시 읽어 보기</b><span class="then">여러 갈래 예보 가운데 몇 개에서 비가 왔는지에 가까운 뜻이에요. 우산 챙길지 정할 때 숫자로 생각해 봐요.</span></li>
+<li><b>'구글급' 같은 말은 시험 조건과 함께 보기</b><span class="then">어떤 시험에서, 누가 잰 숫자인지 확인하면 과장된 제목에 덜 흔들려요.</span></li>
+<li><b>큰 비 소식은 공식 예보로 확인하기</b><span class="then">연구용 AI 예보 대신 기상청 특보를 기준으로 움직여요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 서울대 연구팀이 AI 날씨 예보 모델 '아스트라 웨더'를 만들었어요<br>· 쪽지(정보)를 보내는 쪽도 고르게 해 계산을 줄였어요<br>· 연구진에 따르면 학습 계산은 젠캐스트의 9.8%, 성적은 비슷해요<br>· 심사 전 논문이고, 실제 날씨 앱에 쓰인다는 발표는 없어요</div>
+<p>오늘의 큰 흐름: AI 날씨 예보가 ‘큰 회사만 할 수 있는 일’에서 ‘서버 한 대로도 도전할 수 있는 일’로 넓어지는 중이에요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 16일에 아래 원문을 직접 열어 확인했어요.</p>
+<ul>
+<li>연구진 논문의 요약과 숫자를 확인하려고: <a href="https://arxiv.org/abs/2610.35545">arXiv — Efficient probabilistic weather forecasting at quarter-degree resolution</a> (최준우·홍영준, 2026년 10월 26일 제출) — 9.8%, 34분, 웨더벤치2 비교, 98%, 태풍 길 146km</li>
+<li>정부 발표 내용과 장비·시간 숫자를 확인하려고: <a href="https://www.aitimes.com/news/articleView.html?idxno=218504">AI타임스 — 서울대 연구팀, 구글급 AI 기상예측 모델 개발…연산자원 90% 절감</a> (12월 16일) — 과기정통부·한국연구재단 발표, TPU 32개 약 5일 대 서버 1대 56시간, 칸토로비치 어텐션 설명, 향후 계획</li>
+</ul>
+<p>서울대·구글과 제휴하지 않았어요. 과기정통부 보도자료 원문은 열어 보지 못해, 그 내용은 AI타임스 보도로 적었어요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-wikimedia-hardware-cost/" data-astro-cid-f3qesd3f>위키미디어 서버 장비값 세 배, AI 붐에 무료 백과사전 괜찮을까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-kling-45-second-video/" data-astro-cid-f3qesd3f>클링 4.5 프리뷰 공개, 한 번에 45초 만드는 AI 영상 쓸 만할까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-gemini-mac-computer-use-free/" data-astro-cid-f3qesd3f>맥용 제미나이 컴퓨터 사용 무료로, 한국에서도 AI에 클릭 맡겨도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261216-claude-phone-widgets/" data-astro-cid-f3qesd3f>앤트로픽 클로드 폰 위젯 공개, 말로 만든 홈 화면 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
