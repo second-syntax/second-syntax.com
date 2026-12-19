@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>메타 뮤즈 글리머 1.5 공개, 내 컴퓨터에서 도는 AI 쓸 만할까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261219-meta-muse-glimmer-local/"><meta name="googlebot" content="noindex"><meta name="description" content="메타가 12월 18일(현지 시간), 인터넷 없이 내 컴퓨터에서 돌릴 수 있는 공개 AI 모델 뮤즈 글리머 1.5를 내놓았어요. 몸집은 그대로인데 코딩·에이전트 실력이 크게 올랐다는 발표 숫자, 돌리는 데 필요한 컴퓨터, 조심할 점을 도식으로 쉽게 정리했어요."><meta property="og:title" content="메타 뮤즈 글리머 1.5 공개, 내 컴퓨터에서 도는 AI 쓸 만할까"><meta property="og:description" content="메타가 12월 18일(현지 시간), 인터넷 없이 내 컴퓨터에서 돌릴 수 있는 공개 AI 모델 뮤즈 글리머 1.5를 내놓았어요. 몸집은 그대로인데 코딩·에이전트 실력이 크게 올랐다는 발표 숫자, 돌리는 데 필요한 컴퓨터, 조심할 점을 도식으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261219-meta-muse-glimmer-local/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.cZ5RmTWC_Z1iP9Dh.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>321</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>80</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>241</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261219-meta-muse-glimmer-local/" data-title="메타 뮤즈 글리머 1.5 공개, 내 컴퓨터에서 도는 AI 쓸 만할까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-뮤즈-글리머-15가-뭐예요" data-toc="1-뮤즈-글리머-15가-뭐예요" data-astro-cid-f3qesd3f>1. 뮤즈 글리머 1.5가 뭐예요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-왜-화제예요" data-toc="2-왜-화제예요" data-astro-cid-f3qesd3f>2. 왜 화제예요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-내-컴퓨터로도-돌아가요" data-toc="3-내-컴퓨터로도-돌아가요" data-astro-cid-f3qesd3f>3. 내 컴퓨터로도 돌아가요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-그럼-다-믿고-써도-돼요" data-toc="4-그럼-다-믿고-써도-돼요" data-astro-cid-f3qesd3f>4. 그럼 다 믿고 써도 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-japan-noetra-llm/" data-astro-cid-f3qesd3f>일본 독자 AI 노에트라 공개, 스스로 매긴 성적표 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-gemini-helium-fast/" data-astro-cid-f3qesd3f>구글 제미나이 헬륨 공개, 빠르고 싼 AI 도우미 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-claude-biology-conjectures/" data-astro-cid-f3qesd3f>앤트로픽 클로드 추측 공개, AI가 찾은 생물학 단서 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-chatgpt-skydive-windows/" data-astro-cid-f3qesd3f>오픈AI 스카이다이브 윈도우로, 내 컴퓨터 클릭 AI에 맡겨도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 19일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-뮤즈-글리머-15가-뭐예요" data-astro-cid-l6a6buid>1. 뮤즈 글리머 1.5가 뭐예요?</a></li><li data-astro-cid-l6a6buid><a href="#2-왜-화제예요" data-astro-cid-l6a6buid>2. 왜 화제예요?</a></li><li data-astro-cid-l6a6buid><a href="#3-내-컴퓨터로도-돌아가요" data-astro-cid-l6a6buid>3. 내 컴퓨터로도 돌아가요?</a></li><li data-astro-cid-l6a6buid><a href="#4-그럼-다-믿고-써도-돼요" data-astro-cid-l6a6buid>4. 그럼 다 믿고 써도 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>메타 공식 연구 블로그(12월 18일)와 AI타임스·디코더 보도를 대조해 정리한 글이에요. 제휴 링크는 없어요. 제목 카드의 캐릭터는 AI 이미지 생성이고, 도식은 직접 만들었어요.</blockquote> <h1 id="메타-뮤즈-글리머-15-공개-내-컴퓨터에서-도는-ai-쓸-만할까">메타 뮤즈 글리머 1.5 공개, 내 컴퓨터에서 도는 AI 쓸 만할까</h1>
+<p><img alt="메타 뮤즈 글리머 1.5 — 내 컴퓨터에서 도는 AI, 쓸 만할까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.cZ5RmTWC_2gjkib.webp" ></p>
+<p class="cap">메타 뮤즈 글리머 1.5 — 내 컴퓨터에서 도는 AI, 쓸 만할까? (캐릭터는 AI 이미지 생성)</p>
+<p>배달 음식은 맛있지만, 주문할 때마다 가게에 전화가 닿아야 하고 정전이면 끝이에요. 그런데 우리 집 부엌에서 요리하는 꼬마 요리사가 있다면 어떨까요? 부엌 크기는 그대로인데, 넉 달 사이에 요리 실력이 쑥 늘었다면요.</p>
+<p><strong>메타가 12월 18일(현지 시간), 인터넷 없이 내 컴퓨터에서 돌릴 수 있는 공개 AI 모델 ‘뮤즈 글리머 1.5(Muse Glimmer 1.5)‘를 내놓았어요.</strong> 몸집은 지난 8월에 나온 1.0과 같지만, 코딩과 여러 단계 심부름 실력이 크게 올랐다고 해요.</p>
+<p><img alt="같은 몸집, 실력은 껑충 — 메타 자체 시험과 평가 기관 종합 점수로 본 1.0과 1.5 (메타 발표·AI타임스·디코더 보도 숫자로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-glimmer-jump.C0guYW8d_22WoKk.webp" ></p>
+<p class="cap">같은 몸집, 실력은 껑충 — 메타 자체 시험과 평가 기관 종합 점수로 본 1.0과 1.5 (메타 발표·AI타임스·디코더 보도 숫자로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 메타가 내 컴퓨터에서 도는 AI '뮤즈 글리머 1.5'를 누구나 받을 수 있게 공개했어요<br>② 크기는 그대로인데 코딩·심부름 시험 점수가 크게 올랐어요(메타 발표)<br>③ 그래픽카드 메모리 24GB나 메모리 32GB 맥 정도는 있어야 해요<br>2026년 12월 19일 기준 · 메타 공식 글 확인</div>
+<hr>
+<h2 id="1-뮤즈-글리머-15가-뭐예요">1. 뮤즈 글리머 1.5가 뭐예요?</h2>
+<div class="talk kid"><b>궁금이</b>챗GPT 같은 거예요? 그런데 왜 '내 컴퓨터'를 강조해요?</div>
+<div class="talk bot"><b>AI 로봇</b>비슷한 대화형 AI인데, 회사 서버가 아니라 내 컴퓨터 안에서 돌아가요. 배달 대신 집 부엌에서 요리하는 셈이에요.</div>
+<p>보통 AI는 질문을 회사 컴퓨터로 보내고 답을 받아 와요. 뮤즈 글리머 1.5는 AI의 ‘머릿속’인 모델 파일을 통째로 내려받아 내 컴퓨터에서 돌려요. 메타는 인터넷이 있든 없든 쓸 수 있다고 설명했어요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>크기</td><td>매개변수 300억 개(1.0과 같음)</td></tr><tr><td>할 줄 아는 것</td><td>글, 그림, 영상 이해 · 코딩 · 여러 단계 작업</td></tr><tr><td>받는 곳</td><td>허깅페이스, 메타 개발자 사이트</td></tr><tr><td>쓰는 조건</td><td>아파치 2.0 라이선스(상업적 이용·수정 허용)</td></tr></tbody></table></div>
+<p>매개변수는 AI 머릿속의 ‘연결 고리’ 수예요. 많을수록 대체로 똑똑하지만 큰 컴퓨터가 필요해요.</p>
+<h2 id="2-왜-화제예요">2. 왜 화제예요?</h2>
+<div class="talk kid"><b>궁금이</b>크기가 그대로인데 어떻게 더 잘해요?</div>
+<div class="talk bot"><b>AI 로봇</b>부엌은 그대로인데 요리사가 연습을 많이 한 거예요. 같은 재료로 더 빨리, 덜 헤매며 만드는 거죠.</div>
+<p>메타 자체 시험에서 숫자가 크게 뛰었어요. 컴퓨터 명령 창에서 일을 해내는 시험은 0.5%에서 34.9%로, 프로그램 만들기 시험은 1.3%에서 26.2%로 올랐어요. 메타는 1.5가 생각하는 과정을 더 짧게, 도구를 덜 부르면서 문제를 푼다고도 밝혔어요.</p>
+<p>바깥 평가도 있어요. AI타임스와 디코더 보도에 따르면 AI 평가 기관 아티피셜 애널리시스(AA)의 종합 점수에서 31점을 받았어요. AI타임스는 전작이 6점이었고, 400억 매개변수보다 작은 공개 모델 중 1등이라고 전했어요. 매개변수가 1조 개를 넘는 일부 큰 모델(미스트랄 라지 4 등)보다도 높았다고 해요.</p>
+<h2 id="3-내-컴퓨터로도-돌아가요">3. 내 컴퓨터로도 돌아가요?</h2>
+<div class="talk kid"><b>궁금이</b>우리 집 노트북에서도 돼요?</div>
+<div class="talk bot"><b>AI 로봇</b>꽤 좋은 컴퓨터여야 해요. 부엌이 작아도 되지만 너무 작으면 안 되거든요.</div>
+<p>메타는 모델을 가볍게 줄인 판(4비트) 두 가지를 함께 냈어요. 원래 품질을 거의 지키면서 메모리를 덜 쓰게 만든 판이에요. 메타 발표로는 품질이 1.3~2.0% 정도 떨어져요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>이런 컴퓨터면</th><th>디코더 보도 기준</th></tr></thead><tbody><tr><td>그래픽카드 메모리 24GB</td><td>돌아가요(긴 글은 절반 길이까지)</td></tr><tr><td>메모리 32GB 맥(M4·M5)</td><td>돌아가요</td></tr><tr><td>그보다 작은 컴퓨터</td><td>이 판으로는 어려워요</td></tr></tbody></table></div>
+<p>메타는 와이파이를 끈 맥북 프로에서 웹 앱을 만드는 모습도 공개했어요. 돌리는 도구 ‘뮤즈 인퍼런스’도 무료 공개 프로그램으로 함께 내놓았어요.</p>
+<h2 id="4-그럼-다-믿고-써도-돼요">4. 그럼 다 믿고 써도 돼요?</h2>
+<div class="talk kid"><b>궁금이</b>점수가 높으니 모르는 것도 다 알려 주겠죠?</div>
+<div class="talk bot"><b>AI 로봇</b>아니요! 아는 척하는 버릇은 아직 남아 있어요. 사실 확인은 꼭 따로 해 주세요.</div>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 코딩 시험 숫자는 메타가 직접 잰 거예요. 다른 시험에서는 순위가 다를 수 있어요.<br>② 디코더 보도에 따르면 AA는 이 모델이 사실 지식에는 여전히 약하다고 봤어요. 어려운 질문 절반쯤은 아예 답을 안 해서 지어내는 답이 줄었대요.<br>③ 화면을 보고 버튼 찾기 같은 일부 시험에서는 다른 모델이 더 높았어요.</div>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>내 컴퓨터 메모리부터 확인하기</b><span class="then">그래픽카드 메모리 24GB, 또는 맥 메모리 32GB가 대략의 출발선이에요.</span></li>
+<li><b>민감한 문서는 내 컴퓨터 AI가 유리할 수 있어요</b><span class="then">글이 회사 서버로 가지 않으니까요. 다만 받은 파일이 공식 주소에서 온 것인지 확인해요.</span></li>
+<li><b>중요한 답은 다시 확인하기</b><span class="then">숫자·날짜·사실은 원문이나 다른 자료로 한 번 더 봐요.</span></li>
+</ol>
+<p>지난 10월 메타가 공개한 큰 모델 이야기는 <a href="/docs/news/20261020-meta-muse-spark-open/">뮤즈 스파크 오픈 정리</a>에서 볼 수 있어요. 이번 글리머는 그보다 작아서 집 컴퓨터를 노린 쪽이에요.</p>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 뮤즈 글리머 1.5는 내 컴퓨터에서 인터넷 없이 도는 메타의 공개 AI예요<br>· 크기는 1.0과 같은데 메타 자체 코딩 시험 점수가 크게 올랐어요<br>· 평가 기관 종합 점수 31점으로 비슷한 크기 공개 모델 중 1등이에요(보도)<br>· 좋은 컴퓨터가 필요하고, 사실 지식은 아직 약해요</div>
+<p>오늘의 큰 흐름: 똑똑한 AI가 ‘큰 회사 서버’에서 ‘내 책상 위 컴퓨터’로 조금씩 내려오고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 19일에 아래 원문을 직접 열어 확인했어요. 날짜는 현지 기준이에요.</p>
+<ul>
+<li><a href="https://research.meta.ai/blog/muse-glimmer-1-5">메타 — Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models</a> (12월 18일) — 크기, 자체 시험 숫자, 가볍게 줄인 판과 메모리, 공개 방식</li>
+<li><a href="https://www.aitimes.com/news/articleView.html?idxno=218638">AI타임스 — 메타, ‘뮤즈 글리머 1.5’ 오픈 공개</a> (12월 19일) — AA 종합 점수(31점, 전작 6점), 아파치 2.0, 와이파이 끈 시연</li>
+<li><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/">디코더 — Meta’s Muse Glimmer 1.5 runs locally on a single graphics card</a> (12월 19일) — 필요한 컴퓨터, AA 평가의 사실 지식 한계</li>
+</ul>
+<p>메타와 제휴하지 않았고, 이 글은 특정 장비나 서비스를 권하는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-japan-noetra-llm/" data-astro-cid-f3qesd3f>일본 독자 AI 노에트라 공개, 스스로 매긴 성적표 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-gemini-helium-fast/" data-astro-cid-f3qesd3f>구글 제미나이 헬륨 공개, 빠르고 싼 AI 도우미 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-claude-biology-conjectures/" data-astro-cid-f3qesd3f>앤트로픽 클로드 추측 공개, AI가 찾은 생물학 단서 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261219-chatgpt-skydive-windows/" data-astro-cid-f3qesd3f>오픈AI 스카이다이브 윈도우로, 내 컴퓨터 클릭 AI에 맡겨도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
