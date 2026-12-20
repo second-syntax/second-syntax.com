@@ -105,7 +105,7 @@ footer{flex:none;display:flex;align-items:center;justify-content:space-between;g
 <div class="suggest-keys" id="suggest-keys" hidden></div>
 <section class="input-panel" id="input-panel" aria-label="영문 텍스트 입력">
 <div class="input-top"><div class="input-name"><label for="source" id="input-label">영문 입력</label><span class="input-hint">한글로 쓰면 위에 추천이 떠요<span class="hint-more hint-touch"> · 눌러서 넣어요</span><span class="hint-more hint-keys"> · Tab 으로 옮기고 Enter 로 넣어요</span></span></div><div class="input-tools"><span class="counter" id="counter">7 / 500</span><button class="clear" id="clear" type="button" aria-label="입력 지우기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div></div>
-<div class="input-row"><span class="src-wrap"><span class="ghost" id="ghost" aria-hidden="true"></span><textarea id="source" rows="1" maxlength="500" placeholder="영문 입력 → 위에서 골라 복사" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="note-text suggest-help">INJEONG</textarea></span><button class="sample" type="button" data-sample="Daebak!!" aria-label="Daebak 예시 입력">예시</button></div>
+<div class="input-row"><span class="src-wrap"><span class="ghost" id="ghost" aria-hidden="true"></span><textarea id="source" rows="1" maxlength="500" placeholder="영문 입력 → 위에서 골라 복사" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="note-text suggest-help">Hello</textarea></span><button class="sample" type="button" data-sample="Have a nice day" aria-label="Have a nice day 예시 입력">예시</button></div>
 </section>
 <footer><a href="/">© SECOND SYNTAX by WY · 캐릭터 AI 이미지 생성</a><a href="./index.html" download="text-style.html" id="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>HTML 저장</a></footer>
 </main>
@@ -2077,7 +2077,8 @@ document.getElementById('close-dialog').addEventListener('click',()=>manualDialo
 // 한글판 (2026-11-03): the 영문·한글 tabs swap the style list. Typing only Korean (or only English) moves to the matching tab;
 // mixed text keeps the current one. #ko in the address opens the Korean tab, so the shared link lands there too.
 const LANG={
- en:{label:'영문 입력',panel:'영문 텍스트 입력',start:'INJEONG',sample:'Daebak!!',script:/[A-Za-z]/},
+// 영문 탭의 처음 글 · 예시는 영어 말로(2026-12-21 happy_various "인정이라고 되어 있는 거는 … 영어 단어에도 없고 … 한글을 굳이 영어로 바꿔서 영어화하는 거는 의미가 없어 … 메리 크리스마스를 영어로 쓴다든지 해피 뉴 이어를") — 크리스마스 동안은 트리 · 눈사람 카드에 들어갈 인사
+ en:{label:'영문 입력',panel:'영문 텍스트 입력',start:XMAS?'Merry Christmas':'Hello',sample:XMAS?'Happy New Year':'Have a nice day',script:/[A-Za-z]/},
  ko:{label:'한글 입력',panel:'한글 텍스트 입력',start:'사랑해',sample:'오늘도 화이팅',script:HANGUL},
  math:{label:'수식 입력',panel:'수식 입력',start:'루트 2 곱하기 루트 2는 2',sample:'근의 공식'}   // 읽는 말로 시작한다(2026-12-03)
 };
@@ -2300,6 +2301,7 @@ let savedLang=null;try{savedLang=localStorage.getItem('ts-lang');}catch(_){}
 const hashMatch=/^#(math)=([^&]*)((?:&[^&]*)*)$/.exec(location.hash);let hashText=null;if(hashMatch){try{hashText=cutText(decodeURIComponent(hashMatch[2]).replace(/[\r\n]+/g,' '),500);}catch(_){}try{history.replaceState(null,'',location.pathname+location.search+'#math');}catch(_){}}
 const hashLang=hashMatch?'math':location.hash.slice(1),startLang=LANG[hashLang]?hashLang:LANG[savedLang]?savedLang:'en';
 if(startLang!=='en'){setLang(startLang);source.value=hashText||LANG[startLang].start;if(startLang==='math')histReset();}
+else{source.value=LANG.en.start;sampleBtn.dataset.sample=LANG.en.sample;sampleBtn.setAttribute('aria-label',LANG.en.sample+' 예시 입력');}   // HTML 의 처음 글은 크리스마스가 아닐 때 것
 if(hashMatch&&/(^|&)send(&|$)/.test(hashMatch[3].slice(1))&&hashText)setTimeout(sendOffer,0);
 // 수식 기호 단추 — 커서 자리에 넣는다. 입력 칸을 쓰던 중이면 키보드를 닫지 않는다.
 const mathKeys=document.getElementById('keys-grid');let keyFocus=false;
