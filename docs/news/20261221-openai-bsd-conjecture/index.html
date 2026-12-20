@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>오픈AI 백만 달러 수학 난제 풀이 공개, AI 증명 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261221-openai-bsd-conjecture/"><meta name="googlebot" content="noindex"><meta name="description" content="오픈AI가 12월 19일, 공개하지 않은 자체 AI 모델로 상금 100만 달러가 걸린 버치·스위너턴다이어 추측을 증명했다며 원고와 채점기용 증명을 올렸어요. 어떤 문제인지, 어디까지 확인됐는지, 무엇이 아직 남았는지 도식 한 장과 대화로 쉽게 정리했어요."><meta property="og:title" content="오픈AI 백만 달러 수학 난제 풀이 공개, AI 증명 믿어도 될까"><meta property="og:description" content="오픈AI가 12월 19일, 공개하지 않은 자체 AI 모델로 상금 100만 달러가 걸린 버치·스위너턴다이어 추측을 증명했다며 원고와 채점기용 증명을 올렸어요. 어떤 문제인지, 어디까지 확인됐는지, 무엇이 아직 남았는지 도식 한 장과 대화로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261221-openai-bsd-conjecture/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.O3sgMy02_Zviwkt.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>327</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>80</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>247</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261221-openai-bsd-conjecture/" data-title="오픈AI 백만 달러 수학 난제 풀이 공개, AI 증명 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-어떤-문제를-풀었다는-거예요" data-toc="1-어떤-문제를-풀었다는-거예요" data-astro-cid-f3qesd3f>1. 어떤 문제를 풀었다는 거예요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-오픈ai는-무엇을-공개했어요" data-toc="2-오픈ai는-무엇을-공개했어요" data-astro-cid-f3qesd3f>2. 오픈AI는 무엇을 공개했어요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-그럼-이제-정답으로-끝난-거예요" data-toc="3-그럼-이제-정답으로-끝난-거예요" data-astro-cid-f3qesd3f>3. 그럼 이제 정답으로 끝난 거예요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-이게-왜-큰-소식이에요" data-toc="4-이게-왜-큰-소식이에요" data-astro-cid-f3qesd3f>4. 이게 왜 큰 소식이에요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-meta-muse-interests-ads/" data-astro-cid-f3qesd3f>메타 뮤즈 대화 광고에 활용, AI에게 한 말 인스타에 가도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-faa-ai-air-traffic/" data-astro-cid-f3qesd3f>미 FAA AI 항공관제 추진에 내부 고발, AI가 고른 하늘길 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-berkeley-astra-research-record/" data-astro-cid-f3qesd3f>UC버클리 연구 기록 표준 아스트라, AI가 한 연구 검증 쉬워질까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-ai-scientist-lab-exam/" data-astro-cid-f3qesd3f>스케일 랩스 AI 과학자 시험 공개, 실험 맡기는 AI 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 21일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-어떤-문제를-풀었다는-거예요" data-astro-cid-l6a6buid>1. 어떤 문제를 풀었다는 거예요?</a></li><li data-astro-cid-l6a6buid><a href="#2-오픈ai는-무엇을-공개했어요" data-astro-cid-l6a6buid>2. 오픈AI는 무엇을 공개했어요?</a></li><li data-astro-cid-l6a6buid><a href="#3-그럼-이제-정답으로-끝난-거예요" data-astro-cid-l6a6buid>3. 그럼 이제 정답으로 끝난 거예요?</a></li><li data-astro-cid-l6a6buid><a href="#4-이게-왜-큰-소식이에요" data-astro-cid-l6a6buid>4. 이게 왜 큰 소식이에요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>오픈AI 수학 원고 저장소(깃허브)의 12월 19일 공개 기록을 직접 읽고, 사이언티픽 아메리칸·더버지·디코더 보도와 대조해 정리한 글이에요. 제휴 링크는 없어요. 도식은 직접 만들었고, 제목 카드 캐릭터는 AI 이미지 생성이에요.</blockquote> <h1 id="오픈ai-백만-달러-수학-난제-풀이-공개-ai-증명-믿어도-될까">오픈AI 백만 달러 수학 난제 풀이 공개, AI 증명 믿어도 될까</h1>
+<p><img alt="AI가 푼 백만 달러 문제 — 오픈AI 수학 증명, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.O3sgMy02_Z21lbcW.webp" ></p>
+<p class="cap">AI가 푼 백만 달러 문제 — 오픈AI 수학 증명, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>수학 시험에서 어떤 친구가 답안지를 900장 넘게 냈다고 해 볼게요. 채점 기계는 “계산은 다 맞아요” 하고 도장을 찍었어요. 그런데 선생님들이 그 답안지를 다 읽고 “왜 맞는지 알겠다”고 하기 전까지는 정답으로 인정받지 못해요.</p>
+<p><strong>오픈AI가 12월 19일, 공개하지 않은 자체 AI 모델로 상금 100만 달러가 걸린 수학 난제 ‘버치·스위너턴다이어 추측’을 증명했다며 원고와 채점기용 증명을 올렸어요.</strong> 지금은 채점 기계 도장까지 받은 단계예요.</p>
+<p><img alt="AI 수학 답안지가 정답이 되기까지 — 1·2단계는 끝, 수학자 심사와 상금 심사는 아직이에요 (오픈AI 공개 기록과 보도로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-bsd-check-steps.k1TT5NkI_Z15z71N.webp" ></p>
+<p class="cap">AI 수학 답안지가 정답이 되기까지 — 1·2단계는 끝, 수학자 심사와 상금 심사는 아직이에요 (오픈AI 공개 기록과 보도로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 오픈AI가 백만 달러 수학 난제를 AI로 증명했다고 밝혔어요<br>② 컴퓨터 채점기(린) 증명은 MIT 수학자가 따로 맞다고 확인했어요(보도)<br>③ 글로 쓴 원고는 아직 심사 전이고, 상금은 최소 2년 뒤에 정해져요<br>2026년 12월 21일 기준 · 오픈AI 깃허브 기록·보도 3곳 확인</div>
+<hr>
+<h2 id="1-어떤-문제를-풀었다는-거예요">1. 어떤 문제를 풀었다는 거예요?</h2>
+<div class="talk kid"><b>궁금이</b>버치… 스위너턴… 이름부터 어려워요. 무슨 문제예요?</div>
+<div class="talk bot"><b>AI 로봇</b>두 수학자 이름이에요. 어떤 식에 들어맞는 답이 몇 개나 있을지, 다른 신호 하나로 미리 알 수 있다는 예상이에요.</div>
+<p>예를 들어 y² = x³ − x 같은 식이 있어요. 이런 식을 ‘타원곡선’이라고 불러요. x와 y에 분수를 넣어 식이 딱 맞는 짝을 찾는 놀이라고 생각하면 돼요.</p>
+<p>1960년대에 영국 케임브리지대학의 두 수학자 버치와 스위너턴다이어가 컴퓨터로 이런 짝을 잔뜩 찾아봤어요. 그러다 답의 개수에 숨은 규칙을 발견하고 공식으로 적었지만, 증명은 못 했어요. 그 뒤 약 60년 동안 풀리지 않았어요.</p>
+<p>이 문제는 클레이 수학연구소가 2000년에 문제마다 상금 100만 달러를 건 ‘밀레니엄 문제’ 7개 중 하나예요.</p>
+<h2 id="2-오픈ai는-무엇을-공개했어요">2. 오픈AI는 무엇을 공개했어요?</h2>
+<div class="talk kid"><b>궁금이</b>AI가 혼자 다 푼 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>오픈AI는 이름을 밝히지 않은 내부 AI 모델이 해냈다고 했어요. 다만 그 모델은 아직 아무도 써 볼 수 없어요.</div>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>공개한 것</th><th>내용</th></tr></thead><tbody><tr><td>글로 쓴 원고</td><td>약 900~1,000쪽(보도마다 조금 달라요)</td></tr><tr><td>채점기용 증명</td><td>‘린(Lean)‘이라는 수학 검사 프로그램용</td></tr><tr><td>함께 올린 원고</td><td>관련 수학 문제 원고 3편 더</td></tr></tbody></table></div>
+<p>린은 증명의 한 줄 한 줄이 규칙대로 이어지는지 컴퓨터가 확인하는 프로그램이에요. 사이언티픽 아메리칸 보도에 따르면, 미국 MIT의 수학자 앤드루 서덜랜드가 공개 다음 날 새벽 이 린 증명이 맞다고 따로 확인했어요.</p>
+<h2 id="3-그럼-이제-정답으로-끝난-거예요">3. 그럼 이제 정답으로 끝난 거예요?</h2>
+<div class="talk kid"><b>궁금이</b>채점 기계가 맞다고 했으면 끝 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>기계는 '규칙대로 썼다'는 것만 봐요. 왜 맞는지 사람이 이해하는 건 또 다른 일이에요.</div>
+<p>디코더 보도에 따르면 글로 쓴 원고는 아직 다른 연구자의 검증을 거치지 않았어요. 클레이 수학연구소도 12월 초, 컴퓨터 검사를 통과하는 것과 수학자들이 제대로 이해하는 것 사이에는 큰 거리가 있고 심사를 서두를 수 없다고 밝혔어요.</p>
+<p>더버지 보도에 따르면 연구소 규칙상 풀이는 발표된 뒤 <strong>최소 2년</strong> 동안 수학계에서 널리 인정받아야 상금 심사에 오를 수 있어요. AI를 쓴 풀이가 상금을 받을 수 있는지도 아직 정해지지 않았어요.</p>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 오픈AI가 푼 것은 상금이 걸린 부분(답 개수의 규칙)이에요. 오픈AI 기록에도 정확한 공식 전체는 일부 경우만 다뤘다고 적혀 있어요.<br>② '증명했다'는 말은 오픈AI의 주장이에요. 수학자 심사는 이제 시작이에요.<br>③ 증명을 만든 AI 모델은 공개되지 않아 다른 사람이 같은 방법을 따라 해 볼 수 없어요.</div>
+<h2 id="4-이게-왜-큰-소식이에요">4. 이게 왜 큰 소식이에요?</h2>
+<p>밀레니엄 문제 7개 중 공식으로 풀린 것은 2006년쯤 러시아 수학자 페렐만이 푼 푸앵카레 추측 하나뿐이었어요. 그런데 9월부터 AI의 도움으로 풀었다는 주장이 잇따랐어요. 오픈AI는 9월 유체 흐름 문제(나비에·스토크스)를, 앤트로픽 소속 수학자는 11월 리만 가설을 풀었다고 주장했어요. 앞서 다룬 <a href="/docs/news/20261214-openai-riemann-abc-schanuel/">오픈AI 리만 가설 원고 글</a>과 이어지는 흐름이에요.</p>
+<p>이 타원곡선은 비트코인 같은 곳에 쓰이는 암호 방식의 바탕이기도 해요. 사이언티픽 아메리칸은 이번 증명이 당장 암호를 위협하지는 않는다고 전했어요. 다만 AI가 만든 새 수학 도구가 타원곡선을 더 깊이 이해하게 해 준다는 점은 지켜볼 일이라고 했어요.</p>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>'풀었다'와 '인정받았다'를 나눠 읽기</b><span class="then">기사 제목에 '풀었다'가 있어도, 수학자 심사가 끝났는지 한 번 더 봐요.</span></li>
+<li><b>AI 답도 '왜 맞는지' 묻기</b><span class="then">숙제에서 AI가 답을 줘도, 풀이를 내가 설명할 수 있어야 진짜 내 것이 돼요.</span></li>
+<li><b>심사 소식 기다리기</b><span class="then">수학자들이 원고를 읽은 결과가 나오면 다시 정리해 드릴게요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 오픈AI가 백만 달러 수학 난제 '버치·스위너턴다이어 추측'을 AI로 증명했다고 밝혔어요<br>· 채점기(린) 증명은 MIT 수학자가 맞다고 확인했다는 보도가 있어요<br>· 글로 쓴 원고는 아직 심사 전이고, 상금은 발표 뒤 최소 2년 인정이 필요해요<br>· 정확한 공식 전체는 일부만 다뤘고, AI 모델은 공개되지 않았어요</div>
+<p>오늘의 큰 흐름: AI가 수학 난제의 답안지를 빠르게 쏟아 내고 있고, 이제는 사람이 그 답을 얼마나 빨리 이해하고 확인하느냐가 중요해졌어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 21일에 아래 원문을 직접 열어 확인했어요. 날짜는 미국 현지 기준이에요.</p>
+<ul>
+<li>오픈AI가 직접 올린 기록이라 무엇을 냈는지 정확히 보려고: <a href="https://github.com/openai/math/blob/main/history.md#december-19-2026">오픈AI 수학 저장소 — 12월 19일 기록</a> — 원고 4편, 상금 문제 부분 증명, 공식 전체는 일부 경우만</li>
+<li>린 증명 확인과 문제 배경을 보려고: <a href="https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/">사이언티픽 아메리칸 — OpenAI solves million-dollar math problem</a> (12월 20일)</li>
+<li>상금 규칙과 앞선 주장들을 보려고: <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">더버지 — OpenAI claims to have solved another prestigious Millennium Prize problem</a> (12월 20일)</li>
+<li>심사 전 상태와 클레이 연구소 입장을 보려고: <a href="https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/">디코더 — OpenAI claims its internal AI model has cracked another major unsolved problem</a> (12월 20일)</li>
+</ul>
+<p>오픈AI와 제휴하지 않았고, 이 글은 증명이 맞다고 판정하는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-meta-muse-interests-ads/" data-astro-cid-f3qesd3f>메타 뮤즈 대화 광고에 활용, AI에게 한 말 인스타에 가도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-faa-ai-air-traffic/" data-astro-cid-f3qesd3f>미 FAA AI 항공관제 추진에 내부 고발, AI가 고른 하늘길 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-berkeley-astra-research-record/" data-astro-cid-f3qesd3f>UC버클리 연구 기록 표준 아스트라, AI가 한 연구 검증 쉬워질까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261221-ai-scientist-lab-exam/" data-astro-cid-f3qesd3f>스케일 랩스 AI 과학자 시험 공개, 실험 맡기는 AI 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
