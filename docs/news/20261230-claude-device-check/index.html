@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="naver-site-verification" content="8f1411e4c57286b01ad254b6d4d651ea2c5c8ea5"><link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><title>클로드 앱 몰래 기기 검사 중단, 지운다는 내 정보 믿어도 될까</title><link rel="canonical" href="https://second-syntax.com/docs/news/20261230-claude-device-check/"><meta name="googlebot" content="noindex"><meta name="description" content="앤트로픽이 클로드 데스크톱 앱에서 12월 15일부터 27일까지 일부 계정의 기기 정보를 알리지 않고 모은 '사기 막기 시험'을 끄고, 모은 정보를 지우고 있다고 밝혔어요. 무엇을 가져갔고 무엇은 안 가져갔는지, 왜 문제가 됐는지, 나는 뭘 하면 되는지 그림으로 쉽게 정리했어요."><meta property="og:title" content="클로드 앱 몰래 기기 검사 중단, 지운다는 내 정보 믿어도 될까"><meta property="og:description" content="앤트로픽이 클로드 데스크톱 앱에서 12월 15일부터 27일까지 일부 계정의 기기 정보를 알리지 않고 모은 '사기 막기 시험'을 끄고, 모은 정보를 지우고 있다고 밝혔어요. 무엇을 가져갔고 무엇은 안 가져갔는지, 왜 문제가 됐는지, 나는 뭘 하면 되는지 그림으로 쉽게 정리했어요."><meta property="og:url" content="https://second-syntax.com/docs/news/20261230-claude-device-check/"><meta property="og:site_name" content="SECOND SYNTAX"><meta property="og:image" content="https://second-syntax.com/_astro/titlecard.Cpmr19VG_Z2lvzDL.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/index.Dh4z7vXB.css">
+<link rel="stylesheet" href="/_astro/_id_.0BOgQO6c.css">
+<style>.sec-tabs[data-astro-cid-cnlsgtkd]{display:flex;gap:6px;width:fit-content;max-width:100%;margin:6px auto 0;padding-bottom:4px;overflow-x:auto;scrollbar-width:none;text-align:left}.sec-tabs[data-astro-cid-cnlsgtkd]::-webkit-scrollbar{display:none}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd]:hover{border-color:var(--accent);color:var(--accent)}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page]{background:var(--ink);border-color:var(--ink);color:#fff}.sec-tabs[data-astro-cid-cnlsgtkd] .n[data-astro-cid-cnlsgtkd]{position:relative;margin-left:2px;font-size:.8em;color:var(--sub);font-weight:600}.sec-tabs[data-astro-cid-cnlsgtkd] a[data-astro-cid-cnlsgtkd][aria-current=page] .n[data-astro-cid-cnlsgtkd]{color:inherit;opacity:.75}.sr[data-astro-cid-cnlsgtkd]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style></head> <body class="ss"> <a class="skip" href="#main">본문으로 건너뛰기</a> <header class="site"> <div class="hdr-tools">  <nav class="ss-nav" aria-label="SECOND SYNTAX 메뉴"><a href="/">홈</a><a href="/text-style/">글씨 뚝딱</a><a href="/products/prism/">Prism</a></nav>  </div> <div class="brand-box">  <a class="brand ss-wm" href="/">SECOND SYNTAX</a> <a class="site-char" href="/" aria-hidden="true" tabindex="-1"><img class="mascot light" src="/assets/logo.webp" alt="" width="96" height="96"></a> <a class="site-name" href="/docs/">Docs</a>  </div> <div class="hero"> <nav class="sec-tabs" aria-label="Docs 소메뉴" data-astro-cid-cnlsgtkd> <a href="/docs/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🤖</span> 전체 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>354</span> </a><a href="/docs/tech/" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>🛠️</span> 기술블로그 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>80</span> </a><a href="/docs/news/" aria-current="page" data-astro-cid-cnlsgtkd> <span aria-hidden="true" data-astro-cid-cnlsgtkd>📰</span> 뉴스 <span class="n" data-astro-cid-cnlsgtkd><span class="sr" data-astro-cid-cnlsgtkd>글 </span>274</span> </a> </nav>  </div> <div class="hdr-bar" hidden></div> </header> <main id="main" tabindex="-1">  <script type="module">document.querySelectorAll("[data-share]").forEach(t=>{let o=0;const c=async a=>{try{return await navigator.clipboard.writeText(a),!0}catch{}const e=document.createElement("textarea");e.value=a,e.setAttribute("readonly",""),e.style.cssText="position:fixed;top:0;left:0;opacity:0",document.body.appendChild(e),e.select();let r=!1;try{r=document.execCommand("copy")}catch{r=!1}return e.remove(),r};t.addEventListener("click",async()=>{const a=t.dataset.url||location.href,e=t.dataset.title||document.title;if(matchMedia("(pointer: coarse)").matches&&navigator.share)try{await navigator.share({title:e,url:a});return}catch(r){if(r?.name==="AbortError")return}await c(a)?(t.classList.add("done"),clearTimeout(o),o=window.setTimeout(()=>t.classList.remove("done"),2e3)):window.prompt(t.querySelector(".lbl")?.textContent||"",a)})});</script><div class="crumb-bar" data-astro-cid-f3qesd3f><nav class="crumb" aria-label="목록" data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>📚 Docs</a><span aria-hidden="true" data-astro-cid-f3qesd3f>›</span><a href="/docs/news/" data-back data-astro-cid-f3qesd3f>📰 뉴스</a></nav><button type="button" class="share-btn" data-share data-url="https://second-syntax.com/docs/news/20261230-claude-device-check/" data-title="클로드 앱 몰래 기기 검사 중단, 지운다는 내 정보 믿어도 될까" aria-label="이 글 공유하기" title="공유하기" data-astro-cid-qan2qojn><span aria-hidden="true" data-astro-cid-qan2qojn>🔗</span><span class="lbl" aria-hidden="true" data-astro-cid-qan2qojn>링크 복사됨</span></button>  </div><script>
+      // 경로 줄은 머리글 맨 아래 줄로 — 스크롤과 상관없이 처음부터 머리글 안, 틈 없이 (2026-10-12 happy_various)
+      (function () { var c = document.currentScript.previousElementSibling, bar = document.querySelector('header.site .hdr-bar'); if (c && bar) { bar.appendChild(c); bar.hidden = false; } })();
+    </script><aside class="rail rail-l" aria-label="목록" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로</a><ul class="secs" data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/" data-astro-cid-f3qesd3f>🤖 전체 글</a></li><li data-astro-cid-f3qesd3f><a href="/docs/tech/" data-astro-cid-f3qesd3f>🛠️ 기술블로그</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/" aria-current="true" data-astro-cid-f3qesd3f>📰 뉴스</a></li></ul></div></aside><aside class="rail rail-r" aria-label="이 글 목차" data-astro-cid-f3qesd3f><div class="rail-in" data-astro-cid-f3qesd3f><nav class="toc" aria-label="이 글 목차" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>이 글 목차</p><ol data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="#1-무슨-일이-있었어요" data-toc="1-무슨-일이-있었어요" data-astro-cid-f3qesd3f>1. 무슨 일이 있었어요?</a></li><li data-astro-cid-f3qesd3f><a href="#2-왜-이런-시험을-했어요" data-toc="2-왜-이런-시험을-했어요" data-astro-cid-f3qesd3f>2. 왜 이런 시험을 했어요?</a></li><li data-astro-cid-f3qesd3f><a href="#3-무엇이-문제였어요" data-toc="3-무엇이-문제였어요" data-astro-cid-f3qesd3f>3. 무엇이 문제였어요?</a></li><li data-astro-cid-f3qesd3f><a href="#4-앤트로픽은-어떻게-정리해요" data-toc="4-앤트로픽은-어떻게-정리해요" data-astro-cid-f3qesd3f>4. 앤트로픽은 어떻게 정리해요?</a></li><li data-astro-cid-f3qesd3f><a href="#5-나는-뭘-하면-돼요" data-toc="5-나는-뭘-하면-돼요" data-astro-cid-f3qesd3f>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-f3qesd3f><a href="#-이-글의-작성-방식" data-toc="-이-글의-작성-방식" data-astro-cid-f3qesd3f>📝 이 글의 작성 방식</a></li></ol><a class="up" href="#main" data-astro-cid-f3qesd3f>↑ 맨 위로</a></nav><nav class="more" aria-label="다른 뉴스 글" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261229-gemini-crypto-guard/" data-astro-cid-f3qesd3f>구글 제미나이 암호 깨기 거절, 만능열쇠 안 만드는 AI 괜찮을까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261229-ai-chip-export-law/" data-astro-cid-f3qesd3f>트럼프 AI 칩 수출 법안 서명 거부, 센 AI 칩 막아도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261228-soop-ai-manager/" data-astro-cid-f3qesd3f>SOOP AI 매니저 방송 분석, AI가 짜 준 다음 방송 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261227-tencent-hy41-flash-office/" data-astro-cid-f3qesd3f>텐센트 하이4.1 플래시 공개, 값싼 사무 AI 믿어도 될까</a></li></ul></nav></div></aside><a class="float-back" href="/docs/news/" data-back aria-label="목록으로" data-astro-cid-f3qesd3f>← 목록</a><script type="module">document.querySelectorAll("[data-back]").forEach(e=>e.addEventListener("click",r=>{try{const t=new URL(document.referrer);t.origin===location.origin&&!/\/posts\/|\/docs\/(tech|news)\/[^/]+\//.test(t.pathname)&&history.length>1&&(r.preventDefault(),history.back())}catch{}}));const n=new Map([...document.querySelectorAll("[data-toc]")].map(e=>[e.dataset.toc,e]));if(n.size&&"IntersectionObserver"in window){const e=new IntersectionObserver(r=>{for(const t of r)t.isIntersecting&&(n.forEach(o=>o.removeAttribute("aria-current")),n.get(t.target.id)?.setAttribute("aria-current","true"))},{rootMargin:"0px 0px -72% 0px"});n.forEach((r,t)=>{const o=document.getElementById(t);o&&e.observe(o)})}const c=document.querySelector(".float-back");if(c){const e=()=>c.classList.toggle("show",scrollY>480);addEventListener("scroll",e,{passive:!0}),e()}</script> <article class="tech" data-astro-cid-l6a6buid>  <p class="meta" data-astro-cid-l6a6buid>2026년 12월 30일 기준</p> <details class="toc" data-astro-cid-l6a6buid> <summary data-astro-cid-l6a6buid>목차 · 6개</summary> <ol data-astro-cid-l6a6buid><li data-astro-cid-l6a6buid><a href="#1-무슨-일이-있었어요" data-astro-cid-l6a6buid>1. 무슨 일이 있었어요?</a></li><li data-astro-cid-l6a6buid><a href="#2-왜-이런-시험을-했어요" data-astro-cid-l6a6buid>2. 왜 이런 시험을 했어요?</a></li><li data-astro-cid-l6a6buid><a href="#3-무엇이-문제였어요" data-astro-cid-l6a6buid>3. 무엇이 문제였어요?</a></li><li data-astro-cid-l6a6buid><a href="#4-앤트로픽은-어떻게-정리해요" data-astro-cid-l6a6buid>4. 앤트로픽은 어떻게 정리해요?</a></li><li data-astro-cid-l6a6buid><a href="#5-나는-뭘-하면-돼요" data-astro-cid-l6a6buid>5. 나는 뭘 하면 돼요?</a></li><li data-astro-cid-l6a6buid><a href="#-이-글의-작성-방식" data-astro-cid-l6a6buid>📝 이 글의 작성 방식</a></li></ol> </details> <blockquote data-astro-cid-l6a6buid>클로드 공식 도움말과 더버지·디코더 보도를 대조해 정리한 글이에요. 제휴 링크는 없어요. 제목 카드 캐릭터는 AI 이미지 생성이고, 도식은 직접 만들었어요.</blockquote> <h1 id="클로드-앱-몰래-기기-검사-중단-지운다는-내-정보-믿어도-될까">클로드 앱 몰래 기기 검사 중단, 지운다는 내 정보 믿어도 될까</h1>
+<p><img alt="클로드 앱 몰래 기기 검사 — 지운다는 내 정보, 믿어도 될까? (캐릭터는 AI 이미지 생성)" loading="lazy" decoding="async" fetchpriority="auto" width="1080" height="1080" src="/_astro/titlecard.Cpmr19VG_1dCThG.webp" ></p>
+<p class="cap">클로드 앱 몰래 기기 검사 — 지운다는 내 정보, 믿어도 될까? (캐릭터는 AI 이미지 생성)</p>
+<p>학교 도서관이 책 도둑을 막겠다며, 들어오는 학생 가방을 몰래 들여다봤다고 해 볼게요. 공책 속 글은 안 읽었고 가방 상표와 지퍼 개수만 적었다고 해도, 미리 말하지 않았다면 기분이 좋지 않겠죠.</p>
+<p><strong>앤트로픽이 클로드 데스크톱 앱에서 일부 계정의 기기 정보를 알리지 않고 모은 ‘사기 막기 시험’을 끄고, 모은 정보를 지우고 있다고 밝혔어요.</strong> 시험은 2026년 12월 15일부터 27일까지 돌았어요.</p>
+<p><img alt="클로드 앱이 몰래 본 것과 안 본 것 — 기기 번호·부품·보안 설정은 가져갔고, 대화·문서·친 글자는 안 가져갔다는 게 앤트로픽 설명이에요 (클로드 도움말 내용으로 직접 제작)" loading="lazy" decoding="async" fetchpriority="auto" width="2160" height="2700" src="/_astro/diagram-claude-device-check.C9OC8RXY_2vIu5e.webp" ></p>
+<p class="cap">클로드 앱이 몰래 본 것과 안 본 것 — 기기 번호·부품·보안 설정은 가져갔고, 대화·문서·친 글자는 안 가져갔다는 게 앤트로픽 설명이에요 (클로드 도움말 내용으로 직접 제작)</p>
+<div class="box info"><b class="ttl">📌 30초 요약</b>① 클로드 데스크톱 앱이 일부 계정의 기기 정보를 알리지 않고 모았어요<br>② 바깥 개발자가 먼저 찾아냈고, 앤트로픽은 시험을 끄고 정보를 지우는 중이에요<br>③ 앱을 새 버전으로 올리면 남은 코드도 빠져요<br>2026년 12월 30일 기준 · 클로드 공식 도움말 확인</div>
+<hr>
+<h2 id="1-무슨-일이-있었어요">1. 무슨 일이 있었어요?</h2>
+<div class="talk kid"><b>궁금이</b>클로드가 제 컴퓨터를 몰래 봤다는 거예요?</div>
+<div class="talk bot"><b>AI 로봇</b>일부 계정에서 컴퓨터의 '생김새'를 적어 갔어요. 도서관 가방 이야기처럼, 공책 속 글은 안 봤다는 게 회사 설명이에요.</div>
+<p>더버지 보도에 따르면, 한 중국 개발자가 클로드 데스크톱 앱 안에서 설명 없는 기능을 찾아냈어요. 이름은 ‘엄버 핀치(Umber Finch)‘예요. 그 개발자는 이 기능이 자기 컴퓨터에 대해 153가지를 묻고, 136칸짜리 보고서를 만든다고 분석했어요.</p>
+<p>인터넷에서는 ‘몰래 엿보는 프로그램’이라는 비판이 쏟아졌어요. 그러자 앤트로픽이 클로드 도움말 글을 고쳐 무슨 시험이었는지 밝혔어요.</p>
+<div class="table-wrap">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>물어본 것</th><th>앤트로픽 답</th></tr></thead><tbody><tr><td>언제</td><td>2026년 12월 15일부터 27일까지</td></tr><tr><td>누구</td><td>무료·프로·맥스·울트라 계정 중 10% 안쪽</td></tr><tr><td>빠진 곳</td><td>팀·기업·API 계정, 터미널용 클로드 코드, 정부용 클로드</td></tr></tbody></table></div>
+<p>회사 사람이 쓰는 개인 계정이면 회사 컴퓨터도 들어갔을 수 있다고 앤트로픽은 적었어요.</p>
+<h2 id="2-왜-이런-시험을-했어요">2. 왜 이런 시험을 했어요?</h2>
+<div class="talk kid"><b>궁금이</b>왜 남의 컴퓨터를 궁금해했어요?</div>
+<div class="talk bot"><b>AI 로봇</b>가짜 계정을 잔뜩 만들어 파는 사람을 잡고 싶었대요. 같은 컴퓨터에서 계정이 수십 개씩 나오면 알아채려고요.</div>
+<p>앤트로픽은 계정을 악용하는 일이 크게 늘었다고 설명했어요. 가짜 계정을 한꺼번에 만든 뒤, 이미 쫓겨난 사람이나 클로드를 쓸 수 없는 나라 사람에게 판다는 거예요.</p>
+<p>그래서 컴퓨터마다 ‘지문’ 같은 특징을 모아 같은 기기를 알아보려 했어요. 기기 번호처럼 바로 알아볼 수 있는 값은 내 컴퓨터에서 암호처럼 바꾼 뒤 보냈다고 해요.</p>
+<h2 id="3-무엇이-문제였어요">3. 무엇이 문제였어요?</h2>
+<div class="talk kid"><b>궁금이</b>나쁜 사람 잡으려던 거면 괜찮은 거 아니에요?</div>
+<div class="talk bot"><b>AI 로봇</b>목적보다 '말 안 하고 했다'는 게 문제예요. 게다가 필요한 것보다 더 넓게 볼 수 있게 만들어져 있었대요.</div>
+<p>앤트로픽 스스로 도움말에 이렇게 적었어요. 이 코드 때문에 무엇을 왜 모으는지 헷갈리게 만들었고, 시험에 필요한 것보다 넓어서 모으지 않은 정보까지 볼 수 있었다고요.</p>
+<div class="callout warn"><b class="ttl">⚠️ 알아 둘 점</b>① 가져간 것과 안 가져간 것 목록은 앤트로픽이 밝힌 내용이에요. 바깥에서 확인된 건 아니에요.<br>② 디코더 보도에 따르면, 찾아낸 개발자는 키보드·마우스 움직임도 모였다고 분석했는데 앤트로픽 목록에는 없어요.<br>③ 법으로 남겨야 하는 정보는 지우지 않을 수 있다고 앤트로픽이 밝혔어요.<br>④ 휴대폰 앱에도 비슷한 검사 코드가 있었고, 지금은 꺼 두었대요.</div>
+<p>디코더 보도에 따르면 앤트로픽의 애디 오스마니는 “이유가 무엇이었든 전혀 괜찮지 않았다”며 훨씬 더 솔직했어야 했다고 썼어요.</p>
+<h2 id="4-앤트로픽은-어떻게-정리해요">4. 앤트로픽은 어떻게 정리해요?</h2>
+<p>시험은 모든 사람에게서 꺼졌고, 모은 정보는 지우는 중이에요. 사용자가 따로 할 일은 없다고 해요.</p>
+<ul>
+<li>데스크톱 앱: 업데이트를 하면 쉬고 있던 코드가 빠져요</li>
+<li>휴대폰 앱: 앱 스토어·구글 플레이에 코드를 빼는 업데이트가 나올 예정이에요</li>
+<li>앞으로: 비슷한 시험을 할 때 더 투명하게 알리겠다고 했어요</li>
+</ul>
+<h2 id="5-나는-뭘-하면-돼요">5. 나는 뭘 하면 돼요?</h2>
+<ol class="steps">
+<li><b>클로드 데스크톱 앱을 최신으로 올리기</b><span class="then">기본 채널은 20.3155.2 버전 이상이면 코드가 빠진 판이에요. 회사 컴퓨터면 전산 담당자에게 맡겨요.</span></li>
+<li><b>'엄버 핀치' 파일이 보여도 놀라지 않기</b><span class="then">앤트로픽은 이 이름의 파일이 있다고 해서 정보를 가져갔다는 뜻은 아니라고 설명했어요.</span></li>
+<li><b>AI 앱 권한을 가끔 살펴보기</b><span class="then">편리한 AI 앱일수록 내 컴퓨터에 깊이 들어와요. 새 버전 소식과 개인정보 안내를 가끔 읽어 두면 좋아요.</span></li>
+</ol>
+<hr>
+<div class="box info"><b class="ttl">✅ 한눈에 정리</b>· 클로드 데스크톱 앱이 12월 15일부터 27일까지 일부 계정의 기기 정보를 알리지 않고 모았어요<br>· 대화·문서·친 글자는 안 가져갔다는 게 앤트로픽 설명이에요<br>· 시험은 꺼졌고, 모은 정보는 지우는 중이에요<br>· 앱을 최신 버전으로 올리면 남은 코드도 빠져요</div>
+<p>오늘의 큰 흐름: AI 앱이 내 컴퓨터 깊숙이 들어올수록, 무엇을 보는지 먼저 알려 주는 일이 믿음의 조건이 되고 있어요.</p>
+<h2 id="-이-글의-작성-방식">📝 이 글의 작성 방식</h2>
+<p>2026년 12월 30일에 아래 원문을 직접 열어 확인했어요. 날짜는 미국 현지 기준이에요.</p>
+<ul>
+<li>회사가 직접 밝힌 내용이라 가장 먼저 봤어요: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">클로드 도움말 — Removing a fraud prevention test from Claude</a> — 기간, 대상, 가져간 항목·안 가져간 항목, 삭제, 버전</li>
+<li>찾아낸 과정과 숫자를 확인했어요: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">더버지 — Anthropic removes Claude feature that silently scanned your devices</a> (12월 29일) — 중국 개발자 발견, 153가지 질문·136칸 보고서</li>
+<li>휴대폰 앱과 회사 쪽 반응을 확인했어요: <a href="https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/">디코더 — Anthropic apologizes for secretly collecting Claude users’ device data</a> (12월 29일) — 키보드·마우스 분석, 애디 오스마니 글</li>
+</ul>
+<p>앤트로픽과 제휴하지 않았어요. 이 블로그는 글 작업에 클로드를 쓰지만, 이 글은 특정 서비스를 권하거나 말리는 글이 아니에요.</p>  <p class="meta" data-astro-cid-l6a6buid>🤖 그날 AI 글을 30초로 묶은 쇼츠는 인스타그램 <a href="https://www.instagram.com/second.syntax/" rel="noopener" target="_blank" data-astro-cid-l6a6buid>@second.syntax</a>에 매일 올려요.</p> </article> <nav class="end-nav" aria-label="목록" data-astro-cid-f3qesd3f><a class="back" href="/docs/news/" data-back data-astro-cid-f3qesd3f>← 목록으로 · 📰 뉴스</a><div class="more" data-astro-cid-f3qesd3f><p class="h" data-astro-cid-f3qesd3f>다른 뉴스 글</p><ul data-astro-cid-f3qesd3f><li data-astro-cid-f3qesd3f><a href="/docs/news/20261229-gemini-crypto-guard/" data-astro-cid-f3qesd3f>구글 제미나이 암호 깨기 거절, 만능열쇠 안 만드는 AI 괜찮을까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261229-ai-chip-export-law/" data-astro-cid-f3qesd3f>트럼프 AI 칩 수출 법안 서명 거부, 센 AI 칩 막아도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261228-soop-ai-manager/" data-astro-cid-f3qesd3f>SOOP AI 매니저 방송 분석, AI가 짜 준 다음 방송 믿어도 될까</a></li><li data-astro-cid-f3qesd3f><a href="/docs/news/20261227-tencent-hy41-flash-office/" data-astro-cid-f3qesd3f>텐센트 하이4.1 플래시 공개, 값싼 사무 AI 믿어도 될까</a></li></ul></div></nav> </main> <footer class="site">
+직접 해본 것만 씁니다. 제휴·광고가 있는 글에는 각 글에 이해관계를 표시합니다.
+<nav class="legal">
+© SECOND SYNTAX by WY · <a href="/">홈</a> · <a href="/docs/">Docs</a> · <a href="/text-style/">글씨 뚝딱</a> · <a href="/products/prism/">Prism</a> · 방문 수는 쿠키 없이 세요
+</nav> </footer> <script>
+      // (2026-10-06) A라인 기술 글(article.tech)의 명령·프롬프트 상자에 복사 버튼 — 네이버판은 복사 버튼이 없어 사이트판으로 안내한다
+      document.querySelectorAll('article.tech pre').forEach(function (pre) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'copy'; b.textContent = '복사';
+        b.addEventListener('click', function () {
+          var code = pre.querySelector('code') || pre;
+          var done = function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); };
+          // 네이버 앱 같은 인앱 브라우저는 clipboard API 가 없거나 막혀 있다(네이버판이 이 사이트판으로 보낸다) —
+          // 그때는 글을 골라 두고 execCommand 로 복사, 그것도 안 되면 골라 둔 채 '길게 눌러 복사' 안내 (2026-10-06)
+          var fallback = function () {
+            var r = document.createRange(); r.selectNodeContents(code);
+            var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+            var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+            if (ok) { s.removeAllRanges(); done(); } else { b.textContent = '길게 눌러 복사'; }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.innerText).then(done, fallback);
+          else fallback();
+        });
+        pre.appendChild(b);
+      });
+    </script> <script>
+      // 머리글 높이를 --hdr-h 로 (목차 이동·글 양옆 칸·행사 날짜 줄이 머리글 아래에 오게)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var set = function () { document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+        set(); addEventListener('resize', set);
+        if ('ResizeObserver' in window) new ResizeObserver(set).observe(h);
+      })();
+    </script> <script>
+      // 언어 목록 — 바깥을 누르거나 Esc 를 누르면 닫는다 (나들이로그와 같음)
+      (function () {
+        var m = document.querySelector('[data-lang-menu]');
+        if (!m) return;
+        document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+      })();
+    </script> <script>
+      // 머리글 맞춤 — 가운데 분류 줄이 넘치면 오른쪽 메뉴·언어를 단계적으로 줄인다(위 CSS data-fit 설명)
+      (function () {
+        var h = document.querySelector('header.site');
+        if (!h) return;
+        var mq = matchMedia('(min-width: 901px)');
+        function over() {
+          var hero = h.querySelector('.hero');
+          if (!hero) return false;
+          var t = hero.querySelector('.sec-tabs'), h1 = hero.querySelector('h1');
+          if (t && t.scrollWidth > t.clientWidth + 1) return true;
+          // 오른쪽 메뉴·언어가 넓어 가운데 칸이 정가운데에서 밀렸으면 줄인다
+          var hr = hero.getBoundingClientRect(), r = h.getBoundingClientRect();
+          if (h.getAttribute('data-fit') !== '4' && Math.abs((hr.left + hr.right) / 2 - (r.left + r.right) / 2) > 2) return true;
+          if (h1) { var lh = parseFloat(getComputedStyle(h1).lineHeight) || 24; if (h1.offsetHeight > lh * 1.5) return true; }
+          return false;
+        }
+        var busy = false;
+        function fit() {
+          if (busy) return; busy = true;
+          h.removeAttribute('data-fit');
+          if (mq.matches) for (var lv = 1; lv <= 4 && over(); lv++) h.setAttribute('data-fit', String(lv));
+          busy = false;
+        }
+        fit();
+        addEventListener('resize', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+      })();
+    </script> <script>(function(){const VIEWS_API = "https://happyvarious-views.happyvarious.workers.dev/v1/view";
+
+        // 조회수 — 화면이 실제로 보일 때 한 번, 주소 경로와 들어온 곳의 호스트 이름만 보낸다(쿠키·방문자 번호 없음, automations/publish/views).
+        // 주소 끝에 #noview 를 붙여 한 번 열면 그 기기는 세지 않는다(#countview 로 되돌림) — 우리 식구 방문 빼기.
+        (function () {
+          var K = 'hv:noview';
+          function flag() {
+            try {
+              if (location.hash === '#noview') { localStorage.setItem(K, '1'); alert('이 기기의 방문은 조회수에서 뺍니다.'); }
+              if (location.hash === '#countview') { localStorage.removeItem(K); alert('이 기기의 방문을 다시 조회수에 넣습니다.'); }
+              return localStorage.getItem(K) === '1';
+            } catch (e) { return false; }
+          }
+          addEventListener('hashchange', flag);
+          if (flag()) return;
+          if (navigator.webdriver) return;
+          var sent = false;
+          function send() {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            var r = '';
+            try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+            var body = JSON.stringify({ p: location.pathname, r: r });
+            try { if (!(navigator.sendBeacon && navigator.sendBeacon(VIEWS_API, body))) fetch(VIEWS_API, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+          }
+          send();
+          document.addEventListener('visibilitychange', send);
+        })();
+      })();</script> </body> </html> 
