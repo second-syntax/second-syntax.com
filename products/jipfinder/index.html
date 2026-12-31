@@ -210,11 +210,17 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
   .req th { width:110px; }
   .char-hero img { height:180px; } .char-faq img { height:120px; } .char-closing img { height:170px; }
 }
-/* 첫 화면(site-ss)과 같은 메뉴 다섯 칸이 320px 폰에서 넘치지 않게 — 블로그 세션 c065507a 의 값과 같게 (2026-11-27) */
-@media (max-width: 400px) {
+/* 첫 화면(site-ss)과 같은 메뉴가 폰에서 넘치지 않게 — 블로그 세션 c065507a 의 값(2026-11-27). 2026-12-31 집찾을 더해 여섯 칸이 되면서 401~600px 에서도 두 줄이 되어 600px 까지 넓힘 */
+@media (max-width: 600px) {
   nav.gnb { gap:2px; flex-wrap:wrap; }
   nav.gnb > a, nav.gnb summary { padding:8px 9px; font-size:14px; }
   nav.gnb > a[aria-current]::after { left:9px; right:9px; }
+}
+/* 메뉴가 여섯 칸(집찾 더함)이 되어 320·360px 에서 About 이 둘째 줄로 넘어갔다 — 첫 화면(블로그 세션 2026-12-31)과 같은 값을 380px 까지 쓴다 */
+@media (max-width: 380px) {
+  nav.gnb { gap:0; }
+  nav.gnb > a, nav.gnb summary { padding:8px 6px; font-size:13px; }
+  nav.gnb > a[aria-current]::after { left:6px; right:6px; }
 }
 /* Products 모음: 카드 여럿 */
 .lineup .wrap { display:grid; gap:24px; }
