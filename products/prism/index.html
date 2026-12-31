@@ -214,6 +214,75 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
   nav.gnb > a, nav.gnb summary { padding:8px 9px; font-size:14px; }
   nav.gnb > a[aria-current]::after { left:9px; right:9px; }
 }
+/* Products 모음: 카드 여럿 */
+.lineup .wrap { display:grid; gap:24px; }
+/* 폰 화면 그림(집찾) — 폰 테두리, 좁게 */
+.shot.phone { max-width:340px; margin-inline:auto; }
+.shot.phone img { border:8px solid #0b3f45; border-radius:34px; box-shadow:0 18px 50px rgba(11,63,69,.16); }
+/* 집찾 — brand-kit 집찾 색: 라임 #a6e22e, 청록 #1b8791, 윤곽선 #0b3f45. 글자 강조는 흰 바탕에서 읽히는 짙은 청록 */
+.jip { --p-accent:#0f5c63; --p-select:#e3f1f2; --jip-ink:#0b3f45; --jip-lime:#a6e22e; --jip-soft:#eef2f3; }
+.jip .band.alt { background:var(--jip-soft); }
+.jip-hero { padding:64px 0 80px; }
+.jip-hero .wrap { display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:64px; align-items:center; }
+/* 이름 글자와 마스코트는 가운데(2026-12-31 happy_various "캐릭터와 로고를 가운데로 옮겨줘") */
+.jip-hero .brandline { display:flex; align-items:flex-end; justify-content:center; gap:14px; flex-wrap:wrap; }
+/* 배지·큰 제목·설명·단추까지 모두 가운데(같은 날 "아래 글씨도 다음집이 보여요 까지 가운데로", "설명이랑 단추도 가운데로 옮겨줘") */
+.jip-hero .copy { text-align:center; }
+.jip-hero .lead { margin-inline:auto; }
+.jip-hero .cta { justify-content:center; }
+.jip .char-logo img { height:64px; }
+.jip .char-hero img { height:120px; }
+.jip-hero h1 { font-size:58px; margin:22px 0 16px; }
+.jip-hero .lead { font-size:19px; color:var(--p-muted); max-width:580px; }
+.jip-hero .cta { display:flex; gap:20px; align-items:center; margin-top:30px; flex-wrap:wrap; }
+.jip-hero .meta { margin-top:14px; font-size:14px; color:var(--p-muted); }
+.btn.go::after { content:"↗"; font-weight:700; }
+.split { display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:72px; align-items:center; }
+.split.flip { grid-template-columns:340px minmax(0, 1fr); }
+.split.flip > .shot { order:-1; }
+.split h2 { font-size:42px; margin-top:10px; }
+.split .body { margin-top:18px; }
+.split .body p { font-size:18px; }
+.split .body p + p { margin-top:12px; }
+.steps { list-style:none; padding:0; margin-top:28px; display:grid; gap:12px; counter-reset:step; }
+.steps li { counter-increment:step; display:grid; grid-template-columns:36px 1fr; gap:2px 12px; align-items:center; }
+.steps li::before { content:counter(step); grid-row:span 2; width:32px; height:32px; border-radius:50%; background:var(--jip-ink); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.steps b { font-size:17px; }
+.steps span { color:var(--p-muted); font-size:15px; }
+/* 마스코트 대화 — 25평 집은 왼쪽, 34평 집은 오른쪽(서로 마주 봄). 25평 판은 34평 판의 92/120 크기, 6칸(5%) 올려 바닥을 맞춘다(brand-kit CHARACTERS.md) */
+.talk { display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:end; padding:28px 22px 22px; border-radius:24px; background:var(--p-surface); border:1px solid var(--p-stroke); }
+.talk .who { display:flex; flex-direction:column; align-items:center; gap:12px; }
+.talk .bubble { position:relative; background:var(--p-select); color:var(--jip-ink); border-radius:16px; padding:11px 14px; font-weight:700; font-size:15px; line-height:1.45; text-align:center; }
+.talk .bubble::after { content:""; position:absolute; bottom:-7px; left:50%; margin-left:-7px; border:7px solid transparent; border-bottom:0; border-top-color:var(--p-select); }
+.talk .char-talk_left img { height:107px; margin-bottom:7px; }
+.talk .char-talk_right img { height:140px; }
+.jip-about { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+.jip-about h3 { font-size:21px; margin:0 0 8px; }
+.jip-about div > p { font-size:17px; }
+.jip-about div > h3 + p + h3 { margin-top:26px; }
+.notice { display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:start; padding:22px; border-radius:20px; background:var(--p-select); }
+.notice .char-notice img { height:72px; }
+.notice p { font-size:15px; color:var(--jip-ink); }
+.notice p + p { margin-top:8px; }
+.notice p.src { font-size:13px; color:var(--p-muted); }
+.jip .char-faq img { height:120px; }
+.jip .closing { background:var(--jip-ink); }
+.jip .closing p { color:#cfe6e8; }
+.jip .closing .btn.primary { background:var(--jip-lime); color:var(--jip-ink); }
+.jip .char-closing img { height:140px; }
+@media (max-width: 900px) {
+  .jip-hero .wrap, .split, .split.flip, .jip-about { grid-template-columns:1fr; gap:36px; }
+  .split.flip > .shot { order:0; }
+  .jip-hero h1 { font-size:44px; } .split h2 { font-size:34px; }
+}
+@media (max-width: 600px) {
+  .jip-hero { padding:40px 0 56px; } .jip-hero h1 { font-size:36px; } .jip-hero .lead { font-size:17px; }
+  .split h2 { font-size:28px; } .split .body p { font-size:17px; }
+  .jip .char-hero img { height:96px; } .jip .char-logo img { height:56px; }
+  .talk { padding:22px 14px 16px; } .talk .bubble { font-size:14px; }
+  .talk .char-talk_left img { height:84px; margin-bottom:5px; } .talk .char-talk_right img { height:110px; }
+  .notice { grid-template-columns:1fr; } .jip .char-faq img { height:90px; }
+}
 </style>
 <style>
 .share-link { display:inline-flex; align-items:center; gap:6px; background:none; border:0; padding:0; font:inherit; font-weight:700; color:var(--p-accent); cursor:pointer; }
@@ -244,6 +313,7 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
     <details><summary>Docs ▾</summary><div class="menu"><a href="/docs/tech/">🛠️ 기술블로그</a><a href="/docs/news/">📰 뉴스</a><a href="/docs/">📚 전체 글</a></div></details>
     <a href="/text-style/">글씨 뚝딱</a>
     <a href="/products/prism/" aria-current="page">Prism</a>
+    <a href="/products/jipfinder/">집찾</a>
     <a href="/#about">About</a>
   </nav>
   <span></span>
@@ -254,7 +324,7 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
   <h1>열지 않고 본다.<br>이름만 쳐도 찾는다.</h1>
   <p class="lead">한글·PDF를 프로그램을 열지 않고 탐색기에서 바로 보고, 드라이브 전체 파일을 이름으로 바로 찾는 Windows 탐색기예요.</p>
   <div class="cta"><a class="btn primary dl" href="#download" aria-label="Lite 팩 내려받기"><span aria-hidden="true">𝗟𝗶𝘁𝗲 팩 내려받기</span></a><a class="link" href="#features">기능 둘러보기 ›</a><button class="share-link" type="button" data-share aria-label="Prism 페이지 링크 공유"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg>공유하기</button></div>
-  <p class="meta">Windows 11 64비트 · Lite 팩 0.1.5 · 화면도 Lite 팩이에요<sup><a href="#fn-1">1</a></sup></p></div><figure class="char char-hero"><img src="/products/assets/character/mascot-hello.svg" alt="손을 흔드는 Prism 마스코트 프리" width="120" height="120" decoding="async"></figure></div>
+  <p class="meta">Windows 11 64비트 · Lite 팩 0.1.6 · 화면도 Lite 팩이에요<sup><a href="#fn-1">1</a></sup></p></div><figure class="char char-hero"><img src="/products/assets/character/mascot-hello.svg" alt="손을 흔드는 Prism 마스코트 프리" width="120" height="120" decoding="async"></figure></div>
   <figure class="shot"><img src="/products/assets/prism/lite-explorer.webp" alt="Prism Lite 팩: 왼쪽 폴더 트리, 탐색기 창 하나, 오른쪽에 일정 메모를 미리 보는 화면" width="1426" height="893" decoding="async"><figcaption>왼쪽 칸과 탐색기, 오른쪽 미리보기만 남긴 Lite 화면이에요.</figcaption></figure>
 </div></section>
 <section class="band" id="features"><div class="wrap">
@@ -298,7 +368,7 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
 </div></section>
 <section class="band" id="download"><div class="wrap">
   <div class="sec-head"><span class="label">내려받기</span><h2>Lite 팩을 받으세요.</h2><p>Prism Lite 팩은 SECOND SYNTAX가 직접 배포하는 설치 파일로 설치해요.</p></div>
-  <div class="routes"><div class="route rec"><h3>Lite 팩 <span class="badge">권장</span></h3><p>필요한 것만 남긴 탐색기예요. 탐색기 창 하나와 폴더 트리, 미리보기, 이름 찾기, 기본 파일 작업, 메모장·계산기·그림판·손그림 같은 도구.</p><a class="btn primary dl" href="https://github.com/second-syntax/prism-download/releases/download/simple-v0.1.5/Prism-Lite-Setup-0.1.5.exe" aria-label="Lite 팩 내려받기"><span aria-hidden="true">𝗟𝗶𝘁𝗲 팩 내려받기</span></a></div></div>
+  <div class="routes"><div class="route rec"><h3>Lite 팩 <span class="badge">권장</span></h3><p>필요한 것만 남긴 탐색기예요. 탐색기 창 하나와 폴더 트리, 미리보기, 이름 찾기, 기본 파일 작업, 메모장·계산기·그림판·손그림 같은 도구.</p><a class="btn primary dl" href="https://github.com/second-syntax/prism-download/releases/download/simple-v0.1.6/Prism-Lite-Setup-0.1.6.exe" aria-label="Lite 팩 내려받기"><span aria-hidden="true">𝗟𝗶𝘁𝗲 팩 내려받기</span></a></div></div>
   <table class="req"><caption>필요한 것</caption><tbody><tr><th scope="row">운영체제</th><td>Windows 11 64비트(x64). Windows 10은 시험을 마친 뒤 알려 드릴게요.</td></tr><tr><th scope="row">설치 공간</th><td>약 340MB예요. 내려받는 설치 파일은 약 100MB예요.</td></tr><tr><th scope="row">따로 설치할 것</th><td>없어요. 글자 인식에 쓰는 Microsoft Visual C++ 런타임이 없는 PC라면 설치 화면이 Microsoft에서 받아 설치해요(관리자 승인 한 번).</td></tr><tr><th scope="row">인터넷</th><td>설치 파일을 받을 때, 업데이트할 때, 의견을 보낼 때, 환율 탭을 열 때, 클라우드 파일을 열 때만 필요해요.</td></tr><tr><th scope="row">설치할 때 경고 창</th><td>아직 코드 서명 전이라 &#x27;Windows의 PC 보호&#x27; 창이 뜰 수 있어요. &#x27;추가 정보 → 실행&#x27;을 누르면 설치돼요. 스마트 앱 컨트롤이 켜진 PC에서는 아직 설치할 수 없어요.</td></tr></tbody></table>
 </div></section>
 <section class="band alt" id="faq"><div class="wrap">
