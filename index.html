@@ -27,7 +27,7 @@ nav { display:flex; gap:6px; justify-content:center; }
 /* (2026-11-27 happy_various "지금 프리즘을 선택하고 다른 메뉴을 다시 선택 했을 때 Prism 선택 색이 해제가 안되고 있어. 메뉴를 전체적으로 다시 손봐줘")
    마케팅 키트 9c61543 과 같은 메뉴 표시 — 지금 보는 페이지 = 글자색 + 아래 짧은 밑줄(배경 없음),
    연보라 알약 = 마우스가 있는 기기의 :hover 와 펼친 Docs 만. 터치 기기는 :hover 를 쓰지 않아 누른 칸 색이 남지 않는다 */
-nav > a, nav summary { position:relative; padding:8px 14px; border-radius:999px; font-weight:600; font-size:15px; cursor:pointer; list-style:none; color:var(--ink); -webkit-tap-highlight-color:transparent; }
+nav > a, nav summary { position:relative; padding:8px 14px; border-radius:999px; font-weight:600; font-size:15px; cursor:pointer; list-style:none; white-space:nowrap; color:var(--ink); -webkit-tap-highlight-color:transparent; }
 @media (hover: hover) { nav > a:hover, nav summary:hover { background:var(--lav); } }
 nav > a[aria-current] { color:var(--brand); }
 nav > a[aria-current]::after { content:""; position:absolute; left:14px; right:14px; bottom:3px; height:2px; border-radius:2px; background:var(--brand); }
@@ -139,10 +139,11 @@ footer .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:
   .slide .head { flex-direction:column; align-items:flex-start; gap:2px; } .slide .head p { word-break:keep-all; }
 }
 /* (2026-11-27) 메뉴에 제품(지금은 Prism)이 더해져 320~380px 폰에서 한 줄이 넘쳤다 — 칸 여백만 줄여 한 줄로 */
-@media (max-width: 400px) {
+@media (max-width: 600px) {
   nav { gap:2px; } nav > a, nav summary { padding:8px 9px; font-size:14px; } nav > a[aria-current]::after { left:9px; right:9px; }
 }
-@media (max-width: 340px) { .prod-sample { font-size:18px; } nav { gap:0; } nav > a, nav summary { padding:8px 6px; font-size:13px; } nav > a[aria-current]::after { left:6px; right:6px; } .btn.lite { padding:12px 10px; font-size:16px; letter-spacing:0; } .prod-btns { gap:10px; } }
+@media (max-width: 380px) { nav { gap:0; } nav > a, nav summary { padding:8px 6px; font-size:13px; } nav > a[aria-current]::after { left:6px; right:6px; } }
+@media (max-width: 340px) { .prod-sample { font-size:18px; } .btn.lite { padding:12px 10px; font-size:16px; letter-spacing:0; } .prod-btns { gap:10px; } }
 </style>
 </head>
 <body>
