@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Products — SECOND SYNTAX</title>
-<meta name="description" content="SECOND SYNTAX by WY가 직접 쓰려고 만들고 다듬어 내놓는 도구들. 서울 25평·34평 실거래가 집찾, Windows 탐색기 Prism.">
+<meta name="description" content="SECOND SYNTAX by WY가 직접 쓰려고 만들고 다듬어 내놓는 도구들. 키보드에 없는 글씨를 쓰는 글씨 뚝딱, Windows 탐색기 Prism, 서울 25평·34평 실거래가 집찾.">
 <link rel="canonical" href="https://second-syntax.com/products/">
 <meta property="og:url" content="https://second-syntax.com/products/">
 <meta property="og:title" content="Products — SECOND SYNTAX">
-<meta property="og:description" content="SECOND SYNTAX by WY가 직접 쓰려고 만들고 다듬어 내놓는 도구들. 서울 25평·34평 실거래가 집찾, Windows 탐색기 Prism.">
+<meta property="og:description" content="SECOND SYNTAX by WY가 직접 쓰려고 만들고 다듬어 내놓는 도구들. 키보드에 없는 글씨를 쓰는 글씨 뚝딱, Windows 탐색기 Prism, 서울 25평·34평 실거래가 집찾.">
 <link rel="icon" href="/products/assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="SECOND SYNTAX">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root { --bg:#f8f7fc; --card:#ffffff; --ink:#1f1a33; --sub:#5d5873; --line:#e7e3f1; --brand:#3d2f63; --mint:#b3e1ce; --mint-ink:#1f6b55; --lav:#ece6fb;
@@ -224,24 +227,25 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
 .lineup .wrap { display:grid; gap:24px; }
 /* 폰 화면 그림(집찾) — 폰 테두리, 좁게 */
 .shot.phone { max-width:340px; margin-inline:auto; }
-.shot.phone img { border:8px solid #0b3f45; border-radius:34px; box-shadow:0 18px 50px rgba(11,63,69,.16); }
-/* 집찾 — brand-kit 집찾 색: 라임 #a6e22e, 청록 #1b8791, 윤곽선 #0b3f45. 글자 강조는 흰 바탕에서 읽히는 짙은 청록 */
-.jip { --p-accent:#0f5c63; --p-select:#e3f1f2; --jip-ink:#0b3f45; --jip-lime:#a6e22e; --jip-soft:#eef2f3; }
-.jip .band.alt { background:var(--jip-soft); }
-.jip-hero { padding:64px 0 80px; }
-.jip-hero .wrap { display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:64px; align-items:center; }
+.shot.phone img { border:8px solid var(--w-ink, #0b3f45); border-radius:34px; box-shadow:0 18px 50px rgba(31,26,51,.14); }
+/* 웹 제품 소개(집찾·글씨 뚝딱, build_web). 색은 원고 [theme] 이 .web 의 style 로 덮는다. 아래 값은 집찾 색(라임 #a6e22e, 청록, 윤곽선 #0b3f45) */
+.web { --p-accent:#0f5c63; --p-select:#e3f1f2; --w-ink:#0b3f45; --w-hi:#a6e22e; --w-soft:#eef2f3; --w-on-ink:#cfe6e8; }
+.web .wname { font-size:32px; font-weight:800; color:var(--w-ink); letter-spacing:-.02em; line-height:64px; }
+.web .band.alt { background:var(--w-soft); }
+.web-hero { padding:64px 0 80px; }
+.web-hero .wrap { display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:64px; align-items:center; }
 /* 이름 글자와 마스코트는 가운데(2026-12-31 happy_various "캐릭터와 로고를 가운데로 옮겨줘") */
-.jip-hero .brandline { display:flex; align-items:flex-end; justify-content:center; gap:14px; flex-wrap:wrap; }
+.web-hero .brandline { display:flex; align-items:flex-end; justify-content:center; gap:14px; flex-wrap:wrap; }
 /* 배지·큰 제목·설명·단추까지 모두 가운데(같은 날 "아래 글씨도 다음집이 보여요 까지 가운데로", "설명이랑 단추도 가운데로 옮겨줘") */
-.jip-hero .copy { text-align:center; }
-.jip-hero .lead { margin-inline:auto; }
-.jip-hero .cta { justify-content:center; }
-.jip .char-logo img { height:64px; }
-.jip .char-hero img { height:120px; }
-.jip-hero h1 { font-size:58px; margin:22px 0 16px; }
-.jip-hero .lead { font-size:19px; color:var(--p-muted); max-width:580px; }
-.jip-hero .cta { display:flex; gap:20px; align-items:center; margin-top:30px; flex-wrap:wrap; }
-.jip-hero .meta { margin-top:14px; font-size:14px; color:var(--p-muted); }
+.web-hero .copy { text-align:center; }
+.web-hero .lead { margin-inline:auto; }
+.web-hero .cta { justify-content:center; }
+.web .char-logo img { height:64px; }
+.web .char-hero img { height:120px; }
+.web-hero h1 { font-size:58px; margin:22px 0 16px; }
+.web-hero .lead { font-size:19px; color:var(--p-muted); max-width:580px; }
+.web-hero .cta { display:flex; gap:20px; align-items:center; margin-top:30px; flex-wrap:wrap; }
+.web-hero .meta { margin-top:14px; font-size:14px; color:var(--p-muted); }
 .btn.go::after { content:"↗"; font-weight:700; }
 .split { display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:72px; align-items:center; }
 .split.flip { grid-template-columns:340px minmax(0, 1fr); }
@@ -252,42 +256,48 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
 .split .body p + p { margin-top:12px; }
 .steps { list-style:none; padding:0; margin-top:28px; display:grid; gap:12px; counter-reset:step; }
 .steps li { counter-increment:step; display:grid; grid-template-columns:36px 1fr; gap:2px 12px; align-items:center; }
-.steps li::before { content:counter(step); grid-row:span 2; width:32px; height:32px; border-radius:50%; background:var(--jip-ink); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; }
+.steps li::before { content:counter(step); grid-row:span 2; width:32px; height:32px; border-radius:50%; background:var(--w-ink); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; }
 .steps b { font-size:17px; }
 .steps span { color:var(--p-muted); font-size:15px; }
 /* 마스코트 대화 — 25평 집은 왼쪽, 34평 집은 오른쪽(서로 마주 봄). 25평 판은 34평 판의 92/120 크기, 6칸(5%) 올려 바닥을 맞춘다(brand-kit CHARACTERS.md) */
 .talk { display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:end; padding:28px 22px 22px; border-radius:24px; background:var(--p-surface); border:1px solid var(--p-stroke); }
 .talk .who { display:flex; flex-direction:column; align-items:center; gap:12px; }
-.talk .bubble { position:relative; background:var(--p-select); color:var(--jip-ink); border-radius:16px; padding:11px 14px; font-weight:700; font-size:15px; line-height:1.45; text-align:center; }
+.talk .bubble { position:relative; background:var(--p-select); color:var(--w-ink); border-radius:16px; padding:11px 14px; font-weight:700; font-size:15px; line-height:1.45; text-align:center; }
 .talk .bubble::after { content:""; position:absolute; bottom:-7px; left:50%; margin-left:-7px; border:7px solid transparent; border-bottom:0; border-top-color:var(--p-select); }
 .talk .char-talk_left img { height:107px; margin-bottom:7px; }
 .talk .char-talk_right img { height:140px; }
-.jip-about { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
-.jip-about h3 { font-size:21px; margin:0 0 8px; }
-.jip-about div > p { font-size:17px; }
-.jip-about div > h3 + p + h3 { margin-top:26px; }
+/* 마스코트가 하나인 제품(글씨 뚝딱 뚝딱이) */
+.talk.one { grid-template-columns:1fr; }
+.talk.one .char-talk_left img { height:130px; margin-bottom:0; }
+.talk.one .bubble { max-width:300px; }
+.web-about { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+.web-about h3 { font-size:21px; margin:0 0 8px; }
+.web-about div > p { font-size:17px; }
+.web-about div > h3 + p + h3 { margin-top:26px; }
 .notice { display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:start; padding:22px; border-radius:20px; background:var(--p-select); }
 .notice .char-notice img { height:72px; }
-.notice p { font-size:15px; color:var(--jip-ink); }
+.notice.plain { grid-template-columns:1fr; }
+.notice p { font-size:15px; color:var(--w-ink); }
 .notice p + p { margin-top:8px; }
 .notice p.src { font-size:13px; color:var(--p-muted); }
-.jip .char-faq img { height:120px; }
-.jip .closing { background:var(--jip-ink); }
-.jip .closing p { color:#cfe6e8; }
-.jip .closing .btn.primary { background:var(--jip-lime); color:var(--jip-ink); }
-.jip .char-closing img { height:140px; }
+.web .char-faq img { height:120px; }
+.web .closing { background:var(--w-ink); }
+.web .closing p { color:var(--w-on-ink); }
+.web .closing .btn.primary { background:var(--w-hi); color:var(--w-ink); }
+.web .char-closing img { height:140px; }
 @media (max-width: 900px) {
-  .jip-hero .wrap, .split, .split.flip, .jip-about { grid-template-columns:1fr; gap:36px; }
+  .web-hero .wrap, .split, .split.flip, .web-about { grid-template-columns:1fr; gap:36px; }
   .split.flip > .shot { order:0; }
-  .jip-hero h1 { font-size:44px; } .split h2 { font-size:34px; }
+  .web-hero h1 { font-size:44px; } .split h2 { font-size:34px; }
 }
 @media (max-width: 600px) {
-  .jip-hero { padding:40px 0 56px; } .jip-hero h1 { font-size:36px; } .jip-hero .lead { font-size:17px; }
+  .web-hero { padding:40px 0 56px; } .web-hero h1 { font-size:36px; } .web-hero .lead { font-size:17px; }
   .split h2 { font-size:28px; } .split .body p { font-size:17px; }
-  .jip .char-hero img { height:96px; } .jip .char-logo img { height:56px; }
+  .web .char-hero img { height:96px; } .web .char-logo img { height:56px; }
   .talk { padding:22px 14px 16px; } .talk .bubble { font-size:14px; }
-  .talk .char-talk_left img { height:84px; margin-bottom:5px; } .talk .char-talk_right img { height:110px; }
-  .notice { grid-template-columns:1fr; } .jip .char-faq img { height:90px; }
+  .talk .char-talk_left img { height:84px; margin-bottom:5px; } .talk .char-talk_right img { height:110px; } .talk.one .char-talk_left img { height:110px; margin-bottom:0; }
+  .web .wname { font-size:26px; line-height:56px; }
+  .notice { grid-template-columns:1fr; } .web .char-faq img { height:90px; }
 }
 </style>
 <meta property="og:type" content="website">
@@ -304,7 +314,7 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
   <nav class="gnb">
     <a href="/">홈</a>
     <details><summary>Docs ▾</summary><div class="menu"><a href="/docs/tech/">🛠️ 기술블로그</a><a href="/docs/news/">📰 뉴스</a><a href="/docs/">📚 전체 글</a></div></details>
-    <a href="/text-style/">글씨 뚝딱</a>
+    <a href="/products/text-style/">글씨 뚝딱</a>
     <a href="/products/prism/">Prism</a>
     <a href="/products/jipfinder/">집찾</a>
     <a href="/#about">About</a>
@@ -314,20 +324,25 @@ footer.site .wrap { display:flex; justify-content:space-between; gap:12px; flex-
 <main>
 <section class="hub-head"><div class="wrap"><h1>Products</h1><p>직접 쓰려고 만들고, 다듬어 내놓는 도구들.</p></div></section>
 <section class="lineup"><div class="wrap">
-  <div class="pcard jip">
-    <figure class="shot"><img src="/products/assets/jipfinder/wide-my.webp" alt="넓은 화면의 집찾: 왼쪽 메뉴의 서울2534 집찾 로고와 MY 화면의 다음 집 세 곳" width="1600" height="1000" decoding="async"></figure>
-    <div><span class="badge">서울 25평·34평 실거래가</span><h2>집찾</h2><p>서울 25평·34평 아파트의 실거래가를 단지별로 정리한 웹 화면이에요. 내 집을 정하면 단지마다 값 차이가 붙고 다음 집 세 곳이 나와요.</p>
-    <a class="btn primary" href="/products/jipfinder/">자세히 보기</a></div>
+  <div class="pcard web" style="--p-accent:#3d2f63; --p-select:#f0ecf8; --w-ink:#3d2f63; --w-hi:#dcf78b; --w-soft:#f8f7fc; --w-on-ink:#ddd6f3">
+    <figure class="shot"><img src="/products/assets/text-style/wide-en.webp" alt="넓은 화면의 글씨 뚝딱: 왼쪽 소개 칸의 뚝딱이와 쓰는 법, 오른쪽 영문 글씨 목록" width="1600" height="1000" decoding="async"></figure>
+    <div><span class="badge">영문 · 한글 외계어 · 수식</span><h2>글씨 뚝딱</h2><p>키보드에 없는 글씨를 메신저에 써요. 영문은 22가지 글씨체로, 한글은 외계어로, 수식은 읽는 대로 쓰면 기호로 바꿔 줘요.</p>
+    <a class="btn primary" href="/products/text-style/">자세히 보기</a></div>
   </div>
   <div class="pcard">
     <figure class="shot"><img src="/products/assets/prism/lite-explorer.webp" alt="Prism Lite 팩: 왼쪽 폴더 트리, 탐색기 창 하나, 오른쪽에 일정 메모를 미리 보는 화면" width="1426" height="893" loading="lazy" decoding="async"><figcaption>왼쪽 칸과 탐색기, 오른쪽 미리보기만 남긴 Lite 화면이에요.</figcaption></figure>
     <div><span class="badge">Lite 팩 공개</span><h2>Prism</h2><p>한글·PDF를 열지 않고 바로 보고, 드라이브 전체 파일을 이름으로 바로 찾는 Windows 탐색기예요.</p>
     <a class="btn primary" href="/products/prism/">자세히 보기</a></div>
   </div>
+  <div class="pcard web" style="--p-accent:#0f5c63; --p-select:#e3f1f2; --w-ink:#0b3f45; --w-hi:#a6e22e; --w-soft:#eef2f3; --w-on-ink:#cfe6e8">
+    <figure class="shot"><img src="/products/assets/jipfinder/wide-my.webp" alt="넓은 화면의 집찾: 왼쪽 메뉴의 서울2534 집찾 로고와 MY 화면의 다음 집 세 곳" width="1600" height="1000" loading="lazy" decoding="async"></figure>
+    <div><span class="badge">서울 25평·34평 실거래가</span><h2>집찾</h2><p>서울 25평·34평 아파트의 실거래가를 단지별로 정리한 웹 화면이에요. 내 집을 정하면 단지마다 값 차이가 붙고 다음 집 세 곳이 나와요.</p>
+    <a class="btn primary" href="/products/jipfinder/">자세히 보기</a></div>
+  </div>
 </div></section>
 <section class="band alt"><div class="wrap">
   <div class="sec-head"><h2>이렇게 만들어요</h2></div>
-  <div class="ways"><div><b>필요한 것만 남겨서</b><span>Prism은 탐색기에 자주 쓰는 기능을, 집찾은 가장 많이 찾는 25평·34평 두 평형을 담았어요.</span></div><div><b>내 것은 내 쪽에</b><span>Prism은 파일을 이 PC 안에서 다루고, 집찾은 내 집을 서버가 아닌 내 브라우저에 둬요.</span></div><div><b>근거를 밝혀서</b><span>Prism은 인터넷을 쓰는 때를, 집찾은 자료의 출처와 날짜를 화면에 적어요.</span></div></div>
+  <div class="ways"><div><b>필요한 것만 남겨서</b><span>글씨 뚝딱은 키보드에 없는 글씨만, Prism은 탐색기에 자주 쓰는 기능을, 집찾은 25평·34평 두 평형을 담았어요.</span></div><div><b>내 것은 내 쪽에</b><span>글씨 뚝딱은 입력한 글을 보내지 않고, Prism은 파일을 이 PC 안에서 다루고, 집찾은 내 집을 내 브라우저에 둬요.</span></div><div><b>근거를 밝혀서</b><span>글씨 뚝딱은 세는 것을, Prism은 인터넷을 쓰는 때를, 집찾은 자료의 출처와 날짜를 화면에 적어요.</span></div></div>
 </div></section>
 </main>
 <footer class="site"><div class="wrap"><span>© 2026 SECOND SYNTAX by WY</span><span>상표는 각 소유자의 것이에요</span></div></footer>
